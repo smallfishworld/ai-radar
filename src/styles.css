@@ -1,0 +1,206 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --bg: #08090a;
+  --panel: #0d0e10;
+  --elevated: #131519;
+  --line: rgba(255, 255, 255, 0.07);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --ink: #eceef1;
+  --muted: #969da5;
+  --faint: #61686f;
+  --accent: #3ddc97;
+  --accent-dim: rgba(61, 220, 151, 0.12);
+  --amber: #eab54b;
+  --danger: #f87171;
+  --grid: rgba(255, 255, 255, 0.04);
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #fbfbfa;
+  --panel: #ffffff;
+  --elevated: #f4f5f4;
+  --line: rgba(17, 20, 24, 0.08);
+  --line-strong: rgba(17, 20, 24, 0.16);
+  --ink: #14171a;
+  --muted: #5c646d;
+  --faint: #8b939b;
+  --accent: #0f9d71;
+  --accent-dim: rgba(15, 157, 113, 0.1);
+  --amber: #b4790b;
+  --danger: #dc2626;
+  --grid: rgba(17, 20, 24, 0.045);
+  color-scheme: light;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'PingFang SC',
+      'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'ss01', 'cv01', 'tnum';
+  }
+
+  ::selection {
+    background: var(--accent-dim);
+    color: var(--ink);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-strong);
+    border-radius: 999px;
+    border: 3px solid var(--bg);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--faint);
+  }
+}
+
+@layer components {
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+  }
+
+  .panel-hover {
+    transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+  }
+  .panel-hover:hover {
+    border-color: var(--line-strong);
+    background: var(--elevated);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    height: 24px;
+    padding: 0 9px;
+    border-radius: 7px;
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font-size: 11.5px;
+    line-height: 1;
+    white-space: nowrap;
+    transition: all 0.15s ease;
+  }
+  .chip:hover {
+    color: var(--ink);
+    border-color: var(--line-strong);
+  }
+  .chip-active {
+    color: var(--ink);
+    border-color: var(--accent);
+    background: var(--accent-dim);
+  }
+
+  .nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    height: 32px;
+    padding: 0 10px;
+    font-size: 13px;
+    color: var(--muted);
+    border-radius: 8px;
+    transition: color 0.15s ease, background 0.15s ease;
+  }
+  .nav-link:hover {
+    color: var(--ink);
+    background: var(--elevated);
+  }
+  .nav-link-active {
+    color: var(--ink);
+  }
+  .nav-link-active::after {
+    content: '';
+    position: absolute;
+    left: 10px;
+    right: 10px;
+    bottom: -1px;
+    height: 1.5px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .link-underline {
+    background-image: linear-gradient(var(--line-strong), var(--line-strong));
+    background-size: 100% 1px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size 0.2s ease;
+  }
+  .link-underline:hover {
+    background-image: linear-gradient(var(--accent), var(--accent));
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+
+  .grid-bg {
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 20%, transparent 75%);
+  }
+
+  .skeleton {
+    background: linear-gradient(90deg, var(--elevated) 25%, var(--line) 37%, var(--elevated) 63%);
+    background-size: 400% 100%;
+    animation: shimmer 1.4s ease infinite;
+  }
+
+  .prose-cn p {
+    line-height: 1.75;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
