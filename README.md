@@ -1,5 +1,11 @@
 # AI Radar · AI 情报雷达
 
+**简体中文** | [English](README.en.md)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-3ddc97?style=flat-square)](LICENSE)
+[![Node](https://img.shields.io/badge/node-%3E%3D20-3ddc97?style=flat-square)](package.json)
+[![React](https://img.shields.io/badge/react-18-3ddc97?style=flat-square)](package.json)
+
 > Less Noise. More Signal.
 >
 > 自动采集全球 AI 行业信息，经去重、分类、评分与分析后，输出可长期运行的情报平台。
