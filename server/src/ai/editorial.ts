@@ -36,7 +36,11 @@ export const DiscoverySchema = z.object({
       }
     }, 'Discovery URL must be a public HTTPS link'),
   source: z.string().trim().min(2).max(50),
-  publishedAt: z.string().datetime({ offset: true }),
+  publishedAt: z
+    .string()
+    .trim()
+    .refine((v) => Number.isFinite(Date.parse(v)), 'Invalid publishedAt date')
+    .transform((v) => new Date(Date.parse(v)).toISOString()),
   analysis: BilingualAnalysisSchema,
 });
 
