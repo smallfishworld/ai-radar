@@ -34,9 +34,9 @@ export function selectDailyItems(state: StoreState, date: string, now = Date.now
 
 export function buildDigest(state: StoreState, date: string, now = Date.now()): Digest {
   const pool = selectDailyItems(state, date, now);
-  const sorted = pool
-    .slice()
-    .sort((a, b) => b.importance * 0.6 + b.heat * 0.4 - (a.importance * 0.6 + a.heat * 0.4));
+  const rankScore = (item: NewsItem) =>
+    item.importance * 0.6 + item.heat * 0.4 + (item.analysisMode === 'ai' ? 14 : 0);
+  const sorted = pool.slice().sort((a, b) => rankScore(b) - rankScore(a));
 
   // 单源配额控制：每日精选前 10 条中，同一来源最多占 3 条，防止高频源刷屏
   const ranked: NewsItem[] = [];

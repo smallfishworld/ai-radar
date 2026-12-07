@@ -33,7 +33,10 @@ function fetchShard<T>(relPath: string, force = false): Promise<T> {
   if (!force && shardCache.has(relPath)) {
     return shardCache.get(relPath) as Promise<T>;
   }
-  const promise = fetch(staticUrl(relPath), { headers: { accept: 'application/json' } })
+  const promise = fetch(staticUrl(relPath), {
+    cache: 'no-cache',
+    headers: { accept: 'application/json' },
+  })
     .then(async (res) => {
       if (!res.ok) throw new ApiError(`数据加载失败（HTTP ${res.status}）`, 'HTTP_ERROR', res.status);
       return (await res.json()) as T;
