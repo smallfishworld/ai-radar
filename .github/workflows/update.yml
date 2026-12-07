@@ -104,6 +104,8 @@ jobs:
         run: |
           npx playwright install --with-deps chromium
           npm run e2e
+        env:
+          VITE_BASE: ${{ steps.pages.outputs.base_path }}/
 
       - name: Persist collected shards to data branch
         run: |
