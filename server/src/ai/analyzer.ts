@@ -9,7 +9,7 @@ import { chatJSON, isAiEnabled, markValidated, providerIdentity } from './provid
 const PROMPT_VERSION = 'analysis-v2-bilingual';
 const MAX_CACHE_ENTRIES = 3000;
 
-const prose = z.string().trim().min(4).max(600);
+const prose = z.string().trim().min(4).max(1500);
 const bilingual = z.object({ zh: prose, en: prose });
 
 export const BilingualAnalysisSchema = z.object({
@@ -71,8 +71,8 @@ export function applyBilingualAnalysis(
   origin: 'model-api' | 'cloud-task',
 ): void {
   if (analysis.titleZh?.trim()) item.titleZh = analysis.titleZh.trim();
-  item.summary = analysis.summary.zh.slice(0, 600);
-  item.summaryEn = analysis.summary.en.slice(0, 600);
+  item.summary = analysis.summary.zh.slice(0, 1500);
+  item.summaryEn = analysis.summary.en.slice(0, 1500);
   if (analysis.category) item.category = analysis.category;
   item.tags = [...new Set(analysis.tags.map((t) => t.trim()).filter(Boolean))].slice(0, 6);
   // 模型评分与规则评分加权融合，避免单点漂移
@@ -159,8 +159,8 @@ export async function analyzeNewsWithAI(
 }
 
 const DigestSummarySchema = z.object({
-  zh: z.string().trim().min(10).max(900),
-  en: z.string().trim().min(10).max(900),
+  zh: z.string().trim().min(10).max(2000),
+  en: z.string().trim().min(10).max(2000),
 });
 
 /**
@@ -241,11 +241,11 @@ export async function refineWeeklyWithAI(report: WeeklyReport): Promise<boolean>
 
 export const RepoAnalysisSchema = z.object({
   summary: z.object({
-    zh: z.string().trim().min(6).max(360),
-    en: z.string().trim().min(6).max(360),
+    zh: z.string().trim().min(6).max(800),
+    en: z.string().trim().min(6).max(800),
   }),
-  highlights: z.array(z.string().trim().min(2).max(60)).max(3),
-  useCaseZh: z.string().trim().min(4).max(160).optional(),
+  highlights: z.array(z.string().trim().min(2).max(80)).max(4),
+  useCaseZh: z.string().trim().min(4).max(300).optional(),
 });
 
 export type RepoAnalysis = z.infer<typeof RepoAnalysisSchema>;

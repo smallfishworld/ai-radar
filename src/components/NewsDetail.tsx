@@ -122,7 +122,7 @@ export function NewsDetail({
 
           <section className="mt-6">
             <h2 className="mb-2 text-[11px] font-semibold uppercase tracking-[0.08em] text-faint">{t('feed.facts')}</h2>
-            <p className="prose-cn text-[13.5px] leading-[1.85] text-ink/90">{summaryText}</p>
+            <p className="prose-cn whitespace-pre-line text-[13.5px] leading-[1.85] text-ink/90">{summaryText}</p>
           </section>
 
           {item.analysisMode === 'ai' ? (
@@ -186,7 +186,7 @@ function AnalysisBlock({ icon, label, text }: { icon: React.ReactNode; label: st
         {icon}
         {label}
       </h3>
-      <p className="prose-cn text-[13px] leading-[1.8] text-ink/90">{text}</p>
+      <p className="prose-cn whitespace-pre-line text-[13px] leading-[1.8] text-ink/90">{text}</p>
     </section>
   );
 }

@@ -14,7 +14,7 @@ const fingerprint = (value: unknown) =>
 
 const sha256Hex = z.string().regex(/^[a-f0-9]{64}$/);
 const reportIdSchema = z.string().regex(/^(daily-\d{4}-\d{2}-\d{2}|weekly-\d{4}-W\d{2})$/);
-const digestText = z.string().trim().min(8).max(900);
+const digestText = z.string().trim().min(8).max(2000);
 
 export const DiscoverySchema = z.object({
   title: z.string().trim().min(6).max(220),

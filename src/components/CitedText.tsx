@@ -15,12 +15,12 @@ export function CitedText({
   className?: string;
 }) {
   if (!basis?.length) {
-    return <p className={className}>{text}</p>;
+    return <p className={`whitespace-pre-line ${className}`}>{text}</p>;
   }
 
   const parts = text.split(/(\[\d+\])/g);
   return (
-    <p className={className}>
+    <p className={`whitespace-pre-line ${className}`}>
       {parts.map((part, idx) => {
         const match = part.match(/^\[(\d+)\]$/);
         if (!match) return <span key={idx}>{part}</span>;
