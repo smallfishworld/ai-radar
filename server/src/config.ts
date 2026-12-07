@@ -2,8 +2,8 @@ import os from 'node:os';
 import path from 'node:path';
 
 function bool(value: string | undefined, fallback = false): boolean {
-  if (value == null) return fallback;
-  return ['1', 'true', 'yes', 'on'].includes(value.toLowerCase());
+  if (value == null || value.trim() === '') return fallback;
+  return ['1', 'true', 'yes', 'on'].includes(value.trim().toLowerCase());
 }
 
 function num(value: string | undefined, fallback: number): number {
