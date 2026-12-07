@@ -74,20 +74,30 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Extract editorial JSON from owner issue (if triggered by issue)
+      - name: Fetch open owner editorial issue (if any)
         id: editorial
-        if: github.event_name == 'issues'
-        env:
-          ISSUE_BODY: ${{ github.event.issue.body }}
-        run: |
-          node -e '
-            const raw = (process.env.ISSUE_BODY || "").trim();
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            let issue = context.eventName === 'issues' ? context.payload.issue : null;
+            if (!issue) {
+              const { data } = await github.rest.issues.listForRepo({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                state: 'open',
+                creator: context.repo.owner,
+                per_page: 10,
+              });
+              issue = data.find((i) => !i.pull_request && (i.title || '').startsWith('[ai-radar-editorial]')) || null;
+            }
+            if (!issue) return;
+            const raw = (issue.body || '').trim();
             const fenced = raw.match(/```(?:json)?\s*([\s\S]*?)```/i);
             const jsonText = (fenced ? fenced[1] : raw).trim();
             JSON.parse(jsonText);
-            const fs = require("node:fs");
-            fs.writeFileSync("/tmp/editorial-issue.json", jsonText, "utf8");
-          '
+            fs.writeFileSync('/tmp/editorial-issue.json', jsonText, 'utf8');
+            core.setOutput('issue_number', String(issue.number));
 
       - name: Collect intelligence shards, RSS, and llms.txt
         timeout-minutes: 8
@@ -154,20 +164,21 @@ jobs:
           path: dist
 
       - name: Close processed editorial issue
-        if: github.event_name == 'issues'
+        if: steps.editorial.outputs.issue_number != ''
         uses: actions/github-script@v7
         with:
           script: |
+            const num = Number('${{ steps.editorial.outputs.issue_number }}');
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              issue_number: context.issue.number,
+              issue_number: num,
               body: '✅ 已校验并合入云端分析数据，正在发布到 GitHub Pages。',
             });
             await github.rest.issues.update({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              issue_number: context.issue.number,
+              issue_number: num,
               state: 'closed',
             });
 
