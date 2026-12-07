@@ -42,10 +42,11 @@ test('feed watchlist, models, tools, trends, archive, and settings pages render 
   await watchInput.press('Enter');
   await expect(page.getByRole('button', { name: '只看关注' })).toBeVisible();
 
-  // Repos page (Zread-style cards with Stars, language, and Zread link)
+  // Repos page (Zread-style cards with Stars, language, and Zread/DeepWiki links)
   await page.goto('./#/repos');
   await expect(page.getByRole('heading', { name: /GitHub 开源雷达/ })).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Zread 中文解读' }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Zread', exact: true }).first()).toBeVisible();
+  await expect(page.getByRole('link', { name: 'DeepWiki', exact: true }).first()).toBeVisible();
 
   // Models page
   await page.goto('./#/models');

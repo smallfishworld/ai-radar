@@ -97,10 +97,10 @@ export function RepoCard({ repo, compact = false }: { repo: Repo; compact?: bool
             href={zreadUrl}
             target="_blank"
             rel="noreferrer noopener"
-            className="inline-flex items-center gap-1 rounded-md border border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] px-2 py-1 font-medium text-[color:var(--accent)] transition hover:brightness-110"
+            className="inline-flex items-center gap-1 rounded-md border border-line px-2 py-1 text-muted transition hover:border-line-strong hover:text-ink"
           >
             <BookOpen size={11} />
-            {t('repos.zread')}
+            Zread
           </a>
           <a
             href={deepwikiUrl}
@@ -108,6 +108,7 @@ export function RepoCard({ repo, compact = false }: { repo: Repo; compact?: bool
             rel="noreferrer noopener"
             className="inline-flex items-center gap-1 rounded-md border border-line px-2 py-1 text-muted transition hover:border-line-strong hover:text-ink"
           >
+            <BookOpen size={11} />
             DeepWiki
           </a>
         </div>
