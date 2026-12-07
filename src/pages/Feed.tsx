@@ -1,8 +1,9 @@
-import { Bookmark, Search, SlidersHorizontal } from 'lucide-react';
+import { Bookmark, Keyboard, Plus, Search, SlidersHorizontal, Star, X } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import type { NewsItem } from '../types';
 import { useApi } from '../lib/api';
 import { useI18n } from '../lib/i18n';
+import { matchesWatchlist } from '../lib/watchlist';
 import { NewsRow } from '../components/NewsRow';
 import { ChipButton, EmptyState, ErrorState, Button, LoadingBlock } from '../components/ui';
 
@@ -18,11 +19,17 @@ export function Feed({
   onOpenItem,
   favorites,
   toggleFavorite,
+  watchlist,
+  onAddWatch,
+  onRemoveWatch,
   initialQuery = '',
 }: {
   onOpenItem: (item: NewsItem) => void;
   favorites: Set<string>;
   toggleFavorite: (id: string) => void;
+  watchlist: string[];
+  onAddWatch: (word: string) => void;
+  onRemoveWatch: (word: string) => void;
   initialQuery?: string;
 }) {
   const { t, category } = useI18n();
@@ -32,19 +39,23 @@ export function Feed({
   const [days, setDays] = useState('0');
   const [sort, setSort] = useState('latest');
   const [favOnly, setFavOnly] = useState(false);
+  const [watchOnly, setWatchOnly] = useState(false);
+  const [watchInput, setWatchInput] = useState('');
   const [visible, setVisible] = useState(20);
+  const [focusIdx, setFocusIdx] = useState(-1);
 
   useEffect(() => {
-    const id = setTimeout(() => setDebounced(q), 260);
+    const id = setTimeout(() => setDebounced(q), 200);
     return () => clearTimeout(id);
   }, [q]);
 
   useEffect(() => {
     setVisible(20);
-  }, [debounced, cat, days, sort, favOnly]);
+    setFocusIdx(-1);
+  }, [debounced, cat, days, sort, favOnly, watchOnly]);
 
   const path = useMemo(() => {
-    const params = new URLSearchParams({ limit: '60', sort });
+    const params = new URLSearchParams({ limit: '200', sort });
     if (debounced.trim()) params.set('q', debounced.trim());
     if (cat) params.set('category', cat);
     if (days !== '0') params.set('days', days);
@@ -52,16 +63,67 @@ export function Feed({
   }, [debounced, cat, days, sort]);
 
   const { data, loading, error, reload } = useApi<NewsResponse>(path);
+
   const items = useMemo(() => {
-    const list = data?.items ?? [];
-    return favOnly ? list.filter((i) => favorites.has(i.id)) : list;
-  }, [data, favOnly, favorites]);
+    let list = data?.items ?? [];
+    if (favOnly) list = list.filter((i) => favorites.has(i.id));
+    if (watchOnly && watchlist.length) {
+      list = list.filter((i) => matchesWatchlist(i, watchlist).length > 0);
+    }
+    return list;
+  }, [data, favOnly, watchOnly, favorites, watchlist]);
+
+  const shown = useMemo(() => items.slice(0, visible), [items, visible]);
+
+  // 极客键盘快捷键：J/K 上下移动，Enter 打开详情，S 收藏，O 打开原文
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (target && (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable)) {
+        return;
+      }
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!shown.length) return;
+
+      if (e.key === 'j') {
+        e.preventDefault();
+        setFocusIdx((prev) => Math.min(shown.length - 1, prev + 1));
+      } else if (e.key === 'k') {
+        e.preventDefault();
+        setFocusIdx((prev) => Math.max(0, prev <= 0 ? 0 : prev - 1));
+      } else if (e.key === 'Enter' && focusIdx >= 0 && shown[focusIdx]) {
+        e.preventDefault();
+        onOpenItem(shown[focusIdx]);
+      } else if (e.key === 's' && focusIdx >= 0 && shown[focusIdx]) {
+        e.preventDefault();
+        toggleFavorite(shown[focusIdx].id);
+      } else if (e.key === 'o' && focusIdx >= 0 && shown[focusIdx]) {
+        e.preventDefault();
+        window.open(shown[focusIdx].url, '_blank', 'noopener,noreferrer');
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [shown, focusIdx, onOpenItem, toggleFavorite]);
+
+  function handleWatchSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!watchInput.trim()) return;
+    onAddWatch(watchInput.trim());
+    setWatchInput('');
+  }
 
   return (
     <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-6">
-        <h1 className="text-[24px] font-semibold tracking-[-0.03em] text-ink">{t('feed.title')}</h1>
-        <p className="mt-1.5 text-[12.5px] text-muted">{t('feed.subtitle')}</p>
+      <header className="mb-6 flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h1 className="text-[24px] font-semibold tracking-[-0.03em] text-ink">{t('feed.title')}</h1>
+          <p className="mt-1.5 text-[12.5px] text-muted">{t('feed.subtitle')}</p>
+        </div>
+        <span className="hidden items-center gap-1.5 text-[11px] text-faint md:inline-flex">
+          <Keyboard size={12} />
+          <span>{t('feed.shortcuts')}</span>
+        </span>
       </header>
 
       <div className="panel mb-5 p-3">
@@ -92,6 +154,49 @@ export function Feed({
               {category(c)}
             </ChipButton>
           ))}
+        </div>
+
+        {/* Watchlist keywords */}
+        <div className="mt-2.5 flex flex-wrap items-center gap-1.5 border-t border-line pt-2.5">
+          <span className="inline-flex items-center gap-1 text-[11px] text-faint">
+            <Star size={11} className="text-[color:var(--accent)]" /> {t('feed.watchlist')}
+          </span>
+          {watchlist.map((kw) => (
+            <span
+              key={kw}
+              className="inline-flex h-6 items-center gap-1 rounded-md border border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] px-2 text-[11px] text-[color:var(--accent)]"
+            >
+              {kw}
+              <button
+                type="button"
+                onClick={() => onRemoveWatch(kw)}
+                className="opacity-70 hover:opacity-100"
+                aria-label={`Remove ${kw}`}
+              >
+                <X size={10} />
+              </button>
+            </span>
+          ))}
+          <form onSubmit={handleWatchSubmit} className="inline-flex items-center">
+            <input
+              value={watchInput}
+              onChange={(e) => setWatchInput(e.target.value)}
+              placeholder={t('feed.watchlistPlaceholder')}
+              className="h-6 w-28 rounded-l-md border border-line bg-bg px-2 text-[11px] text-ink outline-none placeholder:text-faint focus:border-[color:var(--accent)]"
+            />
+            <button
+              type="submit"
+              className="grid h-6 w-6 place-items-center rounded-r-md border border-l-0 border-line bg-elevated text-muted hover:text-ink"
+              aria-label={t('feed.watchlistAdd')}
+            >
+              <Plus size={11} />
+            </button>
+          </form>
+          {watchlist.length > 0 && (
+            <ChipButton active={watchOnly} onClick={() => setWatchOnly((v) => !v)}>
+              {t('feed.watchOnly')}
+            </ChipButton>
+          )}
         </div>
 
         <div className="mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-line pt-2.5">
@@ -141,7 +246,7 @@ export function Feed({
       ) : items.length === 0 ? (
         <EmptyState
           title={t('feed.noResults')}
-          hint={favOnly ? t('common.emptyHint') : t('feed.noResultsHint')}
+          hint={favOnly || watchOnly ? t('common.emptyHint') : t('feed.noResultsHint')}
         />
       ) : (
         <>
@@ -150,13 +255,15 @@ export function Feed({
             {loading && <span>{t('common.loading')}…</span>}
           </div>
           <div className="space-y-2.5">
-            {items.slice(0, visible).map((item) => (
+            {shown.map((item, idx) => (
               <NewsRow
                 key={item.id}
                 item={item}
                 onOpen={onOpenItem}
                 favorited={favorites.has(item.id)}
                 onToggleFavorite={toggleFavorite}
+                matchedKeywords={matchesWatchlist(item, watchlist)}
+                focused={idx === focusIdx}
               />
             ))}
           </div>

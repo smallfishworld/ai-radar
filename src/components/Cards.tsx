@@ -1,75 +1,121 @@
-import { ArrowUpRight, GitFork, Star, TrendingUp } from 'lucide-react';
+import { ArrowUpRight, BookOpen, GitFork, Sparkles, Star } from 'lucide-react';
 import type { ModelInfo, Repo, ToolInfo } from '../types';
 import { useI18n } from '../lib/i18n';
-import { formatContext, formatDate, formatNumber, formatPrice, relativeTime, shortGrowth } from '../lib/format';
+import { formatContext, formatDate, formatNumber, formatPrice, relativeTime } from '../lib/format';
 import { Badge } from './ui';
 
-const ACTIVITY_TONE: Record<string, string> = {
-  'very-active': 'text-[color:var(--accent)]',
-  active: 'text-[color:var(--accent)]/80',
-  moderate: 'text-muted',
-  quiet: 'text-faint',
-  unknown: 'text-faint',
+const LANG_COLORS: Record<string, string> = {
+  Python: '#3572A5',
+  TypeScript: '#3178c6',
+  JavaScript: '#f1e05a',
+  Rust: '#dea584',
+  Go: '#00ADD8',
+  'C++': '#f34b7d',
+  C: '#555555',
+  Java: '#b07219',
+  'Jupyter Notebook': '#DA5B0B',
+  Shell: '#89e051',
+  Swift: '#F05138',
+  Kotlin: '#A97BFF',
 };
 
 export function RepoCard({ repo, compact = false }: { repo: Repo; compact?: boolean }) {
   const { t, lang } = useI18n();
-  const growth = repo.growthWeek ?? repo.growthDay;
+  const summary =
+    lang === 'en'
+      ? (repo.summaryEn || repo.description || '—')
+      : (repo.summaryZh || repo.description || '—');
+  const langColor = (repo.language && LANG_COLORS[repo.language]) || 'var(--accent)';
+  const zreadUrl = `https://zread.ai/${repo.fullName}`;
+  const deepwikiUrl = `https://deepwiki.com/${repo.fullName}`;
+
   return (
-    <a
-      href={repo.url}
-      target="_blank"
-      rel="noreferrer noopener"
-      className="panel panel-hover group flex flex-col gap-2.5 p-4"
-    >
+    <article className="panel panel-hover group flex flex-col gap-2.5 p-4">
       <div className="flex items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h3 className="truncate text-[13.5px] font-medium text-ink">{repo.fullName}</h3>
-          <p className={`mt-1 text-[12px] leading-relaxed text-muted ${compact ? 'line-clamp-2' : 'line-clamp-3'}`}>
-            {repo.description || '—'}
-          </p>
+        <div className="min-w-0 flex-1">
+          <a
+            href={repo.url}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-flex max-w-full items-center gap-1.5 text-[13.5px] font-medium text-ink hover:text-[color:var(--accent)]"
+          >
+            <span className="truncate">{repo.fullName}</span>
+            <ArrowUpRight size={13} className="shrink-0 text-faint" />
+          </a>
+          <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px]">
+            <span className="num inline-flex items-center gap-1 rounded-md border border-line bg-elevated/70 px-1.5 py-0.5 font-medium text-ink">
+              <Star size={11} className="text-[color:var(--amber)]" fill="currentColor" />
+              {formatNumber(repo.stars)}
+            </span>
+            {repo.language && (
+              <span className="inline-flex items-center gap-1.5 rounded-md border border-line px-1.5 py-0.5 text-muted">
+                <span className="h-2 w-2 rounded-full" style={{ backgroundColor: langColor }} />
+                {repo.language}
+              </span>
+            )}
+            <span className="num inline-flex items-center gap-1 text-faint">
+              <GitFork size={11} /> {formatNumber(repo.forks)}
+            </span>
+            {repo.license && <span className="text-faint">{repo.license}</span>}
+          </div>
         </div>
-        <ArrowUpRight size={14} className="mt-0.5 shrink-0 text-faint transition group-hover:text-ink" />
-      </div>
-
-      <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[11px] text-muted">
-        <span className="num inline-flex items-center gap-1">
-          <Star size={11} className="text-faint" /> {formatNumber(repo.stars)}
-        </span>
-        <span className="num inline-flex items-center gap-1">
-          <GitFork size={11} className="text-faint" /> {formatNumber(repo.forks)}
-        </span>
-        {repo.language && (
-          <span className="inline-flex items-center gap-1">
-            <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--faint)]" />
-            {repo.language}
+        {repo.analysisMode === 'ai' && (
+          <span className="inline-flex shrink-0 items-center gap-0.5 rounded-md bg-[color:var(--accent-dim)] px-1.5 py-0.5 text-[10px] font-medium text-[color:var(--accent)]">
+            <Sparkles size={10} /> AI
           </span>
         )}
-        {repo.license && <span className="text-faint">{repo.license}</span>}
-        <span className={`ml-auto inline-flex items-center gap-1 ${ACTIVITY_TONE[repo.activity]}`}>
-          <span className="h-1 w-1 rounded-full bg-current" />
-          {repo.pushedAt ? relativeTime(repo.pushedAt, lang) : t('common.unknown')}
-        </span>
       </div>
 
-      <div className="flex items-center justify-between gap-2 border-t border-line pt-2.5">
-        {growth != null ? (
-          <span className="num inline-flex items-center gap-1 text-[11.5px] text-[color:var(--accent)]">
-            <TrendingUp size={12} /> {shortGrowth(repo.growthWeek ?? repo.growthDay)}
-            <span className="text-faint">{repo.growthWeek != null ? t('repos.growthWeek') : t('repos.growthDay')}</span>
-          </span>
-        ) : (
-          <span className="text-[11px] text-faint">{t('repos.noGrowth')}</span>
-        )}
-        <div className="flex gap-1">
-          {repo.topics.slice(0, 2).map((topic) => (
+      <p className={`text-[12.5px] leading-relaxed text-muted ${compact ? 'line-clamp-2' : 'line-clamp-3'}`}>
+        {summary}
+      </p>
+
+      {!compact && repo.highlights && repo.highlights.length > 0 && (
+        <ul className="space-y-1 text-[11.5px] text-muted/90">
+          {repo.highlights.slice(0, 3).map((hl) => (
+            <li key={hl} className="flex items-start gap-1.5">
+              <span className="mt-[6px] h-1 w-1 shrink-0 rounded-full bg-[color:var(--accent)]" />
+              <span className="line-clamp-1">{hl}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+
+      {repo.topics.length > 0 && (
+        <div className="flex flex-wrap gap-1">
+          {repo.topics.slice(0, compact ? 3 : 4).map((topic) => (
             <span key={topic} className="rounded bg-elevated px-1.5 py-0.5 text-[10px] text-faint">
               {topic}
             </span>
           ))}
         </div>
+      )}
+
+      <div className="mt-auto flex items-center justify-between gap-2 border-t border-line pt-2.5 text-[11px]">
+        <div className="flex items-center gap-1.5">
+          <a
+            href={zreadUrl}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-flex items-center gap-1 rounded-md border border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] px-2 py-1 font-medium text-[color:var(--accent)] transition hover:brightness-110"
+          >
+            <BookOpen size={11} />
+            {t('repos.zread')}
+          </a>
+          <a
+            href={deepwikiUrl}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-flex items-center gap-1 rounded-md border border-line px-2 py-1 text-muted transition hover:border-line-strong hover:text-ink"
+          >
+            DeepWiki
+          </a>
+        </div>
+        <span className="text-[10.5px] text-faint">
+          {repo.pushedAt ? relativeTime(repo.pushedAt, lang) : t('common.unknown')}
+        </span>
       </div>
-    </a>
+    </article>
   );
 }
 

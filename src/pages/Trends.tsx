@@ -128,9 +128,9 @@ export function Trends() {
           </div>
 
           <Panel className="p-4 lg:p-5">
-            <SectionHeader title={t('trends.repos')} subtitle={t('trends.growthUnavailable')} />
+            <SectionHeader title={t('trends.repos')} />
             {data.repos.length === 0 ? (
-              <p className="py-6 text-center text-[12px] text-faint">{t('trends.growthUnavailable')}</p>
+              <p className="py-6 text-center text-[12px] text-faint">{t('common.empty')}</p>
             ) : (
               <div className="grid gap-x-8 gap-y-1 md:grid-cols-2">
                 <GrowthList data={data.repos.slice(0, 4)} />

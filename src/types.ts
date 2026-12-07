@@ -1,8 +1,15 @@
+export interface PaperMeta {
+  arxivId?: string;
+  upvotes?: number;
+  repoUrl?: string | null;
+}
+
 export interface NewsItem {
   id: string;
   title: string;
   titleZh: string | null;
   summary: string;
+  summaryEn?: string | null;
   url: string;
   source: string;
   sourceType: string;
@@ -13,13 +20,18 @@ export interface NewsItem {
   importance: number;
   heat: number;
   impact: string | null;
+  impactEn?: string | null;
   outlook: string | null;
+  outlookEn?: string | null;
   advice: string | null;
+  adviceEn?: string | null;
   analysisMode: 'ai' | 'heuristic';
+  analysisOrigin?: 'model-api' | 'cloud-task' | 'heuristic';
   analysisConfidence: number;
   alsoReportedBy: string[];
   credibility: number;
   language: string;
+  paperMeta?: PaperMeta;
 }
 
 export interface RepoSnapshot {
@@ -43,6 +55,11 @@ export interface Repo {
   pushedAt: string;
   activity: 'very-active' | 'active' | 'moderate' | 'quiet' | 'unknown';
   valueAnalysis: string | null;
+  summaryZh?: string | null;
+  summaryEn?: string | null;
+  highlights?: string[];
+  useCaseZh?: string | null;
+  analysisMode?: 'ai' | 'heuristic';
   snapshots: RepoSnapshot[];
   growthDay: number | null;
   growthWeek: number | null;
@@ -63,6 +80,8 @@ export interface ModelInfo {
   url: string;
   verified: boolean;
   note: string | null;
+  catalogSource?: 'manual' | 'openrouter' | 'litellm';
+  syncedAt?: string | null;
 }
 
 export interface ToolInfo {
@@ -92,11 +111,20 @@ export interface SourceHealth {
   consecutiveFailures: number;
 }
 
+export interface ReportBasisItem {
+  id?: string;
+  title: string;
+  url: string;
+  source: string;
+}
+
 export interface Digest {
   date: string;
   itemIds: string[];
   headlineId: string | null;
   insight: string;
+  insightEn?: string | null;
+  basis?: ReportBasisItem[];
   coverage: {
     itemCount: number;
     sourceCount: number;
@@ -105,17 +133,66 @@ export interface Digest {
   };
   generatedAt: string;
   mode: 'ai' | 'heuristic';
+  origin?: 'model-api' | 'cloud-task' | 'heuristic';
 }
 
 export interface WeeklyReport {
   weekKey: string;
   title: string;
   summary: string;
+  summaryEn?: string | null;
   bullets: string[];
+  bulletsEn?: string[];
+  basis?: ReportBasisItem[];
   topTags: { tag: string; count: number }[];
   coverageNote: string;
   generatedAt: string;
   mode: 'ai' | 'heuristic';
+  origin?: 'model-api' | 'cloud-task' | 'heuristic';
+}
+
+export interface HistoryIndexEntry {
+  day: string;
+  count: number;
+  avgImportance: number;
+  categories: Record<string, number>;
+  tags: Record<string, number>;
+  vendors: Record<string, number>;
+  sources: Record<string, number>;
+  asOf?: string;
+  online?: number;
+  total?: number;
+}
+
+export interface PublicationDay {
+  day: string;
+  news: NewsItem[];
+  digest?: Digest | null;
+}
+
+export interface ReportsPayload {
+  digests: Record<string, Digest>;
+  weekly: Record<string, WeeklyReport>;
+}
+
+export interface LatestPayload {
+  schema: number;
+  updatedAt: string;
+  lastRunAt: string;
+  lastRunStatus: string;
+  analysisMode: 'api' | 'task' | 'aggregate';
+  aiEnabled: boolean;
+  aiModel: string | null;
+  news: NewsItem[];
+  repos: Repo[];
+  models: ModelInfo[];
+  tools: ToolInfo[];
+  sources: SourceHealth[];
+  digest: Digest;
+  weeklyReport: WeeklyReport;
+  publications: string[];
+  historyDays: string[];
+  runs?: { id: string; startedAt: string; finishedAt: string | null; status: string; newItems: number; aiCalls: number }[];
 }
 
 export interface TrendPoint {

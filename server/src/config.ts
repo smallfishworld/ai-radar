@@ -11,13 +11,34 @@ function num(value: string | undefined, fallback: number): number {
   return Number.isFinite(n) && n > 0 ? n : fallback;
 }
 
-const apiKey = process.env.AI_API_KEY || process.env.OPENAI_API_KEY || '';
-const baseUrl = (process.env.AI_API_BASE_URL || process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/+$/, '');
+const explicitApiKey = process.env.AI_API_KEY || process.env.OPENAI_API_KEY || '';
+const githubToken = process.env.GITHUB_TOKEN || '';
+const githubModelsEnabled = bool(process.env.GITHUB_MODELS_ENABLED, true);
+const useGithubModels = !explicitApiKey && Boolean(githubToken) && githubModelsEnabled;
+
+const apiKey = explicitApiKey || (useGithubModels ? githubToken : '');
+const baseUrl = (
+  process.env.AI_API_BASE_URL ||
+  process.env.AI_BASE_URL ||
+  process.env.OPENAI_BASE_URL ||
+  (useGithubModels ? 'https://models.github.ai/inference' : 'https://api.openai.com/v1')
+).replace(/\/+$/, '');
+const analysisModeRaw = (process.env.AI_ANALYSIS_MODE || '').toLowerCase();
+const analysisMode: 'api' | 'task' | 'aggregate' =
+  analysisModeRaw === 'api'
+    ? 'api'
+    : analysisModeRaw === 'task'
+      ? 'task'
+      : apiKey
+        ? 'api'
+        : 'task';
 
 export const config = {
   port: num(process.env.PORT, 8000),
   host: '0.0.0.0',
   dataDir: path.join(process.env.TMPDIR || os.tmpdir() || '/tmp', 'ai-radar'),
+  staticDataDir: process.env.RADAR_DATA_DIR || 'public/data',
+  siteUrl: (process.env.SITE_URL || 'https://smallfishworld.github.io/ai-radar/').replace(/\/?$/, '/'),
   collect: {
     /** 每天自动采集的小时（Asia/Shanghai，0-23） */
     hour: Math.min(23, Math.max(0, num(process.env.DAILY_COLLECT_HOUR, 8))),
@@ -26,20 +47,49 @@ export const config = {
     timezone: 'Asia/Shanghai',
     utcOffsetHours: 8,
   },
-  githubToken: process.env.GITHUB_TOKEN || '',
+  githubToken,
   maxNews: num(process.env.MAX_NEWS_ITEMS, 3000),
   ai: {
-    enabled: bool(process.env.AI_ENABLED, Boolean(apiKey)),
+    mode: analysisMode,
+    usingGithubModels: useGithubModels,
+    enabled: bool(process.env.AI_ENABLED, Boolean(apiKey) && (analysisMode === 'api' || useGithubModels)),
+    verify: bool(process.env.AI_VERIFY, false),
     apiKey,
     baseUrl,
-    model: process.env.AI_MODEL || 'gpt-4o-mini',
-    fallbackModels: (process.env.AI_FALLBACK_MODELS || '').split(',').map((s) => s.trim()).filter(Boolean),
+    model: process.env.AI_MODEL || (useGithubModels ? 'openai/gpt-4.1-mini' : 'gpt-4.1-mini'),
+    fallbackModels: (
+      process.env.AI_FALLBACK_MODELS ||
+      process.env.AI_FALLBACK_MODEL ||
+      (useGithubModels ? 'openai/gpt-4o-mini' : '')
+    )
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean),
+    tokenField: (process.env.AI_TOKEN_FIELD === 'max_completion_tokens' ? 'max_completion_tokens' : 'max_tokens') as
+      | 'max_tokens'
+      | 'max_completion_tokens',
+    reasoningEffort: process.env.AI_REASONING_EFFORT || '',
+    maxTokens: Math.min(4000, num(process.env.AI_MAX_TOKENS, 1400)),
+    requestLimit: Math.min(100, num(process.env.AI_REQUEST_LIMIT, 18)),
     timeoutMs: num(process.env.AI_TIMEOUT_MS, 30000),
-    maxConcurrency: num(process.env.AI_MAX_CONCURRENCY, 3),
-    tokenBudgetPerRun: num(process.env.AI_TOKEN_BUDGET, 120000),
+    maxConcurrency: Math.min(8, num(process.env.AI_MAX_CONCURRENCY || process.env.AI_CONCURRENCY, 3)),
+    tokenBudgetPerRun: num(process.env.AI_TOKEN_BUDGET, 160000),
     temperature: 0.2,
   },
-  userAgent: 'ai-radar/0.1 (+https://github.com/ai-radar)',
+  notify: {
+    minImportance: num(process.env.NOTIFY_MIN_IMPORTANCE, 75),
+    maxItems: Math.min(10, num(process.env.NOTIFY_MAX_ITEMS, 5)),
+    telegramBotToken: process.env.TELEGRAM_BOT_TOKEN || '',
+    telegramChatId: process.env.TELEGRAM_CHAT_ID || '',
+    feishuWebhook: process.env.FEISHU_WEBHOOK_URL || '',
+    dingtalkWebhook: process.env.DINGTALK_WEBHOOK_URL || '',
+    slackWebhook: process.env.SLACK_WEBHOOK_URL || '',
+    genericWebhook: process.env.RADAR_WEBHOOK_URL || '',
+  },
+  catalogSync: {
+    enabled: bool(process.env.CATALOG_SYNC_ENABLED, true),
+  },
+  userAgent: 'ai-radar/1.0 (+https://github.com/smallfishworld/ai-radar)',
 };
 
 export const SOURCE_CREDIBILITY: Record<string, number> = {
@@ -75,6 +125,8 @@ export const SOURCE_CREDIBILITY: Record<string, number> = {
   'Product Hunt': 66,
   'Show HN': 74,
   'Hugging Face Spaces': 82,
+  'Hugging Face Daily Papers': 86,
+  'Cloudflare AI': 86,
 };
 
 export function credibilityOf(source: string): number {
@@ -97,6 +149,7 @@ export const RSS_FEEDS = [
   { id: 'microsoft-ai', name: 'Microsoft AI', url: 'https://news.microsoft.com/source/topics/ai/feed/', category: 'llm' as const, homepage: 'https://news.microsoft.com/source/topics/ai/' },
   { id: 'aws-ml', name: 'AWS Machine Learning', url: 'https://aws.amazon.com/blogs/machine-learning/feed/', category: 'research' as const, homepage: 'https://aws.amazon.com/blogs/machine-learning/' },
   { id: 'nvidia-blog', name: 'NVIDIA Blog', url: 'https://blogs.nvidia.com/feed/', category: 'chip' as const, homepage: 'https://blogs.nvidia.com/' },
+  { id: 'cloudflare-ai', name: 'Cloudflare AI', url: 'https://blog.cloudflare.com/tag/ai/rss/', category: 'oss' as const, homepage: 'https://blog.cloudflare.com/tag/ai/' },
   // AI 工具与产品媒体
   { id: 'producthunt', name: 'Product Hunt', url: 'https://www.producthunt.com/feed', category: 'app' as const, homepage: 'https://www.producthunt.com/', keywords: ['ai', 'gpt', 'llm', 'agent', 'model', 'copilot', 'claude', 'gemini', 'automation', 'machine learning', 'prompt'] },
   { id: 'the-decoder', name: 'The Decoder', url: 'https://the-decoder.com/feed/', category: 'app' as const, homepage: 'https://the-decoder.com/' },
@@ -113,8 +166,11 @@ export const GITHUB_RELEASE_WATCHLIST = [
   'ollama/ollama',
   'modelcontextprotocol/servers',
   'langchain-ai/langchain',
+  'langchain-ai/langgraph',
   'vllm-project/vllm',
   'anthropics/claude-code',
+  'openai/codex',
+  'google-gemini/gemini-cli',
   'cline/cline',
   'continuedev/continue',
   'langgenius/dify',

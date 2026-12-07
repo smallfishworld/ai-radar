@@ -29,22 +29,58 @@ class Semaphore {
 
 const limiter = new Semaphore(config.ai.maxConcurrency);
 let tokensUsed = 0;
+let validatedCount = 0;
+let circuitOpen = false;
 
 export function resetBudget(): void {
   tokensUsed = 0;
+  validatedCount = 0;
+  circuitOpen = false;
 }
 
 export function budgetUsed(): number {
   return tokensUsed;
 }
 
+export function validatedCalls(): number {
+  return validatedCount;
+}
+
+export function markValidated(): void {
+  validatedCount += 1;
+}
+
+export function providerIdentity(): string {
+  return JSON.stringify([
+    config.ai.baseUrl,
+    [config.ai.model, ...config.ai.fallbackModels],
+    config.ai.reasoningEffort,
+    config.ai.tokenField,
+  ]);
+}
+
 export function isAiEnabled(): boolean {
-  return config.ai.enabled && Boolean(config.ai.apiKey);
+  return (config.ai.enabled || config.ai.verify) && Boolean(config.ai.apiKey);
 }
 
 interface ChatResponse {
   choices?: { message?: { content?: string } }[];
   usage?: { total_tokens?: number };
+}
+
+function validateBaseUrl(raw: string): string {
+  const url = new URL(raw);
+  const isLocal =
+    url.protocol === 'http:' &&
+    process.env.GITHUB_ACTIONS !== 'true' &&
+    ['localhost', '127.0.0.1'].includes(url.hostname);
+  if (url.protocol !== 'https:' && !isLocal) {
+    throw new Error('AI_API_BASE_URL must use HTTPS');
+  }
+  if (url.username || url.password || url.search || url.hash) {
+    throw new Error('AI_API_BASE_URL must not contain credentials, query, or hash');
+  }
+  return url.href.replace(/\/+$/, '');
 }
 
 function extractJson(raw: string): unknown {
@@ -58,17 +94,29 @@ function extractJson(raw: string): unknown {
   return JSON.parse(text.slice(start, end + 1));
 }
 
-async function callOnce(model: string, messages: ChatMessage[], temperature: number, maxTokens: number, jsonMode: boolean): Promise<unknown> {
+async function callOnce(
+  endpoint: string,
+  model: string,
+  messages: ChatMessage[],
+  temperature: number,
+  maxTokens: number,
+  jsonMode: boolean,
+): Promise<unknown> {
   const body: Record<string, unknown> = {
     model,
     messages,
-    temperature,
-    max_tokens: maxTokens,
+    [config.ai.tokenField]: maxTokens,
   };
+  if (config.ai.reasoningEffort) {
+    body.reasoning_effort = config.ai.reasoningEffort;
+  } else {
+    body.temperature = temperature;
+  }
   if (jsonMode) body.response_format = { type: 'json_object' };
 
-  const res = await fetch(`${config.ai.baseUrl}/chat/completions`, {
+  const res = await fetch(`${endpoint}/chat/completions`, {
     method: 'POST',
+    redirect: 'error',
     headers: {
       'content-type': 'application/json',
       authorization: `Bearer ${config.ai.apiKey}`,
@@ -93,27 +141,40 @@ async function callOnce(model: string, messages: ChatMessage[], temperature: num
 
 /**
  * 调用兼容 OpenAI 协议的模型服务，返回已解析的 JSON。
- * 失败时按模型回退链重试；不可用时返回 null，让调用方降级到规则模式。
+ * 支持模型回退链、JSON 模式降级、401/403/429 熔断以及 token 预算控制。
  */
 export async function chatJSON(
   messages: ChatMessage[],
   options: { temperature?: number; maxTokens?: number } = {},
 ): Promise<unknown | null> {
-  if (!isAiEnabled()) return null;
+  if (!isAiEnabled() || circuitOpen) return null;
   if (tokensUsed >= config.ai.tokenBudgetPerRun) return null;
 
-  const models = [config.ai.model, ...config.ai.fallbackModels];
+  let endpoint: string;
+  try {
+    endpoint = validateBaseUrl(config.ai.baseUrl);
+  } catch (error) {
+    console.warn('[ai] invalid base URL:', (error as Error).message);
+    circuitOpen = true;
+    return null;
+  }
+
+  const models = [...new Set([config.ai.model, ...config.ai.fallbackModels].filter(Boolean))];
   const temperature = options.temperature ?? config.ai.temperature;
-  const maxTokens = options.maxTokens ?? 900;
+  const maxTokens = options.maxTokens ?? config.ai.maxTokens;
 
   for (const model of models) {
     for (const jsonMode of [true, false]) {
       await limiter.acquire();
       try {
-        return await callOnce(model, messages, temperature, maxTokens, jsonMode);
+        return await callOnce(endpoint, model, messages, temperature, maxTokens, jsonMode);
       } catch (error) {
         const status = (error as { status?: number }).status;
-        // 模型不支持 JSON 模式时退回普通模式再试一次
+        if (status === 401 || status === 403 || status === 429) {
+          console.warn(`[ai] circuit opened on HTTP ${status}`);
+          circuitOpen = true;
+          return null;
+        }
         if (jsonMode && (status === 400 || status === 422)) continue;
         console.warn(`[ai] model ${model} failed:`, (error as Error).message);
         break;

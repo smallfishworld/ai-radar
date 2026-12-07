@@ -1,8 +1,12 @@
 node_modules
-build
 dist
+build
 .env
-.env.local
+.data-branch
 .DS_Store
 *.log
-npm-debug.log*
+playwright-report
+test-results
+public/data
+public/feed.xml
+public/llms.txt

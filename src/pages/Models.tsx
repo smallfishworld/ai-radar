@@ -151,7 +151,13 @@ export function Models() {
                       </a>
                       <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-faint">
                         <span>{model.vendor}</span>
-                        {model.verified ? <Badge tone="accent">{t('models.verified')}</Badge> : <Badge>{t('models.unverified')}</Badge>}
+                        {model.verified ? (
+                          <Badge tone="accent">{t('models.verified')}</Badge>
+                        ) : model.catalogSource === 'openrouter' ? (
+                          <Badge>OpenRouter Sync</Badge>
+                        ) : (
+                          <Badge>{t('models.unverified')}</Badge>
+                        )}
                         {model.openSource && <Badge tone="accent">{t('models.open')}</Badge>}
                       </div>
                     </div>

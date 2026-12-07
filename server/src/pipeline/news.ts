@@ -38,6 +38,7 @@ export function makeNewsItem(raw: RawItem, now = Date.now()): NewsItem {
     title: truncate(raw.title, 220),
     titleZh: null,
     summary: extractiveSummary(raw.summary || raw.title, 220),
+    summaryEn: null,
     url,
     source: raw.source,
     sourceType: raw.sourceType,
@@ -48,17 +49,53 @@ export function makeNewsItem(raw: RawItem, now = Date.now()): NewsItem {
     importance: score.importance,
     heat: score.heat,
     impact: null,
+    impactEn: null,
     outlook: null,
+    outlookEn: null,
     advice: null,
+    adviceEn: null,
     analysisMode: 'heuristic',
+    analysisOrigin: 'heuristic',
     analysisConfidence: 0.45,
     alsoReportedBy: [],
     credibility,
     language: raw.language ?? detectLanguage(combined),
+    ...(raw.paperMeta ? { paperMeta: raw.paperMeta } : {}),
   };
 }
 
+const ENTITY_PATTERNS: [string, RegExp][] = [
+  ['gpt', /\bgpt[-\s]?(\d+(?:\.\d+)?(?:\s?(?:mini|nano|pro|turbo|o))?)\b/i],
+  ['o-series', /\bopenai\s+o(\d+(?:[-\s]mini|[-\s]pro)?)\b/i],
+  ['claude', /\bclaude[-\s]?(\d+(?:\.\d+)?(?:\s?(?:opus|sonnet|haiku))?)\b/i],
+  ['gemini', /\bgemini[-\s]?(\d+(?:\.\d+)?(?:\s?(?:pro|flash|ultra|nano))?)\b/i],
+  ['deepseek', /\bdeepseek[-\s]?([vr]\d+(?:\.\d+)?|coder|prover)\b/i],
+  ['qwen', /\bqwen[-\s]?(\d+(?:\.\d+)?(?:[-\s]?coder|[-\s]?vl|[-\s]?max)?)\b/i],
+  ['llama', /\bllama[-\s]?(\d+(?:\.\d+)?)\b/i],
+  ['grok', /\bgrok[-\s]?(\d+(?:\.\d+)?)\b/i],
+  ['glm', /\bglm[-\s]?(\d+(?:\.\d+)?)\b/i],
+  ['kimi', /\bkimi[-\s]?(k\d+(?:\.\d+)?|vl)\b/i],
+];
+
+const LAUNCH_SIGNAL =
+  /(?:\b(?:introduc\w*|unveil\w*|launch\w*|release\w*|announc\w*|open.?source|open.?weights)\b|发布|推出|开源|上线|正式开放)/i;
+
+/**
+ * 跨语言核心实体指纹：用于识别中英文不同媒体报道的同一重磅模型发布事件。
+ */
+export function extractEntityKey(title: string): string | null {
+  if (!LAUNCH_SIGNAL.test(title)) return null;
+  for (const [family, regex] of ENTITY_PATTERNS) {
+    const match = title.match(regex);
+    if (match?.[1]) {
+      return `${family}:${match[1].toLowerCase().replace(/\s+/g, '-')}`;
+    }
+  }
+  return null;
+}
+
 const THREE_DAYS = 72 * 36e5;
+const TWO_DAYS = 48 * 36e5;
 
 export function ingestNews(state: StoreState, items: RawItem[], now = Date.now()): number {
   const existingIds = new Set(state.news.map((n) => n.id));
@@ -68,17 +105,25 @@ export function ingestNews(state: StoreState, items: RawItem[], now = Date.now()
     const item = makeNewsItem(raw, now);
     if (existingIds.has(item.id)) continue;
 
-    // 跨来源相似事件聚合：同一事件的多篇报道合并为一条，并提升重要度
-    const similar = state.news.find(
-      (n) =>
-        Math.abs(Date.parse(n.publishedAt) - Date.parse(item.publishedAt)) < THREE_DAYS &&
-        titleSimilarity(n.title, item.title) >= 0.62,
-    );
+    const itemTime = Date.parse(item.publishedAt);
+    const itemEntity = extractEntityKey(item.title);
+
+    // 跨来源相似事件聚合：同语言标题 Jaccard >= 0.62 或 跨语言同实体发布事件（48h 内）
+    const similar = state.news.find((n) => {
+      const diff = Math.abs(Date.parse(n.publishedAt) - itemTime);
+      if (diff < THREE_DAYS && titleSimilarity(n.title, item.title) >= 0.62) return true;
+      if (itemEntity && diff < TWO_DAYS && extractEntityKey(n.title) === itemEntity) return true;
+      return false;
+    });
     if (similar) {
       if (similar.source !== item.source && !similar.alsoReportedBy.includes(item.source)) {
         similar.alsoReportedBy.push(item.source);
         similar.importance = clamp(similar.importance + 4);
         similar.heat = clamp(similar.heat + 3);
+      }
+      // 如果新条目是中文且原条目尚无中文标题，顺手补齐 titleZh
+      if (!similar.titleZh && item.language === 'zh' && similar.language !== 'zh') {
+        similar.titleZh = item.title;
       }
       existingIds.add(item.id);
       continue;

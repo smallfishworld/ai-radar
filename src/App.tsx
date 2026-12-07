@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react';
 import type { NewsItem } from './types';
-import { fetchApi } from './lib/api';
+import { fetchApi, staticUrl } from './lib/api';
 import { useFavorites } from './lib/favorites';
 import { useI18n } from './lib/i18n';
 import { useRoute } from './lib/router';
+import { useWatchlist } from './lib/watchlist';
 import { TopBar } from './components/TopBar';
 import { SearchPalette } from './components/SearchPalette';
 import { NewsDetail } from './components/NewsDetail';
@@ -15,10 +16,13 @@ import { Models } from './pages/Models';
 import { Tools } from './pages/Tools';
 import { Trends } from './pages/Trends';
 import { Archive } from './pages/Archive';
+import { Saved } from './pages/Saved';
+import { Settings } from './pages/Settings';
 
 export default function App() {
   const { path, navigate } = useRoute();
-  const { favorites, toggle } = useFavorites();
+  const { favorites, toggle, clear: clearFavorites } = useFavorites();
+  const { keywords: watchlist, add: addWatch, remove: removeWatch } = useWatchlist();
   const { t } = useI18n();
   const [searchOpen, setSearchOpen] = useState(false);
   const [active, setActive] = useState<NewsItem | null>(null);
@@ -44,13 +48,24 @@ export default function App() {
       .catch(() => undefined);
   }
 
-  const pages = {
-    '/': <Home navigate={navigate} onOpenItem={openItem} favorites={favorites} toggleFavorite={toggle} />,
+  const pages: Record<string, JSX.Element> = {
+    '/': (
+      <Home
+        navigate={navigate}
+        onOpenItem={openItem}
+        favorites={favorites}
+        toggleFavorite={toggle}
+        watchlist={watchlist}
+      />
+    ),
     '/feed': (
       <Feed
         onOpenItem={openItem}
         favorites={favorites}
         toggleFavorite={toggle}
+        watchlist={watchlist}
+        onAddWatch={addWatch}
+        onRemoveWatch={removeWatch}
         initialQuery={feedQuery}
       />
     ),
@@ -59,7 +74,16 @@ export default function App() {
     '/tools': <Tools />,
     '/trends': <Trends />,
     '/archive': <Archive onOpenItem={openItem} favorites={favorites} toggleFavorite={toggle} />,
-  } as Record<string, JSX.Element>;
+    '/saved': (
+      <Saved
+        onOpenItem={openItem}
+        favorites={favorites}
+        toggleFavorite={toggle}
+        clearFavorites={clearFavorites}
+      />
+    ),
+    '/settings': <Settings />,
+  };
 
   return (
     <div className="flex min-h-full flex-col">
@@ -67,7 +91,7 @@ export default function App() {
         path={path}
         navigate={navigate}
         onSearch={() => setSearchOpen(true)}
-        onRefreshed={() => window.location.reload()}
+        savedCount={favorites.size}
       />
 
       <main className="flex-1">{pages[path] ?? pages['/']}</main>
@@ -83,12 +107,18 @@ export default function App() {
           </div>
           <div className="flex flex-wrap items-center gap-4 text-[11px] text-faint">
             <span>{t('footer.disclaimer')}</span>
-            <a href="/api/export" className="link-underline text-muted hover:text-ink">
+            <a href={staticUrl('feed.xml')} target="_blank" rel="noreferrer" className="link-underline text-muted hover:text-ink">
+              RSS
+            </a>
+            <a href={staticUrl('llms.txt')} target="_blank" rel="noreferrer" className="link-underline text-muted hover:text-ink">
+              llms.txt
+            </a>
+            <a href={staticUrl('data/latest.json')} target="_blank" rel="noreferrer" className="link-underline text-muted hover:text-ink">
               {t('footer.export')}
             </a>
-            <a href="/api/sources" target="_blank" rel="noreferrer" className="link-underline text-muted hover:text-ink">
+            <button onClick={() => navigate('/settings')} className="link-underline text-muted hover:text-ink">
               {t('home.sources')}
-            </a>
+            </button>
           </div>
         </div>
       </footer>

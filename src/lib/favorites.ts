@@ -13,7 +13,12 @@ function read(): string[] {
   }
 }
 
-export function useFavorites(): { favorites: Set<string>; toggle: (id: string) => void; has: (id: string) => boolean } {
+export function useFavorites(): {
+  favorites: Set<string>;
+  toggle: (id: string) => void;
+  has: (id: string) => boolean;
+  clear: () => void;
+} {
   const [list, setList] = useState<string[]>(read);
 
   useEffect(() => {
@@ -28,6 +33,8 @@ export function useFavorites(): { favorites: Set<string>; toggle: (id: string) =
     setList((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [id, ...prev].slice(0, 300)));
   }, []);
 
+  const clear = useCallback(() => setList([]), []);
+
   const favorites = new Set(list);
-  return { favorites, toggle, has: (id: string) => favorites.has(id) };
+  return { favorites, toggle, has: (id: string) => favorites.has(id), clear };
 }

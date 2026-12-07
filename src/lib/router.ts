@@ -1,40 +1,45 @@
 import { useCallback, useEffect, useState } from 'react';
 
-export const ROUTES = ['/', '/feed', '/repos', '/models', '/tools', '/trends', '/archive'] as const;
+export const ROUTES = [
+  '/',
+  '/feed',
+  '/repos',
+  '/models',
+  '/tools',
+  '/trends',
+  '/archive',
+  '/saved',
+  '/settings',
+] as const;
+
+function parseHashPath(): string {
+  const raw = window.location.hash.replace(/^#/, '');
+  const pathname = raw.split('?')[0] || '/';
+  if (pathname === '' || pathname === '/') return '/';
+  const normalized = pathname.startsWith('/') ? pathname : `/${pathname}`;
+  return (ROUTES as readonly string[]).includes(normalized) ? normalized : '/';
+}
 
 export function useRoute(): { path: string; navigate: (to: string) => void } {
-  const [path, setPath] = useState(() => window.location.pathname);
+  const [path, setPath] = useState<string>(parseHashPath);
 
   useEffect(() => {
-    const onPop = () => setPath(window.location.pathname);
-    window.addEventListener('popstate', onPop);
-    return () => window.removeEventListener('popstate', onPop);
+    const onHash = () => setPath(parseHashPath());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
   const navigate = useCallback((to: string) => {
-    const [pathname, search] = to.split('?');
-    if (window.location.pathname === pathname && search) {
-      window.history.replaceState({}, '', to);
-      setPath(pathname);
-      return;
-    }
-    if (window.location.pathname === pathname) {
+    const normalized = to.startsWith('/') ? to : `/${to}`;
+    const targetHash = `#${normalized}`;
+    if (window.location.hash === targetHash) {
       window.scrollTo({ top: 0, behavior: 'smooth' });
       return;
     }
-    window.history.pushState({}, '', to);
-    setPath(pathname);
+    window.location.hash = targetHash;
+    setPath(normalized.split('?')[0] || '/');
     window.scrollTo({ top: 0 });
   }, []);
 
   return { path, navigate };
-}
-
-export function useQueryParam(name: string): string {
-  const [value, setValue] = useState(() => new URLSearchParams(window.location.search).get(name) ?? '');
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    setValue(params.get(name) ?? '');
-  }, [name]);
-  return value;
 }

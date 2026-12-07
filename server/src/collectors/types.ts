@@ -1,4 +1,4 @@
-import type { Category, Repo } from '../types';
+import type { Category, PaperMeta, Repo } from '../types';
 
 export interface RawItem {
   title: string;
@@ -9,10 +9,11 @@ export interface RawItem {
   sourceType: 'api' | 'rss' | 'atom' | 'curated';
   suggestedCategory?: Category;
   tags?: string[];
-  /** 原始互动信号（HN points、HF downloads 等），用于计算热度 */
+  /** 原始互动信号（HN points、HF downloads、Daily Papers upvotes 等），用于计算热度 */
   engagement?: number;
   engagementLabel?: string;
   language?: 'en' | 'zh' | 'other';
+  paperMeta?: PaperMeta;
 }
 
 export interface CollectorResult {

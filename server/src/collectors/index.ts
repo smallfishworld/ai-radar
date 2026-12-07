@@ -1,6 +1,7 @@
 import { arxivCollector } from './arxiv';
 import { feedCollectors } from './feeds';
 import { githubReleasesCollector, githubReposCollector } from './github';
+import { hfPapersCollector } from './hf-papers';
 import { hfSpacesCollector } from './hf-spaces';
 import { hnCollector } from './hn';
 import { huggingfaceCollector } from './huggingface';
@@ -14,7 +15,8 @@ export const collectors: Collector[] = [
   showHnCollector,
   // 官方与媒体 RSS / Atom
   ...feedCollectors,
-  // 研究
+  // 研究（含社区点赞与代码联动的 HF Daily Papers + arXiv）
+  hfPapersCollector,
   arxivCollector,
   // 开源生态
   huggingfaceCollector,

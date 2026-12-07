@@ -26,12 +26,20 @@ export const CATEGORY_IDS: Category[] = [
 ];
 
 export type AnalysisMode = 'ai' | 'heuristic';
+export type AnalysisOrigin = 'model-api' | 'cloud-task' | 'heuristic';
+
+export interface PaperMeta {
+  arxivId?: string;
+  upvotes?: number;
+  repoUrl?: string | null;
+}
 
 export interface NewsItem {
   id: string;
   title: string;
   titleZh: string | null;
   summary: string;
+  summaryEn?: string | null;
   url: string;
   source: string;
   sourceType: 'api' | 'rss' | 'atom' | 'curated';
@@ -42,15 +50,21 @@ export interface NewsItem {
   importance: number;
   heat: number;
   impact: string | null;
+  impactEn?: string | null;
   outlook: string | null;
+  outlookEn?: string | null;
   advice: string | null;
+  adviceEn?: string | null;
   analysisMode: AnalysisMode;
+  analysisOrigin?: AnalysisOrigin;
   analysisConfidence: number;
   /** 同一事件被多个来源报道时聚合的附加来源 */
   alsoReportedBy: string[];
   /** 可信度 0-100，来自来源白名单 */
   credibility: number;
   language: 'en' | 'zh' | 'other';
+  /** 论文类信号的附加元数据（如 HF Daily Papers 社区点赞与关联代码库） */
+  paperMeta?: PaperMeta;
 }
 
 export interface RepoSnapshot {
@@ -74,6 +88,11 @@ export interface Repo {
   pushedAt: string;
   activity: 'very-active' | 'active' | 'moderate' | 'quiet' | 'unknown';
   valueAnalysis: string | null;
+  summaryZh?: string | null;
+  summaryEn?: string | null;
+  highlights?: string[];
+  useCaseZh?: string | null;
+  analysisMode?: AnalysisMode;
   snapshots: RepoSnapshot[];
   growthDay: number | null;
   growthWeek: number | null;
@@ -97,6 +116,8 @@ export interface ModelInfo {
   /** 参数与价格是否来自官方可核验来源 */
   verified: boolean;
   note: string | null;
+  catalogSource?: 'manual' | 'openrouter' | 'litellm';
+  syncedAt?: string | null;
 }
 
 export type ToolCategory =
@@ -138,11 +159,20 @@ export interface SourceHealth {
   consecutiveFailures: number;
 }
 
+export interface ReportBasisItem {
+  id?: string;
+  title: string;
+  url: string;
+  source: string;
+}
+
 export interface Digest {
   date: string;
   itemIds: string[];
   headlineId: string | null;
   insight: string;
+  insightEn?: string | null;
+  basis?: ReportBasisItem[];
   coverage: {
     itemCount: number;
     sourceCount: number;
@@ -151,17 +181,74 @@ export interface Digest {
   };
   generatedAt: string;
   mode: AnalysisMode;
+  origin?: AnalysisOrigin;
 }
 
 export interface WeeklyReport {
   weekKey: string;
   title: string;
   summary: string;
+  summaryEn?: string | null;
   bullets: string[];
+  bulletsEn?: string[];
+  basis?: ReportBasisItem[];
   topTags: { tag: string; count: number }[];
   coverageNote: string;
   generatedAt: string;
   mode: AnalysisMode;
+  origin?: AnalysisOrigin;
+}
+
+export interface HistoryIndexEntry {
+  day: string;
+  count: number;
+  avgImportance: number;
+  categories: Record<string, number>;
+  tags: Record<string, number>;
+  vendors: Record<string, number>;
+  sources: Record<string, number>;
+  asOf?: string;
+  online?: number;
+  total?: number;
+}
+
+export interface HistoryDaySnapshot {
+  day: string;
+  updatedAt: string;
+  health: SourceHealth[];
+  repos: { id: string; fullName: string; stars: number; forks: number }[];
+  newsCount: number;
+}
+
+export interface PublicationDay {
+  day: string;
+  news: NewsItem[];
+  digest?: Digest | null;
+}
+
+export interface ReportsPayload {
+  digests: Record<string, Digest>;
+  weekly: Record<string, WeeklyReport>;
+}
+
+export interface LatestPayload {
+  schema: number;
+  updatedAt: string;
+  lastRunAt: string;
+  lastRunStatus: 'idle' | 'running' | 'ok' | 'partial' | 'failed';
+  analysisMode: 'api' | 'task' | 'aggregate';
+  aiEnabled: boolean;
+  aiModel: string | null;
+  news: NewsItem[];
+  repos: Repo[];
+  models: ModelInfo[];
+  tools: ToolInfo[];
+  sources: SourceHealth[];
+  digest: Digest;
+  weeklyReport: WeeklyReport;
+  publications: string[];
+  historyDays: string[];
+  runs: RunLog[];
 }
 
 export interface RunLog {

@@ -101,6 +101,8 @@ export const githubReposCollector: Collector = {
   },
 };
 
+const UNSTABLE_RELEASE = /(?:^|[.\s_0-9-])(?:alpha|beta|rc|nightly|canary|preview|pre-release|dev)(?:\d|[.\s_-]|$)/i;
+
 export const githubReleasesCollector: Collector = {
   id: 'github-releases',
   name: 'GitHub Releases',
@@ -111,12 +113,13 @@ export const githubReleasesCollector: Collector = {
     for (const repo of GITHUB_RELEASE_WATCHLIST) {
       try {
         const releases = await fetchJSON<GithubRelease[]>(
-          `https://api.github.com/repos/${repo}/releases?per_page=2`,
+          `https://api.github.com/repos/${repo}/releases?per_page=3`,
           { headers: authHeaders(), timeoutMs: 15000 },
         );
         for (const release of releases ?? []) {
           if (release.draft || release.prerelease || !release.published_at) continue;
           const version = release.tag_name;
+          if (UNSTABLE_RELEASE.test(version) || UNSTABLE_RELEASE.test(release.name ?? '')) continue;
           const body = (release.body ?? '').replace(/\r/g, '');
           items.push({
             title: `${repo} 发布 ${version}`,

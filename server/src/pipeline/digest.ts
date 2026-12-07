@@ -34,10 +34,20 @@ export function selectDailyItems(state: StoreState, date: string, now = Date.now
 
 export function buildDigest(state: StoreState, date: string, now = Date.now()): Digest {
   const pool = selectDailyItems(state, date, now);
-  const ranked = pool
+  const sorted = pool
     .slice()
-    .sort((a, b) => b.importance * 0.6 + b.heat * 0.4 - (a.importance * 0.6 + a.heat * 0.4))
-    .slice(0, 10);
+    .sort((a, b) => b.importance * 0.6 + b.heat * 0.4 - (a.importance * 0.6 + a.heat * 0.4));
+
+  // 单源配额控制：每日精选前 10 条中，同一来源最多占 3 条，防止高频源刷屏
+  const ranked: NewsItem[] = [];
+  const sourceCounts = new Map<string, number>();
+  for (const item of sorted) {
+    const count = sourceCounts.get(item.source) ?? 0;
+    if (count >= 3 && sorted.length > 12) continue;
+    sourceCounts.set(item.source, count + 1);
+    ranked.push(item);
+    if (ranked.length >= 10) break;
+  }
 
   const categories = countBy(pool, (i) => i.category);
   const tags = countBy(
@@ -50,15 +60,28 @@ export function buildDigest(state: StoreState, date: string, now = Date.now()): 
     .join('、');
   const topTags = topEntries(tags, 5).map(([tag]) => tag).join('、');
 
+  const basis = ranked.slice(0, 10).map((item) => ({
+    id: item.id,
+    title: item.titleZh ?? item.title,
+    url: item.url,
+    source: item.source,
+  }));
+
   const insight = pool.length
-    ? `本期覆盖 ${pool.length} 条信号、${sources.size} 个来源，主要分布在${topCats}。高频技术标签：${topTags || '暂无'}。统计口径为已成功采集并通过去重的条目，规则模式不做语义推断。`
-    : '当前时间窗口内暂无已采集信号。数据源仍在持续拉取，稍后再试或手动触发采集。';
+    ? `本期覆盖 ${pool.length} 条信号、${sources.size} 个来源，主要分布在${topCats}。高频技术标签：${topTags || '暂无'}。头条聚焦「${basis[0]?.title ?? ''}」[1]。`
+    : '当前时间窗口内暂无已采集信号。数据源仍在持续拉取，稍后再试。';
+
+  const insightEn = pool.length
+    ? `Covered ${pool.length} signals from ${sources.size} sources. Top tags: ${topTags || 'N/A'}. Lead story: "${ranked[0]?.title ?? ''}" [1].`
+    : 'No collected signals in the current time window yet.';
 
   return {
     date,
     itemIds: ranked.map((i) => i.id),
     headlineId: ranked[0]?.id ?? null,
     insight,
+    insightEn,
+    basis,
     coverage: {
       itemCount: pool.length,
       sourceCount: sources.size,
@@ -67,6 +90,7 @@ export function buildDigest(state: StoreState, date: string, now = Date.now()): 
     },
     generatedAt: isoNow(),
     mode: 'heuristic',
+    origin: 'heuristic',
   };
 }
 
@@ -112,16 +136,32 @@ export function buildWeeklyReport(state: StoreState, key = weekKey(), now = Date
     bullets.push('GitHub 增长趋势：历史快照不足 7 天，暂不展示增长结论，避免虚构数据。');
   }
 
+  const basisItems = pool
+    .slice()
+    .sort((a, b) => b.importance - a.importance)
+    .slice(0, 12);
+  const basis = basisItems.map((item) => ({
+    id: item.id,
+    title: item.titleZh ?? item.title,
+    url: item.url,
+    source: item.source,
+  }));
+
   return {
     weekKey: key,
     title: `${key} AI 行业周观察`,
     summary: pool.length
-      ? `本周累计采集 ${pool.length} 条信号，覆盖 ${sources.size} 个来源。以下结论基于已入库数据的规则统计，未启用 AI 语义分析。`
+      ? `本周累计采集 ${pool.length} 条信号，覆盖 ${sources.size} 个来源。核心关注围绕「${basis[0]?.title ?? ''}」[1] 等事件展开。`
       : '本周暂无已采集数据。',
+    summaryEn: pool.length
+      ? `Collected ${pool.length} signals from ${sources.size} sources this week, led by "${basisItems[0]?.title ?? ''}" [1].`
+      : 'No signals collected this week yet.',
     bullets,
+    basis,
     topTags: topTags.map(([tag, count]) => ({ tag, count })),
     coverageNote: `数据覆盖：${pool.length} 条情报 / ${sources.size} 个来源 / 近 7 天（截至 ${new Date(now).toISOString().slice(0, 16).replace('T', ' ')} UTC）`,
     generatedAt: isoNow(),
     mode: 'heuristic',
+    origin: 'heuristic',
   };
 }

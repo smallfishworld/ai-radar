@@ -4,9 +4,11 @@ import type { Overview } from '../types';
 import { useApi } from '../lib/api';
 import { useI18n } from '../lib/i18n';
 import { formatDateTime, formatNumber, relativeTime, todayLabel } from '../lib/format';
-import { CategoryBars, TagBars, TrendArea } from '../components/Charts';
+import { CategoryBars, TrendArea } from '../components/Charts';
+import { CitedText } from '../components/CitedText';
 import { ModelItem, RepoCard } from '../components/Cards';
 import { NewsRow } from '../components/NewsRow';
+import { matchesWatchlist } from '../lib/watchlist';
 import { Badge, EmptyState, ErrorState, LoadingBlock, Panel, SectionHeader, Skeleton } from '../components/ui';
 
 export function Home({
@@ -14,11 +16,13 @@ export function Home({
   onOpenItem,
   favorites,
   toggleFavorite,
+  watchlist = [],
 }: {
   navigate: (to: string) => void;
   onOpenItem: (item: NewsItem) => void;
   favorites: Set<string>;
   toggleFavorite: (id: string) => void;
+  watchlist?: string[];
 }) {
   const { t, lang, category } = useI18n();
   const { data, loading, error, reload } = useApi<Overview>('/api/overview', { pollMs: 120000 });
@@ -50,6 +54,13 @@ export function Home({
 
   const { stats, headline, picks, digest, recentNews, repos, models, trends, report, sourceHealth } = data;
   const aiEnabled = stats.analysisMode === 'ai';
+  const itemLookup = new Map([...picks, ...recentNews, ...(headline ? [headline] : [])].map((n) => [n.id, n]));
+  const openById = (id: string) => {
+    const found = itemLookup.get(id);
+    if (found) onOpenItem(found);
+  };
+  const insightText = lang === 'en' && digest.insightEn ? digest.insightEn : digest.insight;
+  const reportSummaryText = lang === 'en' && report.summaryEn ? report.summaryEn : report.summary;
 
   return (
     <div>
@@ -161,6 +172,7 @@ export function Home({
                       onOpen={onOpenItem}
                       favorited={favorites.has(item.id)}
                       onToggleFavorite={toggleFavorite}
+                      matchedKeywords={matchesWatchlist(item, watchlist)}
                     />
                   ))}
                 </div>
@@ -205,7 +217,12 @@ export function Home({
                   <Badge tone="accent">{report.mode === 'ai' ? t('mode.ai') : t('mode.heuristic')}</Badge>
                   <span className="text-[11.5px] text-faint">{report.weekKey}</span>
                 </div>
-                <p className="mt-3 text-[13px] leading-[1.8] text-ink/90">{report.summary}</p>
+                <CitedText
+                  text={reportSummaryText}
+                  basis={report.basis}
+                  onSelectId={openById}
+                  className="mt-3 text-[13px] leading-[1.8] text-ink/90"
+                />
                 <ul className="mt-3 space-y-2">
                   {report.bullets.map((b) => (
                     <li key={b} className="flex gap-2 text-[12.5px] leading-relaxed text-muted">
@@ -224,7 +241,12 @@ export function Home({
               <div className="mb-2 flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-[0.08em] text-faint">
                 <Sparkles size={12} /> {t('home.insight')}
               </div>
-              <p className="prose-cn text-[12.5px] leading-[1.8] text-ink/90">{digest.insight}</p>
+              <CitedText
+                text={insightText}
+                basis={digest.basis}
+                onSelectId={openById}
+                className="prose-cn text-[12.5px] leading-[1.8] text-ink/90"
+              />
               <div className="mt-3 flex items-center justify-between border-t border-line pt-2.5 text-[11px] text-faint">
                 <span>{digest.mode === 'ai' ? t('mode.ai') : t('mode.heuristic')}</span>
                 <span className="num">

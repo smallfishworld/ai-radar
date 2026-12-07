@@ -1,0 +1,135 @@
+name: Collect, test and deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      verify_ai:
+        description: Require at least one newly validated AI API response in this run
+        type: boolean
+        default: false
+      editorial_json:
+        description: Optional structured bilingual AI analysis JSON from an authorized cloud task
+        type: string
+        required: false
+  schedule:
+    - cron: "0 0 * * *" # 北京时间 08:00 (UTC 00:00)
+    - cron: "0 9 * * *" # 北京时间 17:00 (UTC 09:00)
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  models: read
+
+concurrency:
+  group: ai-radar-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck and unit tests
+        run: |
+          npm run typecheck
+          npm test
+
+      - name: Restore persisted data branch (if exists)
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data:data --depth 1
+            git worktree add .data-branch data
+            mkdir -p public/data
+            cp -R .data-branch/data/. public/data/ || true
+          else
+            git worktree add --orphan -b data .data-branch
+          fi
+
+      - name: Configure Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Collect intelligence shards, RSS, and llms.txt
+        timeout-minutes: 8
+        run: npm run collect
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_MODELS_ENABLED: ${{ vars.GITHUB_MODELS_ENABLED }}
+          SITE_URL: ${{ steps.pages.outputs.origin }}${{ steps.pages.outputs.base_path }}/
+          AI_ANALYSIS_MODE: ${{ vars.AI_ANALYSIS_MODE }}
+          AI_VERIFY: ${{ inputs.verify_ai }}
+          RADAR_EDITORIAL_JSON: ${{ inputs.editorial_json }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_API_BASE_URL: ${{ vars.AI_API_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_FALLBACK_MODELS: ${{ vars.AI_FALLBACK_MODELS }}
+          AI_TOKEN_FIELD: ${{ vars.AI_TOKEN_FIELD }}
+          AI_REASONING_EFFORT: ${{ vars.AI_REASONING_EFFORT }}
+          AI_MAX_TOKENS: ${{ vars.AI_MAX_TOKENS }}
+          AI_REQUEST_LIMIT: ${{ vars.AI_REQUEST_LIMIT }}
+          AI_MAX_CONCURRENCY: ${{ vars.AI_MAX_CONCURRENCY }}
+          AI_TIMEOUT_MS: ${{ vars.AI_TIMEOUT_MS }}
+          CATALOG_SYNC_ENABLED: ${{ vars.CATALOG_SYNC_ENABLED }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          RADAR_WEBHOOK_URL: ${{ secrets.RADAR_WEBHOOK_URL }}
+          NOTIFY_MIN_IMPORTANCE: ${{ vars.NOTIFY_MIN_IMPORTANCE }}
+          NOTIFY_MAX_ITEMS: ${{ vars.NOTIFY_MAX_ITEMS }}
+
+      - name: Build static site
+        run: npm run build
+        env:
+          VITE_BASE: ${{ steps.pages.outputs.base_path }}/
+
+      - name: Run Playwright E2E tests
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e
+
+      - name: Persist collected shards to data branch
+        run: |
+          rm -rf .data-branch/data
+          mkdir -p .data-branch/data
+          cp -R public/data/. .data-branch/data/
+          cp public/feed.xml .data-branch/feed.xml || true
+          cp public/llms.txt .data-branch/llms.txt || true
+          cd .data-branch
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "chore: update intelligence data" && git push origin data)
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
