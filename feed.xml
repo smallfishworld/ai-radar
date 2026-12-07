@@ -6,7 +6,27 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:27:09 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:32:34 GMT</lastBuildDate>
+    <item>
+      <title>Cyclis, Tetris in a Circle</title>
+      <link>https://phaseup.itch.io/cyclis</link>
+      <guid isPermaLink="false">08d9eb15f7cd803f</guid>
+      <pubDate>Mon, 07 Dec 2026 13:30:35 GMT</pubDate>
+      <category>oss</category>
+      <description>I made a small game inspired by Tetris. The pieces start at the center of a circle and fall outwards. The board uses log-polar space, the difficulty curve comes from a simulated player.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Azure integration platform in Terraform, testable without Azure</title>
+      <link>https://github.com/rozekszymon/azure-integration-platform</link>
+      <guid isPermaLink="false">a233e190921d70c6</guid>
+      <pubDate>Mon, 07 Dec 2026 13:28:10 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Azure integration platform in Terraform, testable without Azure（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>NativeTerm – A lightweight native macOS terminal with SSH and SFTP</title>
       <link>https://github.com/wiremangr/NativeTerm</link>
@@ -386,26 +406,6 @@
       <description>评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能
 
 来源：量子位 · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化</title>
-      <link>https://www.qbitai.com/2026/12/515803.html</link>
-      <guid isPermaLink="false">9d8c0b3624c259a0</guid>
-      <pubDate>Mon, 07 Dec 2026 07:47:59 GMT</pubDate>
-      <category>chip</category>
-      <description>算力基础设施发展迎来基于RSI的第三次跃迁
-
-来源：量子位 · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>I&apos;m 16 and built Spotify Wrapped for X/Twitter</title>
-      <link>https://x.heedeo.com/</link>
-      <guid isPermaLink="false">69f2f4fe1dcc7464</guid>
-      <pubDate>Mon, 07 Dec 2026 07:34:02 GMT</pubDate>
-      <category>app</category>
-      <description>hey hn, arjan here. i&apos;m 16. we built spotify wrapped, but for x / twitter.
-
-来源：Show HN · 重要度：54/100</description>
     </item>
   </channel>
 </rss>
