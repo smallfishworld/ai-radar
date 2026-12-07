@@ -52,7 +52,7 @@ export const EditorialSubmissionSchema = z
           analysis: BilingualAnalysisSchema,
         }),
       )
-      .max(200),
+      .max(500),
     reports: z
       .array(
         z.object({
@@ -61,7 +61,7 @@ export const EditorialSubmissionSchema = z
           summary: z.object({ zh: digestText, en: digestText }),
         }),
       )
-      .max(60),
+      .max(100),
     repos: z
       .array(
         z.object({
@@ -70,9 +70,9 @@ export const EditorialSubmissionSchema = z
           analysis: RepoAnalysisSchema,
         }),
       )
-      .max(120)
+      .max(300)
       .optional(),
-    discoveries: z.array(DiscoverySchema).max(50).optional(),
+    discoveries: z.array(DiscoverySchema).max(150).optional(),
   })
   .strict();
 
@@ -251,7 +251,7 @@ export function buildAnalysisQueue(
     .slice()
     .sort((a, b) => b.stars - a.stars)
     .filter((r) => r.analysisMode !== 'ai' && !seenRepoEvidence.has(repoEvidence(r)))
-    .slice(0, 6)
+    .slice(0, 20)
     .map((r) => ({
       id: r.fullName,
       evidence: repoEvidence(r),
@@ -301,8 +301,8 @@ export function mergeEditorialSubmission(
     throw new Error('No analysis entries to import');
   }
 
-  if (incomingDiscoveries.length > 5) {
-    throw new Error('Submission exceeds discovery batch limit (5)');
+  if (incomingDiscoveries.length > 15) {
+    throw new Error('Submission exceeds discovery batch limit (15)');
   }
   const nowMs = now.getTime();
   const validDiscoveries = incomingDiscoveries.filter((d) => {
@@ -343,9 +343,9 @@ export function mergeEditorialSubmission(
   }
 
   return {
-    articles: mergeList(existing.articles, incoming.articles, queue.articles, 8, 200),
-    reports: mergeList(existing.reports, incoming.reports, queue.reports, 3, 60),
-    repos: mergeList(existing.repos ?? [], incomingRepos, queue.repos ?? [], 6, 120),
-    discoveries: [...mergedDiscoveries.values()].slice(-50),
+    articles: mergeList(existing.articles, incoming.articles, queue.articles, 30, 500),
+    reports: mergeList(existing.reports, incoming.reports, queue.reports, 5, 100),
+    repos: mergeList(existing.repos ?? [], incomingRepos, queue.repos ?? [], 20, 300),
+    discoveries: [...mergedDiscoveries.values()].slice(-150),
   };
 }

@@ -117,7 +117,7 @@ test('selectEditorialCandidates enforces per-source quota and release cooldown',
     }),
   ];
 
-  const selected = selectEditorialCandidates(news, now, (i) => i.analysisMode !== 'ai');
+  const selected = selectEditorialCandidates(news, now, (i) => i.analysisMode !== 'ai', 9, 2);
   const openaiCount = selected.filter((c) => c.item.source === 'OpenAI Blog').length;
   assert.equal(openaiCount, 2, 'per-source quota should cap at 2');
   assert.equal(

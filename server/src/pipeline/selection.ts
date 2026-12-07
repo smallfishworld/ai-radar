@@ -69,7 +69,8 @@ export function selectEditorialCandidates(
   news: NewsItem[],
   now: Date,
   eligible: (item: NewsItem) => boolean,
-  maxRegular = 9,
+  maxRegular = 27,
+  maxPerSource = 4,
 ): SelectedCandidate[] {
   const nowMs = now.getTime();
   const releases = new Map<string, { item: NewsItem; time: number }[]>();
@@ -99,7 +100,7 @@ export function selectEditorialCandidates(
   const bySource = new Map<string, number>();
   for (const entry of signals.sort((a, b) => b.score - a.score)) {
     const count = bySource.get(entry.item.source) ?? 0;
-    if (count >= 2) continue;
+    if (count >= maxPerSource) continue;
     bySource.set(entry.item.source, count + 1);
     selected.push(entry);
     if (selected.length >= maxRegular) break;
@@ -131,9 +132,8 @@ export function selectEditorialCandidates(
     });
   }
 
-  const topRelease = releaseOptions.sort((a, b) => b.time - a.time)[0];
-  if (topRelease) {
-    const { time: _time, ...candidate } = topRelease;
+  for (const rel of releaseOptions.sort((a, b) => b.time - a.time).slice(0, 3)) {
+    const { time: _time, ...candidate } = rel;
     selected.push(candidate);
   }
 
