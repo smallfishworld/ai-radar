@@ -6,7 +6,7 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:32:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:39:47 GMT</lastBuildDate>
     <item>
       <title>Cyclis, Tetris in a Circle</title>
       <link>https://phaseup.itch.io/cyclis</link>
@@ -158,14 +158,18 @@
 来源：Show HN · 重要度：52/100</description>
     </item>
     <item>
-      <title>Investor Marc Ganzi blasts Germany&apos;s 50 percent renewable rule for data centers while warning the US grid is tapped out</title>
+      <title>DigitalBridge CEO警告AI数据中心面临电力约束 | Investor Marc Ganzi blasts Germany&apos;s 50 percent renewable rule for data centers while warning the US grid is tapped out</title>
       <link>https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/</link>
       <guid isPermaLink="false">4118d8e52654a9b6</guid>
       <pubDate>Mon, 07 Dec 2026 11:30:28 GMT</pubDate>
-      <category>app</category>
-      <description>DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027.
+      <category>business</category>
+      <description>DigitalBridge首席执行官Marc Ganzi批评德国数据中心可再生能源规则，并警告美国可能最早在2027年面临约20吉瓦电力缺口。这是其个人预测，并非已发生的事实。
 
-来源：The Decoder · 重要度：54/100</description>
+影响分析：算力建设的瓶颈可能不再局限于芯片供应，电网接入、能源结构与区域监管也会影响项目落地。
+
+开发者建议：规划推理服务时应同时评估电力、机房及云资源成本，避免仅依据GPU采购价格估算总体投入。
+
+来源：The Decoder · 重要度：70/100</description>
     </item>
     <item>
       <title>Plumes – AI-text detector and rewriter</title>
@@ -278,14 +282,18 @@
 来源：Show HN · 重要度：51/100</description>
     </item>
     <item>
-      <title>US intelligence wants new limits on AI research that could one day help crack the internet&apos;s encryption</title>
+      <title>美国情报机构考虑限制AI辅助密码学研究 | US intelligence wants new limits on AI research that could one day help crack the internet&apos;s encryption</title>
       <link>https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/</link>
       <guid isPermaLink="false">40049c5edf6ca326</guid>
       <pubDate>Mon, 07 Dec 2026 09:37:20 GMT</pubDate>
-      <category>app</category>
-      <description>The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption.
+      <category>policy</category>
+      <description>据The Decoder报道，美国国家安全局正考虑对AI辅助密码学研究施加限制，背景是Anthropic、OpenAI及Google在可能影响加密安全的数学研究上取得超预期进展。
 
-来源：The Decoder · 重要度：53/100</description>
+影响分析：先进模型的科研能力开始影响数字基础设施的安全治理，研究披露与技术开放之间的矛盾可能加剧。
+
+开发者建议：建议梳理现有加密依赖、制定升级路线，并关注正式监管文件，避免将尚在讨论的措施视为生效规则。
+
+来源：The Decoder · 重要度：78/100</description>
     </item>
     <item>
       <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
@@ -302,10 +310,14 @@
       <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</link>
       <guid isPermaLink="false">d2bec29511143c12</guid>
       <pubDate>Mon, 07 Dec 2026 09:17:40 GMT</pubDate>
-      <category>oss</category>
-      <description>What&apos;s Changed fix(patch): cherry pick d2d10b9 to release/v0.72.0 pr 30415 to patch version v0.72.0 and create version 0.72.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30593 Full Changelog…
+      <category>coding</category>
+      <description>Google Gemini CLI发布v0.72.1，更新说明显示该版本通过将指定提交回移至v0.72.0发布分支制作补丁；队列未提供补丁对应问题的详细说明。
 
-来源：GitHub Releases · 重要度：64/100</description>
+影响分析：补丁发布说明该工具持续进行版本维护，但缺少具体变更详情时无法判断其对不同用户的实际影响。
+
+开发者建议：建议查看完整变更日志与关联提交，在独立环境验证认证、工具调用和现有脚本后再升级正式环境。
+
+来源：GitHub Releases · 重要度：67/100</description>
     </item>
     <item>
       <title>Double-Charge Bench – Do AI agents double-wire $25K on 500s?</title>
@@ -372,10 +384,14 @@
       <link>https://github.com/n8n-io/n8n/releases/tag/v2</link>
       <guid isPermaLink="false">e9f4f48e59fae30b</guid>
       <pubDate>Mon, 07 Dec 2026 08:20:55 GMT</pubDate>
-      <category>oss</category>
-      <description>[2.50.8](https://github.com/n8n io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026 12 07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ([ 46364](https://github.com/n8n io/n8n/issues/…
+      <category>agent</category>
+      <description>n8n发布v2渠道更新，对应2.50.8版本，包含项目删除并转移时的移动权限检查修复；关联stable版本3.4.5则包含输出计数相关修复。
 
-来源：GitHub Releases · 重要度：60/100</description>
+影响分析：工作流自动化平台的权限校验及节点输出语义直接关系到多用户环境的安全性与流程执行正确性。
+
+开发者建议：建议确认当前实例所属发布渠道，备份工作流与配置，重点回归项目权限转移及相关输出处理逻辑。
+
+来源：GitHub Releases · 重要度：70/100</description>
     </item>
     <item>
       <title>n8n-io/n8n 发布 stable</title>
@@ -402,10 +418,14 @@
       <link>https://www.qbitai.com/2026/12/515814.html</link>
       <guid isPermaLink="false">0df766f50b80b9ac</guid>
       <pubDate>Mon, 07 Dec 2026 08:03:39 GMT</pubDate>
-      <category>chip</category>
-      <description>评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能
+      <category>research</category>
+      <description>量子位讨论端侧AI研发中的评测环节，认为评测正由流程末端的单一工序转变为与模型和算力并列的重要能力。队列摘录未给出具体评测数据或统一指标。
 
-来源：量子位 · 重要度：52/100</description>
+影响分析：端侧应用的质量越来越依赖真实设备上的系统级验证，而不仅是模型公开榜单上的单项分数。
+
+开发者建议：建议在目标硬件建立固定输入集和回归测试，同时记录性能、内存、功耗与输出质量等实测指标。
+
+来源：量子位 · 重要度：66/100</description>
     </item>
   </channel>
 </rss>
