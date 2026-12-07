@@ -262,7 +262,8 @@ export function mergeEditorialSubmission(
   incoming: EditorialDrafts,
   queue: AnalysisQueue,
 ): EditorialDrafts {
-  if (!incoming.articles.length && !incoming.reports.length) {
+  const incomingRepos = incoming.repos ?? [];
+  if (!incoming.articles.length && !incoming.reports.length && !incomingRepos.length) {
     throw new Error('No analysis entries to import');
   }
 
@@ -295,5 +296,6 @@ export function mergeEditorialSubmission(
   return {
     articles: mergeList(existing.articles, incoming.articles, queue.articles, 8, 200),
     reports: mergeList(existing.reports, incoming.reports, queue.reports, 3, 60),
+    repos: mergeList(existing.repos ?? [], incomingRepos, queue.repos ?? [], 6, 120),
   };
 }

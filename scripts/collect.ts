@@ -87,6 +87,7 @@ async function main() {
       prevReports.weekly,
       drafts,
       now,
+      previous.repos ?? [],
     );
     drafts = mergeEditorialSubmission(drafts, parsedIncoming, currentQueue);
     await writeJsonAtomic(editorialPath, drafts);
