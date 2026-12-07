@@ -11,6 +11,7 @@ import { config } from '../server/src/config';
 import {
   analyzeNewsWithAI,
   analyzeReposWithAI,
+  applyBilingualAnalysis,
   refineDigestWithAI,
   refineWeeklyWithAI,
 } from '../server/src/ai/analyzer';
@@ -47,7 +48,7 @@ import type {
   StoreState,
   ToolInfo,
 } from '../server/src/types';
-import { isoNow, weekKey } from '../server/src/utils/text';
+import { hashId, isoNow, normalizeUrl, weekKey } from '../server/src/utils/text';
 
 const dataDir = path.resolve(process.cwd(), config.staticDataDir);
 const publicDir = path.dirname(dataDir);
@@ -201,6 +202,53 @@ async function main() {
 
   const created = ingestNews(state, collectedNews, now.getTime());
   ingestRepos(state, collectedRepos);
+
+  // 合入来自 ChatGPT 等云端任务主动采集的新线索（验证 HTTPS 链接真实可达，防止幻觉假链接）
+  let discoveriesImported = 0;
+  for (const disc of drafts.discoveries ?? []) {
+    const normUrl = normalizeUrl(disc.url);
+    const id = hashId(normUrl);
+    let existing = state.news.find((n) => n.id === id);
+    if (!existing) {
+      let reachable = false;
+      try {
+        const res = await fetch(normUrl, {
+          method: 'HEAD',
+          redirect: 'follow',
+          signal: AbortSignal.timeout(5000),
+          headers: { 'user-agent': config.userAgent },
+        });
+        reachable = res.ok || res.status === 403 || res.status === 405;
+      } catch {
+        reachable = false;
+      }
+      if (!reachable) {
+        console.warn(`[editorial] skipped unreachable discovery URL: ${normUrl}`);
+        continue;
+      }
+      ingestNews(
+        state,
+        [
+          {
+            title: disc.title,
+            url: normUrl,
+            summary: disc.analysis.summary.zh,
+            publishedAt: disc.publishedAt,
+            source: disc.source,
+            sourceType: 'curated',
+            suggestedCategory: disc.analysis.category,
+            tags: disc.analysis.tags,
+          },
+        ],
+        now.getTime(),
+      );
+      existing = state.news.find((n) => n.id === id);
+    }
+    if (existing && existing.analysisOrigin !== 'model-api') {
+      applyBilingualAnalysis(existing, disc.analysis, 'cloud-task');
+      discoveriesImported += 1;
+    }
+  }
 
   if (state.news.length === 0) {
     throw new Error('No news data available after collection');

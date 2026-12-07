@@ -16,6 +16,32 @@ const sha256Hex = z.string().regex(/^[a-f0-9]{64}$/);
 const reportIdSchema = z.string().regex(/^(daily-\d{4}-\d{2}-\d{2}|weekly-\d{4}-W\d{2})$/);
 const digestText = z.string().trim().min(8).max(900);
 
+export const DiscoverySchema = z.object({
+  title: z.string().trim().min(6).max(220),
+  url: z
+    .string()
+    .trim()
+    .url()
+    .refine((u) => {
+      try {
+        const parsed = new URL(u);
+        return (
+          parsed.protocol === 'https:' &&
+          !parsed.username &&
+          !parsed.password &&
+          !['localhost', '127.0.0.1'].includes(parsed.hostname)
+        );
+      } catch {
+        return false;
+      }
+    }, 'Discovery URL must be a public HTTPS link'),
+  source: z.string().trim().min(2).max(50),
+  publishedAt: z.string().datetime({ offset: true }),
+  analysis: BilingualAnalysisSchema,
+});
+
+export type EditorialDiscovery = z.infer<typeof DiscoverySchema>;
+
 export const EditorialSubmissionSchema = z
   .object({
     articles: z
@@ -46,6 +72,7 @@ export const EditorialSubmissionSchema = z
       )
       .max(120)
       .optional(),
+    discoveries: z.array(DiscoverySchema).max(50).optional(),
   })
   .strict();
 
@@ -261,11 +288,27 @@ export function mergeEditorialSubmission(
   existing: EditorialDrafts,
   incoming: EditorialDrafts,
   queue: AnalysisQueue,
+  now = new Date(),
 ): EditorialDrafts {
   const incomingRepos = incoming.repos ?? [];
-  if (!incoming.articles.length && !incoming.reports.length && !incomingRepos.length) {
+  const incomingDiscoveries = incoming.discoveries ?? [];
+  if (
+    !incoming.articles.length &&
+    !incoming.reports.length &&
+    !incomingRepos.length &&
+    !incomingDiscoveries.length
+  ) {
     throw new Error('No analysis entries to import');
   }
+
+  if (incomingDiscoveries.length > 5) {
+    throw new Error('Submission exceeds discovery batch limit (5)');
+  }
+  const nowMs = now.getTime();
+  const validDiscoveries = incomingDiscoveries.filter((d) => {
+    const t = Date.parse(d.publishedAt);
+    return Number.isFinite(t) && t >= nowMs - 7 * 86_400_000 && t <= nowMs + 86_400_000;
+  });
 
   const mergeList = <T extends { id: string; evidence: string }>(
     prevList: T[],
@@ -293,9 +336,16 @@ export function mergeEditorialSubmission(
     return [...merged.values()].slice(-maxKeep);
   };
 
+  const mergedDiscoveries = new Map((existing.discoveries ?? []).map((d) => [d.url, d]));
+  for (const d of validDiscoveries) {
+    mergedDiscoveries.delete(d.url);
+    mergedDiscoveries.set(d.url, d);
+  }
+
   return {
     articles: mergeList(existing.articles, incoming.articles, queue.articles, 8, 200),
     reports: mergeList(existing.reports, incoming.reports, queue.reports, 3, 60),
     repos: mergeList(existing.repos ?? [], incomingRepos, queue.repos ?? [], 6, 120),
+    discoveries: [...mergedDiscoveries.values()].slice(-50),
   };
 }

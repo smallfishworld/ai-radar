@@ -82,4 +82,25 @@ test('editorial queue, evidence verification, and bilingual application work end
       queue,
     );
   }, /Duplicate or stale/);
+
+  // Discoveries from ChatGPT web search should merge with batch limit & date validation
+  const withDiscovery = mergeEditorialSubmission(
+    empty,
+    {
+      articles: [],
+      reports: [],
+      discoveries: [
+        {
+          title: 'Moonshot AI releases Kimi K2.5',
+          url: 'https://platform.moonshot.cn/blog/kimi-k2-5',
+          source: 'Moonshot AI',
+          publishedAt: '2026-12-06T06:00:00Z',
+          analysis: submission.articles[0].analysis,
+        },
+      ],
+    },
+    queue,
+    new Date('2026-12-06T08:00:00Z'),
+  );
+  assert.equal(withDiscovery.discoveries?.length, 1);
 });
