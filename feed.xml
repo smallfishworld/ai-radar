@@ -6,7 +6,7 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:46:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:47:57 GMT</lastBuildDate>
     <item>
       <title>Wsr – an agent edits model weights, and a judge decides if it ships</title>
       <link>https://github.com/ayushh0110/Weight-Space-Repair</link>
@@ -189,7 +189,7 @@
 
 开发者建议：规划推理服务时应同时评估电力、机房及云资源成本，避免仅依据GPU采购价格估算总体投入。
 
-来源：The Decoder · 重要度：75/100</description>
+来源：The Decoder · 重要度：77/100</description>
     </item>
     <item>
       <title>Plumes – AI-text detector and rewriter</title>
@@ -313,7 +313,7 @@
 
 开发者建议：建议梳理现有加密依赖、制定升级路线，并关注正式监管文件，避免将尚在讨论的措施视为生效规则。
 
-来源：The Decoder · 重要度：86/100</description>
+来源：The Decoder · 重要度：89/100</description>
     </item>
     <item>
       <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
@@ -337,7 +337,7 @@
 
 开发者建议：建议查看完整变更日志与关联提交，在独立环境验证认证、工具调用和现有脚本后再升级正式环境。
 
-来源：GitHub Releases · 重要度：68/100</description>
+来源：GitHub Releases · 重要度：69/100</description>
     </item>
     <item>
       <title>Double-Charge Bench – Do AI agents double-wire $25K on 500s?</title>
@@ -411,7 +411,7 @@
 
 开发者建议：建议确认当前实例所属发布渠道，备份工作流与配置，重点回归项目权限转移及相关输出处理逻辑。
 
-来源：GitHub Releases · 重要度：73/100</description>
+来源：GitHub Releases · 重要度：74/100</description>
     </item>
     <item>
       <title>n8n-io/n8n 发布 stable</title>
