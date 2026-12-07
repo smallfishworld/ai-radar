@@ -6,7 +6,17 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:29:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:32:27 GMT</lastBuildDate>
+    <item>
+      <title>Say My Name – talk to your terminal, you still press Enter</title>
+      <link>https://github.com/Capybara-Consulting/say-my-name</link>
+      <guid isPermaLink="false">4a0110e4b4810c55</guid>
+      <pubDate>Mon, 07 Dec 2026 14:30:04 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Say My Name – talk to your terminal, you still press Enter（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>I built a single journey planner for Slovenia&apos;s trains and buses</title>
       <link>https://tilaa.app/</link>
@@ -76,6 +86,16 @@
       <description>Show HN: Free MCP server that scores iOS app ideas with live App Store data（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Cohere updates its open-source transcription model, launches a nano version</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid isPermaLink="false">db6646c43b593761</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:00 GMT</pubDate>
+      <category>multimodal</category>
+      <description>Cohere&apos;s Transcription model has a mode to clean speech, which is suitable for dictation
+
+来源：TechCrunch AI · 重要度：60/100</description>
     </item>
     <item>
       <title>Make your coding agent prove every security bug with a failing test</title>
@@ -390,26 +410,6 @@
       <description>Show HN: Bayang – discardable agent runtime in the browser（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
-      <link>https://www.qbitai.com/2026/12/515849.html</link>
-      <guid isPermaLink="false">18cd3fb0e4ddbd90</guid>
-      <pubDate>Mon, 07 Dec 2026 10:21:18 GMT</pubDate>
-      <category>llm</category>
-      <description>20万用户验证、覆盖29省招录库
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Nakedeye a 1.9 MB browser for AI agents that only reads what u can see</title>
-      <link>https://github.com/ixchio/nakedeye</link>
-      <guid isPermaLink="false">bfbc07405b6c7174</guid>
-      <pubDate>Mon, 07 Dec 2026 10:06:14 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
     </item>
   </channel>
 </rss>
