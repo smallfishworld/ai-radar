@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-07T13:47:57.753Z
+- Updated: 2026-12-07T13:58:58.123Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -16,27 +16,27 @@ Today's signals span reliable AI-assisted mathematics [2], proposed restrictions
 
 ## Top Signals
 
-1. [美国情报机构考虑限制AI辅助密码学研究 (US intelligence wants new limits on AI research that could one day help crack the internet's encryption)](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/) — The Decoder · score 89/100
-2. [Ai2以低成本模拟搜索环境训练DR Tulu 2研究Agent (A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web)](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/) — The Decoder · score 86/100
-3. [DigitalBridge CEO警告AI数据中心面临电力约束 (Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out)](https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/) — The Decoder · score 77/100
-4. [langchain-ai/langchain 发布 langchain-core==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) — GitHub Releases · score 77/100
-5. [AI应用生成初创公司Anything关闭其应用构建器 (Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation)](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) — TechCrunch AI · score 78/100
-6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 74/100
-7. [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html) — 量子位 · score 72/100
-8. [苹果或探索面向AI Agent的App Store分发方式 (Apple could build an App Store for AI agents)](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) — The Verge AI · score 75/100
+1. [美国情报机构考虑限制AI辅助密码学研究 (US intelligence wants new limits on AI research that could one day help crack the internet's encryption)](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/) — The Decoder · score 90/100
+2. [Ai2以低成本模拟搜索环境训练DR Tulu 2研究Agent (A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web)](https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/) — The Decoder · score 87/100
+3. [DigitalBridge CEO警告AI数据中心面临电力约束 (Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out)](https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/) — The Decoder · score 78/100
+4. [langchain-ai/langchain 发布 langchain-core==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) — GitHub Releases · score 78/100
+5. [AI应用生成初创公司Anything关闭其应用构建器 (Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation)](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) — TechCrunch AI · score 79/100
+6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 75/100
+7. [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html) — 量子位 · score 73/100
+8. [苹果或探索面向AI Agent的App Store分发方式 (Apple could build an App Store for AI agents)](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) — The Verge AI · score 76/100
 9. [google-gemini/gemini-cli 发布 v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — GitHub Releases · score 69/100
-10. [Pangram CEO承认AI文本检测工具并非绝对可靠 (Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’)](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) — TechCrunch AI · score 68/100
+10. [Pangram CEO承认AI文本检测工具并非绝对可靠 (Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’)](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/) — TechCrunch AI · score 69/100
 
 ## Trending Open Source Repositories
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 317991 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 268914 stars: The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 217831 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 213370 stars: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 206343 stars: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [ollama/ollama](https://github.com/ollama/ollama) — 189463 stars: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 317993 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 268916 stars: The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 217834 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 213371 stars: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 206354 stars: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [ollama/ollama](https://github.com/ollama/ollama) — 189464 stars: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 - [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 188329 stars: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
-- [f/prompts.chat](https://github.com/f/prompts.chat) — 179411 stars: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- [f/prompts.chat](https://github.com/f/prompts.chat) — 179412 stars: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 
 ## Recent Models
 

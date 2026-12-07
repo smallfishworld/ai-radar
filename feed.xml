@@ -6,7 +6,67 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:47:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:58:58 GMT</lastBuildDate>
+    <item>
+      <title>Session tree toolbox for the Pi Coding Agent</title>
+      <link>https://github.com/asakin/pi-tva-toolbox</link>
+      <guid isPermaLink="false">de94191e82999cf0</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:31 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Session tree toolbox for the Pi Coding Agent（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Motion3D – 9 MIT WebGL2/Three.js Blocks and HTML-to-MP4 Skills via MCP</title>
+      <link>https://motion3d.dev/mcp/</link>
+      <guid isPermaLink="false">923b4cc75d469f48</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:24 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Motion3D – 9 MIT WebGL2/Three.js Blocks and HTML-to-MP4 Skills via MCP（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>QA Superteam – Open-source QA skills for AI coding agents</title>
+      <link>https://github.com/Yazeedx0/qa-superteam</link>
+      <guid isPermaLink="false">c179b7e052833389</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:12 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: QA Superteam – Open-source QA skills for AI coding agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>LK-47 – A ~3,393 Elo NNUE chess engine written from scratch in Rust</title>
+      <link>https://github.com/LK-maker-007/Underdog-src</link>
+      <guid isPermaLink="false">a4197559e3bfab49</guid>
+      <pubDate>Mon, 07 Dec 2026 13:50:15 GMT</pubDate>
+      <category>chip</category>
+      <description>Most &quot;AI chess&quot; demos either play without search (~2000 Elo) or show highlights against Stockfish&apos;s UCI_Elo limiter.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Git-hours-2 – Estimate time spent on a Git repository</title>
+      <link>https://github.com/nicolas-van/git-hours-2</link>
+      <guid isPermaLink="false">7e0f64c8352e4bef</guid>
+      <pubDate>Mon, 07 Dec 2026 13:48:55 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Git-hours-2 – Estimate time spent on a Git repository（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Web – A keyboard-driven browser built as nested Wayland compositor</title>
+      <link>https://github.com/loupax/web</link>
+      <guid isPermaLink="false">c7132da2416e8307</guid>
+      <pubDate>Mon, 07 Dec 2026 13:47:30 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Web – A keyboard-driven browser built as nested Wayland compositor（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>Wsr – an agent edits model weights, and a judge decides if it ships</title>
       <link>https://github.com/ayushh0110/Weight-Space-Repair</link>
@@ -189,7 +249,7 @@
 
 开发者建议：规划推理服务时应同时评估电力、机房及云资源成本，避免仅依据GPU采购价格估算总体投入。
 
-来源：The Decoder · 重要度：77/100</description>
+来源：The Decoder · 重要度：78/100</description>
     </item>
     <item>
       <title>Plumes – AI-text detector and rewriter</title>
@@ -313,7 +373,7 @@
 
 开发者建议：建议梳理现有加密依赖、制定升级路线，并关注正式监管文件，避免将尚在讨论的措施视为生效规则。
 
-来源：The Decoder · 重要度：89/100</description>
+来源：The Decoder · 重要度：90/100</description>
     </item>
     <item>
       <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
@@ -358,70 +418,6 @@
       <description>After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combin…
 
 来源：Show HN · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Touchpad Gesture – Custom Windows Touchpad Flows in Rust (&lt;4MB RAM)</title>
-      <link>https://chautnus.github.io/touchpad-gesture-site/</link>
-      <guid isPermaLink="false">290122ed171197d7</guid>
-      <pubDate>Mon, 07 Dec 2026 08:58:31 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Touchpad Gesture – Custom Windows Touchpad Flows in Rust (&lt;4MB RAM)（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Guardians of the Token – save Claude Code tokens, keep secrets local</title>
-      <link>https://github.com/tonylee2016/guardians_of_the_token</link>
-      <guid isPermaLink="false">53c18a9cdc1f4806</guid>
-      <pubDate>Mon, 07 Dec 2026 08:57:29 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Reduce agent cost without affecting perfermance using typesafe&apos;s Jev</title>
-      <link>https://contextwaise.com/</link>
-      <guid isPermaLink="false">593487db9b4ef7ab</guid>
-      <pubDate>Mon, 07 Dec 2026 08:46:54 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Reduce agent cost without affecting perfermance using typesafe&apos;s Jev（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Opami Protect, a model that hides private data before an AI reads it</title>
-      <link>https://www.opami.ai/</link>
-      <guid isPermaLink="false">4b53872898d7db53</guid>
-      <pubDate>Mon, 07 Dec 2026 08:44:18 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Opami Protect, a model that hides private data before an AI reads it（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>n8n-io/n8n 发布 v2</title>
-      <link>https://github.com/n8n-io/n8n/releases/tag/v2</link>
-      <guid isPermaLink="false">e9f4f48e59fae30b</guid>
-      <pubDate>Mon, 07 Dec 2026 08:20:55 GMT</pubDate>
-      <category>agent</category>
-      <description>n8n发布v2渠道更新，对应2.50.8版本，包含项目删除并转移时的移动权限检查修复；关联stable版本3.4.5则包含输出计数相关修复。
-
-影响分析：工作流自动化平台的权限校验及节点输出语义直接关系到多用户环境的安全性与流程执行正确性。
-
-开发者建议：建议确认当前实例所属发布渠道，备份工作流与配置，重点回归项目权限转移及相关输出处理逻辑。
-
-来源：GitHub Releases · 重要度：74/100</description>
-    </item>
-    <item>
-      <title>n8n-io/n8n 发布 stable</title>
-      <link>https://github.com/n8n-io/n8n/releases/tag/stable</link>
-      <guid isPermaLink="false">5da1f47524dd95af</guid>
-      <pubDate>Mon, 07 Dec 2026 08:19:32 GMT</pubDate>
-      <category>oss</category>
-      <description>[3.4.5](https://github.com/n8n io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026 12 07) Bug Fixes core: Count only declared outputs for Always Output Data ([ 46362](https://github.com/n8n io/n8n/issues/46362)) ([c1f8127](https…
-
-来源：GitHub Releases · 重要度：60/100</description>
     </item>
   </channel>
 </rss>
