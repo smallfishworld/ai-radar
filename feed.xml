@@ -6,7 +6,87 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:58:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:29:58 GMT</lastBuildDate>
+    <item>
+      <title>I built a single journey planner for Slovenia&apos;s trains and buses</title>
+      <link>https://tilaa.app/</link>
+      <guid isPermaLink="false">82b11695b94716c4</guid>
+      <pubDate>Mon, 07 Dec 2026 14:24:20 GMT</pubDate>
+      <category>coding</category>
+      <description>Hey HN! I&apos;m a solo developer from Slovenia.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Practice AI-engineer interview questions, get written feedback</title>
+      <link>https://upcairn.com/try</link>
+      <guid isPermaLink="false">77cedfc48218463d</guid>
+      <pubDate>Mon, 07 Dec 2026 14:21:19 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Practice AI-engineer interview questions, get written feedback（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Leftoff, repo notes that Claude Code and Cursor read on start</title>
+      <link>https://github.com/Leftoff/leftoff</link>
+      <guid isPermaLink="false">bdeb26792e994838</guid>
+      <pubDate>Mon, 07 Dec 2026 14:18:06 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Leftoff, repo notes that Claude Code and Cursor read on start（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>The Reset Wars (Tracking Codex, Antigravity, and Claude Code Resets)</title>
+      <link>https://theresetwars.com/</link>
+      <guid isPermaLink="false">e709081db6d14bec</guid>
+      <pubDate>Mon, 07 Dec 2026 14:17:21 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: The Reset Wars (Tracking Codex, Antigravity, and Claude Code Resets)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Tesla, SpaceX call off merger over disagreements on valuation</title>
+      <link>https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/</link>
+      <guid isPermaLink="false">f2ab25699fe3d61a</guid>
+      <pubDate>Mon, 07 Dec 2026 14:09:15 GMT</pubDate>
+      <category>business</category>
+      <description>Tesla said it is also dissolving its special committee that was formed to handle the merger.
+
+来源：TechCrunch AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Rama Fingerprinting of HTTP, TLS, QUIC and IP</title>
+      <link>https://fp.ramaproxy.org/consent</link>
+      <guid isPermaLink="false">3fdfba0c77448245</guid>
+      <pubDate>Mon, 07 Dec 2026 14:01:23 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN :) We have this since some years but seems I never got around sharing this free public service here.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Free MCP server that scores iOS app ideas with live App Store data</title>
+      <link>https://github.com/AppFactoryGB/appfactory-research</link>
+      <guid isPermaLink="false">39ace9bb7ad3c9e0</guid>
+      <pubDate>Mon, 07 Dec 2026 14:00:14 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Free MCP server that scores iOS app ideas with live App Store data（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Make your coding agent prove every security bug with a failing test</title>
+      <link>https://github.com/CybeDefend/cybedefend</link>
+      <guid isPermaLink="false">5cc056bf7e69e781</guid>
+      <pubDate>Mon, 07 Dec 2026 13:58:43 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Make your coding agent prove every security bug with a failing test（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
     <item>
       <title>Session tree toolbox for the Pi Coding Agent</title>
       <link>https://github.com/asakin/pi-tva-toolbox</link>
@@ -330,94 +410,6 @@
       <description>Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Emoji Cheat Sheet</title>
-      <link>https://github.com/AdityaGavit/emoji-cheat-sheet</link>
-      <guid isPermaLink="false">8b9945a77f4433d9</guid>
-      <pubDate>Mon, 07 Dec 2026 09:50:44 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Emoji Cheat Sheet（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Headstart – interactive guides for learning to draw (by a beginner)</title>
-      <link>https://tech-dex.github.io/headstart/</link>
-      <guid isPermaLink="false">2279d04d1f52ea19</guid>
-      <pubDate>Mon, 07 Dec 2026 09:45:43 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Headstart – interactive guides for learning to draw (by a beginner)（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Volang - a language for back end services written by AI agents</title>
-      <link>https://github.com/d4n-larsson/volang</link>
-      <guid isPermaLink="false">19e5ad165a2bf07a</guid>
-      <pubDate>Mon, 07 Dec 2026 09:43:20 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Volang - a language for back end services written by AI agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>美国情报机构考虑限制AI辅助密码学研究 | US intelligence wants new limits on AI research that could one day help crack the internet&apos;s encryption</title>
-      <link>https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/</link>
-      <guid isPermaLink="false">40049c5edf6ca326</guid>
-      <pubDate>Mon, 07 Dec 2026 09:37:20 GMT</pubDate>
-      <category>policy</category>
-      <description>据The Decoder报道，美国国家安全局正考虑对AI辅助密码学研究施加限制，背景是Anthropic、OpenAI及Google在可能影响加密安全的数学研究上取得超预期进展。
-
-影响分析：先进模型的科研能力开始影响数字基础设施的安全治理，研究披露与技术开放之间的矛盾可能加剧。
-
-开发者建议：建议梳理现有加密依赖、制定升级路线，并关注正式监管文件，避免将尚在讨论的措施视为生效规则。
-
-来源：The Decoder · 重要度：90/100</description>
-    </item>
-    <item>
-      <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
-      <link>https://www.qbitai.com/2026/12/515845.html</link>
-      <guid isPermaLink="false">6fab677482aec20c</guid>
-      <pubDate>Mon, 07 Dec 2026 09:22:45 GMT</pubDate>
-      <category>oss</category>
-      <description>蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM
-
-来源：量子位 · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>google-gemini/gemini-cli 发布 v0.72.1</title>
-      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</link>
-      <guid isPermaLink="false">d2bec29511143c12</guid>
-      <pubDate>Mon, 07 Dec 2026 09:17:40 GMT</pubDate>
-      <category>coding</category>
-      <description>Google Gemini CLI发布v0.72.1，更新说明显示该版本通过将指定提交回移至v0.72.0发布分支制作补丁；队列未提供补丁对应问题的详细说明。
-
-影响分析：补丁发布说明该工具持续进行版本维护，但缺少具体变更详情时无法判断其对不同用户的实际影响。
-
-开发者建议：建议查看完整变更日志与关联提交，在独立环境验证认证、工具调用和现有脚本后再升级正式环境。
-
-来源：GitHub Releases · 重要度：69/100</description>
-    </item>
-    <item>
-      <title>Double-Charge Bench – Do AI agents double-wire $25K on 500s?</title>
-      <link>https://github.com/digbijoylabs/double-charge-bench</link>
-      <guid isPermaLink="false">a5b88a7ef9748cbd</guid>
-      <pubDate>Mon, 07 Dec 2026 09:15:59 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Low-Poly Version of Helsinki</title>
-      <link>https://helsinki.catjam.fi/</link>
-      <guid isPermaLink="false">e2dcd855544e182c</guid>
-      <pubDate>Mon, 07 Dec 2026 09:06:16 GMT</pubDate>
-      <category>coding</category>
-      <description>After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combin…
-
-来源：Show HN · 重要度：54/100</description>
     </item>
   </channel>
 </rss>
