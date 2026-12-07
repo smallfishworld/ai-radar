@@ -1,0 +1,52 @@
+# AI Radar · AI 情报雷达
+
+> Less Noise. More Signal. Automated global AI industry intelligence radar.
+
+- Site: https://smallfishworld.github.io/ai-radar/
+- Updated: 2026-12-07T13:11:46.634Z
+- JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
+- RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
+- History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
+
+## Daily Insight (2026-12-07)
+
+本期覆盖 118 条信号、12 个来源，主要分布在AI 应用与产品（41 条）、AI 编程（25 条）、AI 大模型（14 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Anthropic。头条聚焦「Hugging Face 趋势模型 · 2026-12-07」[1]。
+
+Covered 118 signals from 12 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Anthropic. Lead story: "Hugging Face 趋势模型 · 2026-12-07" [1].
+
+## Top Signals
+
+1. [Hugging Face 趋势模型 · 2026-12-07](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+2. [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — Hacker News · score 60/100
+3. [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) — Hacker News · score 57/100
+4. [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) — Hacker News · score 60/100
+5. [google-gemini/gemini-cli 发布 v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — GitHub Releases · score 64/100
+6. [langchain-ai/langchain 发布 langchain-core==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) — GitHub Releases · score 62/100
+7. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 60/100
+8. [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — Simon Willison · score 56/100
+9. [Low-Poly Version of Helsinki](https://helsinki.catjam.fi/) — Show HN · score 54/100
+10. [一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机](https://www.qbitai.com/2026/12/515845.html) — 量子位 · score 56/100
+
+## Trending Open Source Repositories
+
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 317978 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 268904 stars: The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 217820 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 213364 stars: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 206326 stars: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [ollama/ollama](https://github.com/ollama/ollama) — 189461 stars: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 188330 stars: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
+- [f/prompts.chat](https://github.com/f/prompts.chat) — 179407 stars: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+
+## Recent Models
+
+- GPT-4o (OpenAI) — 2024-05-13 · 128K ctx · https://openai.com/index/hello-gpt-4o/
+- GPT-4o mini (OpenAI) — 2024-07-18 · 128K ctx · https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/
+- o3 (OpenAI) — 2025-04-16 · 200K ctx · https://openai.com/index/introducing-o3-and-o4-mini/
+- Claude 3.5 Sonnet (Anthropic) — 2024-10-22 · 200K ctx · https://www.anthropic.com/news/3-5-models-and-computer-use
+- Claude 3.7 Sonnet (Anthropic) — 2025-02-24 · 200K ctx · https://www.anthropic.com/news/claude-3-7-sonnet
+- Claude Sonnet 4 (Anthropic) — 2025-05-22 · 200K ctx · https://www.anthropic.com/news/claude-4
+- Claude Opus 4 (Anthropic) — 2025-05-22 · 200K ctx · https://www.anthropic.com/news/claude-4
+- Gemini 2.0 Flash (Google DeepMind) — 2024-12-11 · 1049K ctx · https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/
+- Gemini 2.5 Pro (Google DeepMind) — 2025-03-25 · 1049K ctx · https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/
+- DeepSeek-V3 (DeepSeek) — 2024-12-26 · 128K ctx · https://github.com/deepseek-ai/DeepSeek-V3

@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Radar · AI 情报雷达</title>
+    <link>https://smallfishworld.github.io/ai-radar/</link>
+    <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 07 Dec 2026 13:11:46 GMT</lastBuildDate>
+    <item>
+      <title>Hugging Face 趋势模型 · 2026-12-07</title>
+      <link>https://huggingface.co/models?sort=trending</link>
+      <guid isPermaLink="false">e5dec029d37edeb1</guid>
+      <pubDate>Mon, 07 Dec 2026 13:11:48 GMT</pubDate>
+      <category>oss</category>
+      <description>2026-12-07 Hugging Face 趋势榜前 6 个模型：1. Qwen/Qwen4-35B-A3B · ♥ 6,167 · 102,783 次下载；2. Amazon-FMR/Ergo · ♥ 2,598 · 22,534 次下载；3. unsloth/Qwen4-35B-A3B-GGUF · ♥ 2,288 · 11,246,009 次下载；4.
+
+来源：Hugging Face · 重要度：63/100</description>
+    </item>
+    <item>
+      <title>Ventoux – federated fitness tracker, with segments and route matching</title>
+      <link>https://demo.ventoux.fit/</link>
+      <guid isPermaLink="false">97bb4aad1d28417e</guid>
+      <pubDate>Mon, 07 Dec 2026 13:02:20 GMT</pubDate>
+      <category>app</category>
+      <description>I&apos;ve been working on ventoux for some time now and finally could set up a demo site. I wanted a place for my FIT files from cycling, hiking and just some walks with the family.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety</title>
+      <link>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</link>
+      <guid isPermaLink="false">713b61aeaf8082df</guid>
+      <pubDate>Mon, 07 Dec 2026 13:00:00 GMT</pubDate>
+      <category>business</category>
+      <description>QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.
+
+来源：TechCrunch AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>MiniVidCut – AI turns long videos into shorts, runs locally</title>
+      <link>https://minividcut.vercel.app/</link>
+      <guid isPermaLink="false">8edc1fd819e285fe</guid>
+      <pubDate>Mon, 07 Dec 2026 12:32:20 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: MiniVidCut – AI turns long videos into shorts, runs locally（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Welcome to the age of AI paranoia</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia</link>
+      <guid isPermaLink="false">7afd873653051fa4</guid>
+      <pubDate>Mon, 07 Dec 2026 12:30:00 GMT</pubDate>
+      <category>app</category>
+      <description>Hollywood has increasingly embraced AI, but many people have made it clear that they won&apos;t support entertainment that in any way uses machine-generated assets, which is probably why many studios aren&apos;t open about when th…
+
+来源：The Verge AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Will post-quantum TLS break your visitors&apos; browsers?</title>
+      <link>https://news.ycombinator.com/item?id=50794400</link>
+      <guid isPermaLink="false">cf90520bdaf3f8fa</guid>
+      <pubDate>Mon, 07 Dec 2026 12:24:36 GMT</pubDate>
+      <category>coding</category>
+      <description>Hi HN, I&apos;m Chris from SSLBoard. A while ago I built QCready, a fast check of whether your servers negotiate a hybrid post-quantum key exchange like X25519MLKEM768.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Agent Tabs – see which coding agent needs you, in IntelliJ tabs</title>
+      <link>https://github.com/seunggabi/jetbrains-agent-tabs</link>
+      <guid isPermaLink="false">cd65e038591ef603</guid>
+      <pubDate>Mon, 07 Dec 2026 12:21:13 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Agent Tabs – see which coding agent needs you, in IntelliJ tabs（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>CheyX – six AI models answer the same question and grade each other</title>
+      <link>https://cheyx.net/?from=fable</link>
+      <guid isPermaLink="false">adfec9d846a75eac</guid>
+      <pubDate>Mon, 07 Dec 2026 12:19:42 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: CheyX – six AI models answer the same question and grade each other（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident</title>
+      <link>https://the-decoder.com/g42-ceo-peng-xiao-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/</link>
+      <guid isPermaLink="false">163b306f0809c168</guid>
+      <pubDate>Mon, 07 Dec 2026 12:04:44 GMT</pubDate>
+      <category>app</category>
+      <description>G42 CEO Peng Xiao says there&apos;s no reliable way to contain a new generation of autonomous AI systems and warns that a serious incident in cybersecurity or biotechnology is only a matter of time.
+
+来源：The Decoder · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Takt, a job scheduler for coding agents across the computers you own</title>
+      <link>https://github.com/crmne/takt</link>
+      <guid isPermaLink="false">465a55f5224cace7</guid>
+      <pubDate>Mon, 07 Dec 2026 12:04:27 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Takt, a job scheduler for coding agents across the computers you own（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>All-in-1-swarm – 12 model providers inside Antigravity&apos;s /swarm</title>
+      <link>https://github.com/MaxInGaussian/all-in-1-swarm</link>
+      <guid isPermaLink="false">ca98181235719a0c</guid>
+      <pubDate>Mon, 07 Dec 2026 11:55:49 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: All-in-1-swarm – 12 model providers inside Antigravity&apos;s /swarm（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>HoMM3 Arena – 10,120 games of coding agents writing Heroes III bots</title>
+      <link>https://homm3arena.com/report</link>
+      <guid isPermaLink="false">e5c62e3a2036e4cf</guid>
+      <pubDate>Mon, 07 Dec 2026 11:43:42 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: HoMM3 Arena – 10,120 games of coding agents writing Heroes III bots（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Investor Marc Ganzi blasts Germany&apos;s 50 percent renewable rule for data centers while warning the US grid is tapped out</title>
+      <link>https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/</link>
+      <guid isPermaLink="false">4118d8e52654a9b6</guid>
+      <pubDate>Mon, 07 Dec 2026 11:30:28 GMT</pubDate>
+      <category>app</category>
+      <description>DigitalBridge CEO Marc Ganzi puts the global AI infrastructure market at $42 trillion and warns that the U.S. will be short about 20 gigawatts of electricity as early as 2027.
+
+来源：The Decoder · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Plumes – AI-text detector and rewriter</title>
+      <link>https://plumes.dev/</link>
+      <guid isPermaLink="false">b706abfbc4d37345</guid>
+      <pubDate>Mon, 07 Dec 2026 11:27:29 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN!
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAI’s chief scientist: “We must establish a stopping point”</title>
+      <link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link>
+      <guid isPermaLink="false">c3e2f9fc7676d657</guid>
+      <pubDate>Mon, 07 Dec 2026 11:21:08 GMT</pubDate>
+      <category>research</category>
+      <description>Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.
+
+来源：MIT Technology Review · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>CO2 – Incremental computation for AI agents</title>
+      <link>https://github.com/Bhanuj-AI/context-coherence</link>
+      <guid isPermaLink="false">bddb794dc6ad5d77</guid>
+      <pubDate>Mon, 07 Dec 2026 11:13:15 GMT</pubDate>
+      <category>agent</category>
+      <description>Incremental computation and context coherence for AI agents
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>HK resellers are offering Claude/Codex offers 90% off</title>
+      <link>https://news.ycombinator.com/item?id=50793782</link>
+      <guid isPermaLink="false">3be0b9020454414c</guid>
+      <pubDate>Mon, 07 Dec 2026 11:04:37 GMT</pubDate>
+      <category>app</category>
+      <description>HK resellers are offering Claude and Codex API access at up to 90% discounts compared with Anthropic and OpenAI’s official API pricing. Heard about some of them use open-source projects like Sub2API to achieve this.
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>KeronisEngine – C++20 trading engine for equities, crypto, Polymarket</title>
+      <link>https://github.com/JNeuvonen/keronisengine</link>
+      <guid isPermaLink="false">dcaf17586278b7a3</guid>
+      <pubDate>Mon, 07 Dec 2026 11:03:04 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: KeronisEngine – C++20 trading engine for equities, crypto, Polymarket（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Bayang – discardable agent runtime in the browser</title>
+      <link>https://bayang.adhikasp.id/</link>
+      <guid isPermaLink="false">66083868b7e270dd</guid>
+      <pubDate>Mon, 07 Dec 2026 10:41:24 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Bayang – discardable agent runtime in the browser（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？</title>
+      <link>https://www.qbitai.com/2026/12/515849.html</link>
+      <guid isPermaLink="false">18cd3fb0e4ddbd90</guid>
+      <pubDate>Mon, 07 Dec 2026 10:21:18 GMT</pubDate>
+      <category>llm</category>
+      <description>20万用户验证、覆盖29省招录库
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Nakedeye a 1.9 MB browser for AI agents that only reads what u can see</title>
+      <link>https://github.com/ixchio/nakedeye</link>
+      <guid isPermaLink="false">bfbc07405b6c7174</guid>
+      <pubDate>Mon, 07 Dec 2026 10:06:14 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Nakedeye a 1.9 MB browser for AI agents that only reads what u can see（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Emoji Cheat Sheet</title>
+      <link>https://github.com/AdityaGavit/emoji-cheat-sheet</link>
+      <guid isPermaLink="false">8b9945a77f4433d9</guid>
+      <pubDate>Mon, 07 Dec 2026 09:50:44 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Emoji Cheat Sheet（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Headstart – interactive guides for learning to draw (by a beginner)</title>
+      <link>https://tech-dex.github.io/headstart/</link>
+      <guid isPermaLink="false">2279d04d1f52ea19</guid>
+      <pubDate>Mon, 07 Dec 2026 09:45:43 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Headstart – interactive guides for learning to draw (by a beginner)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Volang - a language for back end services written by AI agents</title>
+      <link>https://github.com/d4n-larsson/volang</link>
+      <guid isPermaLink="false">19e5ad165a2bf07a</guid>
+      <pubDate>Mon, 07 Dec 2026 09:43:20 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Volang - a language for back end services written by AI agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>US intelligence wants new limits on AI research that could one day help crack the internet&apos;s encryption</title>
+      <link>https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/</link>
+      <guid isPermaLink="false">40049c5edf6ca326</guid>
+      <pubDate>Mon, 07 Dec 2026 09:37:20 GMT</pubDate>
+      <category>app</category>
+      <description>The NSA is considering restrictions on AI-assisted cryptography research after Anthropic, OpenAI, and Google reported unexpectedly rapid progress on mathematical methods that could break encryption.
+
+来源：The Decoder · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机</title>
+      <link>https://www.qbitai.com/2026/12/515845.html</link>
+      <guid isPermaLink="false">6fab677482aec20c</guid>
+      <pubDate>Mon, 07 Dec 2026 09:22:45 GMT</pubDate>
+      <category>oss</category>
+      <description>蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM
+
+来源：量子位 · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>google-gemini/gemini-cli 发布 v0.72.1</title>
+      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</link>
+      <guid isPermaLink="false">d2bec29511143c12</guid>
+      <pubDate>Mon, 07 Dec 2026 09:17:40 GMT</pubDate>
+      <category>oss</category>
+      <description>What&apos;s Changed fix(patch): cherry pick d2d10b9 to release/v0.72.0 pr 30415 to patch version v0.72.0 and create version 0.72.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30593 Full Changelog…
+
+来源：GitHub Releases · 重要度：64/100</description>
+    </item>
+    <item>
+      <title>Double-Charge Bench – Do AI agents double-wire $25K on 500s?</title>
+      <link>https://github.com/digbijoylabs/double-charge-bench</link>
+      <guid isPermaLink="false">a5b88a7ef9748cbd</guid>
+      <pubDate>Mon, 07 Dec 2026 09:15:59 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Double-Charge Bench – Do AI agents double-wire $25K on 500s?（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Low-Poly Version of Helsinki</title>
+      <link>https://helsinki.catjam.fi/</link>
+      <guid isPermaLink="false">e2dcd855544e182c</guid>
+      <pubDate>Mon, 07 Dec 2026 09:06:16 GMT</pubDate>
+      <category>coding</category>
+      <description>After getting inspired by the breadth of open data available by the city of Helsinki (like https://www.hel.fi/en/decision-making/information-on-helsink... ), I decided to make a small project rendering that combin…
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Touchpad Gesture – Custom Windows Touchpad Flows in Rust (&lt;4MB RAM)</title>
+      <link>https://chautnus.github.io/touchpad-gesture-site/</link>
+      <guid isPermaLink="false">290122ed171197d7</guid>
+      <pubDate>Mon, 07 Dec 2026 08:58:31 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Touchpad Gesture – Custom Windows Touchpad Flows in Rust (&lt;4MB RAM)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：47/100</description>
+    </item>
+    <item>
+      <title>Guardians of the Token – save Claude Code tokens, keep secrets local</title>
+      <link>https://github.com/tonylee2016/guardians_of_the_token</link>
+      <guid isPermaLink="false">53c18a9cdc1f4806</guid>
+      <pubDate>Mon, 07 Dec 2026 08:57:29 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Guardians of the Token – save Claude Code tokens, keep secrets local（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：47/100</description>
+    </item>
+    <item>
+      <title>Reduce agent cost without affecting perfermance using typesafe&apos;s Jev</title>
+      <link>https://contextwaise.com/</link>
+      <guid isPermaLink="false">593487db9b4ef7ab</guid>
+      <pubDate>Mon, 07 Dec 2026 08:46:54 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Reduce agent cost without affecting perfermance using typesafe&apos;s Jev（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Opami Protect, a model that hides private data before an AI reads it</title>
+      <link>https://www.opami.ai/</link>
+      <guid isPermaLink="false">4b53872898d7db53</guid>
+      <pubDate>Mon, 07 Dec 2026 08:44:18 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Opami Protect, a model that hides private data before an AI reads it（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>n8n-io/n8n 发布 v2</title>
+      <link>https://github.com/n8n-io/n8n/releases/tag/v2</link>
+      <guid isPermaLink="false">e9f4f48e59fae30b</guid>
+      <pubDate>Mon, 07 Dec 2026 08:20:55 GMT</pubDate>
+      <category>oss</category>
+      <description>[2.50.8](https://github.com/n8n io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026 12 07) Bug Fixes core: Check move permissions when a project is deleted with a transfer target ([ 46364](https://github.com/n8n io/n8n/issues/…
+
+来源：GitHub Releases · 重要度：60/100</description>
+    </item>
+    <item>
+      <title>n8n-io/n8n 发布 stable</title>
+      <link>https://github.com/n8n-io/n8n/releases/tag/stable</link>
+      <guid isPermaLink="false">5da1f47524dd95af</guid>
+      <pubDate>Mon, 07 Dec 2026 08:19:32 GMT</pubDate>
+      <category>oss</category>
+      <description>[3.4.5](https://github.com/n8n io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026 12 07) Bug Fixes core: Count only declared outputs for Always Output Data ([ 46362](https://github.com/n8n io/n8n/issues/46362)) ([c1f8127](https…
+
+来源：GitHub Releases · 重要度：60/100</description>
+    </item>
+    <item>
+      <title>n8n-io/n8n 发布 n8n@3.4.5</title>
+      <link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5</link>
+      <guid isPermaLink="false">e5aed862eb92c715</guid>
+      <pubDate>Mon, 07 Dec 2026 08:19:29 GMT</pubDate>
+      <category>oss</category>
+      <description>[3.4.5](https://github.com/n8n io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026 12 07) Bug Fixes core: Count only declared outputs for Always Output Data ([ 46362](https://github.com/n8n io/n8n/issues/46362)) ([c1f8127](https…
+
+来源：GitHub Releases · 重要度：60/100</description>
+    </item>
+    <item>
+      <title>评测，正在成为端侧AI的“最后一公里”</title>
+      <link>https://www.qbitai.com/2026/12/515814.html</link>
+      <guid isPermaLink="false">0df766f50b80b9ac</guid>
+      <pubDate>Mon, 07 Dec 2026 08:03:39 GMT</pubDate>
+      <category>chip</category>
+      <description>评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能
+
+来源：量子位 · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化</title>
+      <link>https://www.qbitai.com/2026/12/515803.html</link>
+      <guid isPermaLink="false">9d8c0b3624c259a0</guid>
+      <pubDate>Mon, 07 Dec 2026 07:47:59 GMT</pubDate>
+      <category>chip</category>
+      <description>算力基础设施发展迎来基于RSI的第三次跃迁
+
+来源：量子位 · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>I&apos;m 16 and built Spotify Wrapped for X/Twitter</title>
+      <link>https://x.heedeo.com/</link>
+      <guid isPermaLink="false">69f2f4fe1dcc7464</guid>
+      <pubDate>Mon, 07 Dec 2026 07:34:02 GMT</pubDate>
+      <category>app</category>
+      <description>hey hn, arjan here. i&apos;m 16. we built spotify wrapped, but for x / twitter.
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization</title>
+      <link>https://fylo.host/</link>
+      <guid isPermaLink="false">a43f54a9313fd766</guid>
+      <pubDate>Mon, 07 Dec 2026 07:27:39 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Fylo.Host – Static Site Hosting with AI SEO and Speed Optimization（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：47/100</description>
+    </item>
+  </channel>
+</rss>
