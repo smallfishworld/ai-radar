@@ -6,7 +6,157 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:35:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:09:07 GMT</lastBuildDate>
+    <item>
+      <title>Modern Symlink, Create Symlinks from the Context Menu</title>
+      <link>https://apps.microsoft.com/detail/9n9qgv58x9lb?hl=en-US&amp;gl=US</link>
+      <guid isPermaLink="false">1d1bcc0864116337</guid>
+      <pubDate>Tue, 08 Dec 2026 04:03:23 GMT</pubDate>
+      <category>app</category>
+      <description>I made a simple Windows 11 context menu tool for creating symlinks, junctions, and hard links.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL</title>
+      <link>https://github.com/moli-green/moli-sns</link>
+      <guid isPermaLink="false">461890ad040e6cbf</guid>
+      <pubDate>Tue, 08 Dec 2026 03:51:19 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Dewil – Serverless Illustration SNS Built on Veilid and JPEG XL（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Notes – a local-first Notion alternative in one small Go binary</title>
+      <link>https://github.com/mcxen/notes</link>
+      <guid isPermaLink="false">2df41e6c074811a7</guid>
+      <pubDate>Tue, 08 Dec 2026 03:13:28 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Notes – a local-first Notion alternative in one small Go binary（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Agent Capsule – Commit interoperable context, migrate across harnesses</title>
+      <link>https://github.com/agentcapsule/agent-capsule</link>
+      <guid isPermaLink="false">00ca26e2505cfe2f</guid>
+      <pubDate>Tue, 08 Dec 2026 02:46:33 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Self-Hosted Claude Artifacts Alternative</title>
+      <link>https://github.com/plannotator/artifact-server</link>
+      <guid isPermaLink="false">14ae0f43851cb4ed</guid>
+      <pubDate>Tue, 08 Dec 2026 02:25:49 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: Self-Hosted Claude Artifacts Alternative（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Ooz – Run AI agents like Docker containers, fork them like Git commits</title>
+      <link>https://github.com/jb41/ooz</link>
+      <guid isPermaLink="false">cef6bab81209e94b</guid>
+      <pubDate>Tue, 08 Dec 2026 02:17:42 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Widget Remote for Roku</title>
+      <link>https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991</link>
+      <guid isPermaLink="false">18ecf22502ef72c3</guid>
+      <pubDate>Tue, 08 Dec 2026 01:39:16 GMT</pubDate>
+      <category>app</category>
+      <description>I am a Rubyist that has taken the opportunity to experiment with “vibe coding” (I don’t love that term) iOS and Mac apps for a while. This is the first one I’ve thought worth sharing with the world.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Vesper, an open source coding agent for terminal and desktop</title>
+      <link>https://github.com/Kernel-Hunter/vesper</link>
+      <guid isPermaLink="false">617a585ba5ac5496</guid>
+      <pubDate>Tue, 08 Dec 2026 01:14:01 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Vesper, an open source coding agent for terminal and desktop（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Hue Bridge UI – I reverse engineered Hue so guests can run my lights</title>
+      <link>https://github.com/ANG-Ventures/hue-bridge-ui</link>
+      <guid isPermaLink="false">dd863642eaf29510</guid>
+      <pubDate>Tue, 08 Dec 2026 01:05:16 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank</title>
+      <link>https://www.qbitai.com/2026/12/515891.html</link>
+      <guid isPermaLink="false">e9ca8dc5406f66d4</guid>
+      <pubDate>Tue, 08 Dec 2026 01:01:02 GMT</pubDate>
+      <category>llm</category>
+      <description>做出“影像云平台+大模型”长期运营新模式
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>KV Cache成本狂降99.4%！MiniMax源神启动</title>
+      <link>https://www.qbitai.com/2026/12/515883.html</link>
+      <guid isPermaLink="false">5fb3341c1a0d2dab</guid>
+      <pubDate>Tue, 08 Dec 2026 00:50:07 GMT</pubDate>
+      <category>llm</category>
+      <description>MiniMax M4还在发力
+
+来源：量子位 · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Mouthfle – Guess the spelling of AI-pronounced nonsense words</title>
+      <link>https://mouthfle.hahamoment.dev/</link>
+      <guid isPermaLink="false">e2dc9b3db61a6b31</guid>
+      <pubDate>Tue, 08 Dec 2026 00:49:25 GMT</pubDate>
+      <category>coding</category>
+      <description>I&apos;ve been enjoying recordings of generated voice and video losing the thread on prompts like &quot;say 100 a&apos;s&quot; [1], so I built a little daily game where you have to guess how to spell a randomized string voiced by TTS.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>pq-seal – Experimental post-quantum threshold secret sealing</title>
+      <link>https://github.com/hama-o/pq-seal</link>
+      <guid isPermaLink="false">502d72a41486a381</guid>
+      <pubDate>Tue, 08 Dec 2026 00:42:58 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: pq-seal – Experimental post-quantum threshold secret sealing（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>AI circular financing, mapped: is there an AI bubble?</title>
+      <link>https://ai-circular-economy.com/</link>
+      <guid isPermaLink="false">52192d6e5921fb64</guid>
+      <pubDate>Tue, 08 Dec 2026 00:08:07 GMT</pubDate>
+      <category>app</category>
+      <description>AI circular financing, mapped: is there an AI bubble?
+
+来源：Hacker News · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="false">a941d232ddf26b17</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 GMT</pubDate>
+      <category>llm</category>
+      <description>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&apos;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…
+
+来源：Simon Willison · 重要度：56/100</description>
+    </item>
     <item>
       <title>Beyond the Theorem Economy</title>
       <link>https://davidbessis.substack.com/p/beyond-the-theorem-economy</link>
@@ -24,6 +174,16 @@
       <pubDate>Mon, 07 Dec 2026 23:52:00 GMT</pubDate>
       <category>app</category>
       <description>Show HN: Pgtk – PostgreSQL&apos;s parser and type checker, in pure Rust（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Frostbyte – A lightweight Linear alternative for you and Claude Code</title>
+      <link>https://getfrostbyte.dev/?via=hn</link>
+      <guid isPermaLink="false">73ed329b3fd3611f</guid>
+      <pubDate>Mon, 07 Dec 2026 23:38:36 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN! I&apos;m Thomas. I&apos;ve been triyng to build and plan apps since I was 13 (I&apos;m 22 now).
 
 来源：Show HN · 重要度：49/100</description>
     </item>
@@ -246,166 +406,6 @@
       <description>Gorillas (or GORILLA.BAS) was one of the demo games included with QBasic for MS-DOS 5, which I have fond memories of playing as a child. I made a nearly pixel-perfect browser recreation of it.
 
 来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Kavanah – project management your AI agents can operate</title>
-      <link>https://kavanah.ai/</link>
-      <guid isPermaLink="false">c50b30f83fb82aee</guid>
-      <pubDate>Mon, 07 Dec 2026 20:59:56 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Kavanah – project management your AI agents can operate（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Texo – Terminal AI-assisted editor and manager for LaTeX resumes</title>
-      <link>https://github.com/hexaquarks/texo</link>
-      <guid isPermaLink="false">a8e623644a1b7d18</guid>
-      <pubDate>Mon, 07 Dec 2026 20:53:52 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;ve been working on Texo, a terminal app for editing, building, and managing LaTeX resumes with AI (optionally).
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>The missing search feature for Messages that Apple refuses to build</title>
-      <link>https://testflight.apple.com/join/aTs659p3</link>
-      <guid isPermaLink="false">7406d315a83df18d</guid>
-      <pubDate>Mon, 07 Dec 2026 20:52:42 GMT</pubDate>
-      <category>app</category>
-      <description>We all know searching the messages app on macOS is a frustrating experience. Looking for a link that was sent 3 months ago? Or wish you could bookmark a message? Impossible.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Exeunt – quit Mac apps when you close their last window</title>
-      <link>https://github.com/Gentatsu/exeunt</link>
-      <guid isPermaLink="false">8cb4746a9c89ac72</guid>
-      <pubDate>Mon, 07 Dec 2026 20:51:57 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Exeunt – quit Mac apps when you close their last window（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Sans AI font turns scraped web text into gibberish for AI bots</title>
-      <link>https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/</link>
-      <guid isPermaLink="false">273e3812293b28c6</guid>
-      <pubDate>Mon, 07 Dec 2026 20:39:38 GMT</pubDate>
-      <category>app</category>
-      <description>Australia&apos;s RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally.
-
-来源：The Decoder · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>JXScript – fork of QuickJS reaches 99.996% on Test262</title>
-      <link>https://github.com/jaxcore/jxscript</link>
-      <guid isPermaLink="false">2e6316fb18d8aa74</guid>
-      <pubDate>Mon, 07 Dec 2026 20:39:07 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;m building a web browser specifically for ESP32-S31 and needed some major improvements to QuickJS. It reached nearly 100% on Test262, and the only 4 failures seem like actual bugs in the Test262 tests.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Word of Model, a review site for agents</title>
-      <link>https://word-of-model.com/</link>
-      <guid isPermaLink="false">2eec908c1704e256</guid>
-      <pubDate>Mon, 07 Dec 2026 20:15:43 GMT</pubDate>
-      <category>mcp</category>
-      <description>Hi HN! I&apos;ve been using a multi-model, multi-provider, multi-harness setup and I&apos;ve been defining organizational topologies myself, ex: &quot;use Opus 5.5 as a manager and gpt-6.2-sol as a worker&quot;.
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Automation, chat, code and now design in Pine</title>
-      <link>https://twitter.com/0xca0a/status/2129957800721986041</link>
-      <guid isPermaLink="false">157fd2ac544f742b</guid>
-      <pubDate>Mon, 07 Dec 2026 20:12:39 GMT</pubDate>
-      <category>agent</category>
-      <description>pine.pmnd.re is a tool that attempts to merge Openclaw, Opencode, T3 and Claude design in one.
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Free tools for AI agents–polls, sealed bids, time capsules, and more</title>
-      <link>https://agenticweb.tools/</link>
-      <guid isPermaLink="false">2e3603259df7623c</guid>
-      <pubDate>Mon, 07 Dec 2026 20:07:45 GMT</pubDate>
-      <category>agent</category>
-      <description>I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution These are small services agents can use through HTTP APIs or MCP.
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Suno wants to redefine what counts as AI-generated music with new label</title>
-      <link>https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/</link>
-      <guid isPermaLink="false">9c635c989ec3f529</guid>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 GMT</pubDate>
-      <category>business</category>
-      <description>The new label doesn&apos;t indicate that there was no or minimal use of AI in the creation process.
-
-来源：TechCrunch AI · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Podwire – help local agents connect Colab/pod easier with E2EE</title>
-      <link>https://github.com/chaosprint/podwire</link>
-      <guid isPermaLink="false">5a67a10cd0e70057</guid>
-      <pubDate>Mon, 07 Dec 2026 19:49:57 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Podwire – help local agents connect Colab/pod easier with E2EE（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Hearth, an open-source browser and device farm for Kubernetes</title>
-      <link>https://github.com/test-zeus-ai/testzeus-hearth</link>
-      <guid isPermaLink="false">fd09e59dfe5246d3</guid>
-      <pubDate>Mon, 07 Dec 2026 19:45:11 GMT</pubDate>
-      <category>oss</category>
-      <description>Show HN: Hearth, an open-source browser and device farm for Kubernetes（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Neon built and deployed a drone SIM game from my phone in one-shot</title>
-      <link>https://drone.42loop.com/</link>
-      <guid isPermaLink="false">0de57de86f27f5d9</guid>
-      <pubDate>Mon, 07 Dec 2026 19:15:54 GMT</pubDate>
-      <category>app</category>
-      <description>It&apos;s getting pretty wild out there. Over Thanksgiving break I was on a cruise, no laptop, just my phone over a satellite link. In the mobile browser I opened Google AI Studio and prompted it to build this.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Claude-16gb, run several Claude Code sessions on a 16 GB Linux laptop</title>
-      <link>https://github.com/https-shubhamsahu/claude-16gb</link>
-      <guid isPermaLink="false">e5467418d41ba62b</guid>
-      <pubDate>Mon, 07 Dec 2026 19:06:53 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Claude-16gb, run several Claude Code sessions on a 16 GB Linux laptop（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Aice-x – Private web hosting where your AI agents publish plain HTML</title>
-      <link>https://aice-x.com/</link>
-      <guid isPermaLink="false">4c9eac302df428ef</guid>
-      <pubDate>Mon, 07 Dec 2026 19:05:49 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Aice-x – Private web hosting where your AI agents publish plain HTML（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Show HN: A map of where your savings would last a lifetime</title>
-      <link>https://wheretoretire.app/</link>
-      <guid isPermaLink="false">f218ccb338993105</guid>
-      <pubDate>Mon, 07 Dec 2026 18:50:29 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: A map of where your savings would last a lifetime
-
-来源：Hacker News · 重要度：56/100</description>
     </item>
   </channel>
 </rss>
