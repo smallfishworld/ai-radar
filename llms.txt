@@ -3,39 +3,39 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-08T04:09:07.549Z
+- Updated: 2026-12-08T04:28:14.741Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-08)
 
-本期覆盖 211 条信号、19 个来源，主要分布在AI 应用与产品（71 条）、AI 编程（42 条）、AI Agent（30 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Anthropic。头条聚焦「美国情报机构考虑限制AI辅助密码学研究」[1]。
+本期覆盖 216 条信号、19 个来源，主要分布在AI 应用与产品（71 条）、AI 编程（42 条）、AI Agent（30 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Anthropic。头条聚焦「美国情报机构考虑限制AI辅助密码学研究」[1]。
 
-Covered 211 signals from 19 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Anthropic. Lead story: "US intelligence wants new limits on AI research that could one day help crack the internet's encryption" [1].
+Covered 216 signals from 19 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Anthropic. Lead story: "US intelligence wants new limits on AI research that could one day help crack the internet's encryption" [1].
 
 ## Top Signals
 
 1. [美国情报机构考虑限制AI辅助密码学研究 (US intelligence wants new limits on AI research that could one day help crack the internet's encryption)](https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/) — The Decoder · score 91/100
-2. [Cohere Transcribe 2 推出 450M Nano，支持逐字与清理转写 (Cohere updates its open-source transcription model, launches a nano version)](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/) — TechCrunch AI · score 85/100
+2. [Cohere Transcribe 2 推出 450M Nano，支持逐字与清理转写 (Cohere updates its open-source transcription model, launches a nano version)](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/) — TechCrunch AI · score 87/100
 3. [DigitalBridge CEO警告AI数据中心面临电力约束 (Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out)](https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/) — The Decoder · score 78/100
 4. [langchain-ai/langchain 发布 langchain-core==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2) — GitHub Releases · score 78/100
 5. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 75/100
 6. [评测，正在成为端侧AI的“最后一公里”](https://www.qbitai.com/2026/12/515814.html) — 量子位 · score 73/100
 7. [google-gemini/gemini-cli 发布 v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — GitHub Releases · score 69/100
-8. [Game-Anything 新增游戏 Mod 生成：将 Coding Agent 变成可验证的交互式学习环境 (Game-Anything adds game mod generation for six supported games)](https://github.com/HKUDS/Game-Anything) — HKUDS / GitHub · score 69/100
+8. [Game-Anything 新增游戏 Mod 生成：将 Coding Agent 变成可验证的交互式学习环境 (Game-Anything adds game mod generation for six supported games)](https://github.com/HKUDS/Game-Anything) — HKUDS / GitHub · score 70/100
 9. [Hugging Face 趋势模型 · 2026-12-07](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
 10. [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — Hacker News · score 59/100
 
 ## Trending Open Source Repositories
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 318663 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 269058 stars: The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 218037 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 213430 stars: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 206731 stars: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 318679 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 269064 stars: The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 218040 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) — 213432 stars: Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 206736 stars: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [ollama/ollama](https://github.com/ollama/ollama) — 189535 stars: Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 188348 stars: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — 188349 stars: AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 - [f/prompts.chat](https://github.com/f/prompts.chat) — 179444 stars: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 
 ## Recent Models

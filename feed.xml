@@ -6,7 +6,17 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:09:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:28:14 GMT</lastBuildDate>
+    <item>
+      <title>[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report</title>
+      <link>https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/</link>
+      <guid isPermaLink="false">59148550c22dc46f</guid>
+      <pubDate>Tue, 08 Dec 2026 04:26:52 GMT</pubDate>
+      <category>research</category>
+      <description>December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.
+
+来源：Latent Space · 重要度：54/100</description>
+    </item>
     <item>
       <title>Modern Symlink, Create Symlinks from the Context Menu</title>
       <link>https://apps.microsoft.com/detail/9n9qgv58x9lb?hl=en-US&amp;gl=US</link>
@@ -38,6 +48,36 @@
 来源：Show HN · 重要度：50/100</description>
     </item>
     <item>
+      <title>当算力狂奔，谁来调度数据中心的”算电热冷”？</title>
+      <link>https://www.qbitai.com/2026/12/515936.html</link>
+      <guid isPermaLink="false">c52c54c43db96660</guid>
+      <pubDate>Tue, 08 Dec 2026 02:58:28 GMT</pubDate>
+      <category>chip</category>
+      <description>光合智能物理 AI 引擎，重构算力基础设施“确定性”
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发</title>
+      <link>https://www.qbitai.com/2026/12/515917.html</link>
+      <guid isPermaLink="false">f1f8b4c564d8c99f</guid>
+      <pubDate>Tue, 08 Dec 2026 02:51:50 GMT</pubDate>
+      <category>research</category>
+      <description>45秒直出、70个全模态参考
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座</title>
+      <link>https://www.qbitai.com/2026/12/515914.html</link>
+      <guid isPermaLink="false">e0a193af4ecbb532</guid>
+      <pubDate>Tue, 08 Dec 2026 02:50:12 GMT</pubDate>
+      <category>coding</category>
+      <description>OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide
+
+来源：量子位 · 重要度：57/100</description>
+    </item>
+    <item>
       <title>Agent Capsule – Commit interoperable context, migrate across harnesses</title>
       <link>https://github.com/agentcapsule/agent-capsule</link>
       <guid isPermaLink="false">00ca26e2505cfe2f</guid>
@@ -46,6 +86,26 @@
       <description>Show HN: Agent Capsule – Commit interoperable context, migrate across harnesses（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局</title>
+      <link>https://www.qbitai.com/2026/12/515904.html</link>
+      <guid isPermaLink="false">31783ca20e946a0a</guid>
+      <pubDate>Tue, 08 Dec 2026 02:39:47 GMT</pubDate>
+      <category>llm</category>
+      <description>比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>比亚迪11月销量超50万辆创新高 连续7个月同比增长</title>
+      <link>https://www.qbitai.com/2026/12/515899.html</link>
+      <guid isPermaLink="false">7bf2a1eda3fa1339</guid>
+      <pubDate>Tue, 08 Dec 2026 02:34:04 GMT</pubDate>
+      <category>llm</category>
+      <description>比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长
+
+来源：量子位 · 重要度：53/100</description>
     </item>
     <item>
       <title>Self-Hosted Claude Artifacts Alternative</title>
@@ -346,66 +406,6 @@
       <description>What&apos;s changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, chan…
 
 来源：GitHub Releases · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</title>
-      <link>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</link>
-      <guid isPermaLink="false">9b4ea3bd6d90950a</guid>
-      <pubDate>Mon, 07 Dec 2026 21:23:35 GMT</pubDate>
-      <category>llm</category>
-      <description>DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Pelican on a bike, but every point is a graph node</title>
-      <link>https://pelican-graph.pelican-graph-pages.workers.dev/</link>
-      <guid isPermaLink="false">50a2b6d13810800e</guid>
-      <pubDate>Mon, 07 Dec 2026 21:23:17 GMT</pubDate>
-      <category>coding</category>
-      <description>I saw the ASCII take of the Pelican on a bike ( https://chetaslua.github.io/pelican-ride/ ) earlier today and wondered how far a graph-visualization library could be pushed as a rendering engine.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/</link>
-      <guid isPermaLink="false">94c7aac9f8a0b61b</guid>
-      <pubDate>Mon, 07 Dec 2026 21:20:42 GMT</pubDate>
-      <category>research</category>
-      <description>Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio.
-
-来源：AWS Machine Learning · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Agent-librarian – find the stale notes in Claude Code&apos;s memory</title>
-      <link>https://github.com/gesposito/agent-librarian</link>
-      <guid isPermaLink="false">73b995c1a8a8f199</guid>
-      <pubDate>Mon, 07 Dec 2026 21:08:45 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Agent-librarian – find the stale notes in Claude Code&apos;s memory（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
-      <guid isPermaLink="false">80c9984d92315693</guid>
-      <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
-      <category>app</category>
-      <description>https://agus.red/writeups/tcp-port-hijack/
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>I Remade GORILLA.BAS for the Browser</title>
-      <link>https://news.ycombinator.com/item?id=50800676</link>
-      <guid isPermaLink="false">53e1de543fe4a851</guid>
-      <pubDate>Mon, 07 Dec 2026 21:06:10 GMT</pubDate>
-      <category>chip</category>
-      <description>Gorillas (or GORILLA.BAS) was one of the demo games included with QBasic for MS-DOS 5, which I have fond memories of playing as a child. I made a nearly pixel-perfect browser recreation of it.
-
-来源：Show HN · 重要度：48/100</description>
     </item>
   </channel>
 </rss>
