@@ -29,7 +29,7 @@
 ```text
 30+ 数据源（RSS / HN / ShowHN / HF Daily Papers / arXiv / GitHub / OpenRouter）
         │
-        ▼  GitHub Actions（每日 2 次：北京时间 08:00 / 17:00）
+        ▼  GitHub Actions（每日 2 次：北京时间 07:45 / 16:45）
   清洗 → 跨语言实体/Jaccard 聚类 → 4 维评分 → 双模式双语 AI 分析
         │
         ├──▶ data 分支（按日分片持久化：latest.json / history-index.json / publications/ / history/）

@@ -73,7 +73,7 @@ function hoursSince(iso: string, now = Date.now()): number {
   return Math.max(0, (now - t) / 3_600_000);
 }
 
-/** 计算下一次北京时间 08:00 或 17:00 的自动采集时间（ISO） */
+/** 计算下一次北京时间 07:45 或 16:45 的自动采集时间（ISO） */
 function nextBeijingRun(now: Date): string {
   const OFFSET_MS = 8 * 3_600_000;
   const local = new Date(now.getTime() + OFFSET_MS);
@@ -81,9 +81,9 @@ function nextBeijingRun(now: Date): string {
   const m = local.getUTCMonth();
   const d = local.getUTCDate();
   const candidates = [
-    Date.UTC(y, m, d, 8, 0, 0) - OFFSET_MS,
-    Date.UTC(y, m, d, 17, 0, 0) - OFFSET_MS,
-    Date.UTC(y, m, d + 1, 8, 0, 0) - OFFSET_MS,
+    Date.UTC(y, m, d, 7, 45, 0) - OFFSET_MS,
+    Date.UTC(y, m, d, 16, 45, 0) - OFFSET_MS,
+    Date.UTC(y, m, d + 1, 7, 45, 0) - OFFSET_MS,
   ];
   const next = candidates.find((ts) => ts > now.getTime()) ?? candidates[2];
   return new Date(next).toISOString();

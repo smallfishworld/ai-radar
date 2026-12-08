@@ -12,8 +12,8 @@ on:
         type: string
         required: false
   schedule:
-    - cron: "0 0 * * *" # 北京时间 08:00 (UTC 00:00)
-    - cron: "0 9 * * *" # 北京时间 17:00 (UTC 09:00)
+    - cron: "45 23 * * *" # 北京时间 07:45 (UTC 23:45，避开整点高峰)
+    - cron: "45 8 * * *"  # 北京时间 16:45 (UTC 08:45，避开整点高峰)
   push:
     branches: [main]
   issues:
