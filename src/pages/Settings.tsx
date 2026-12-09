@@ -82,11 +82,11 @@ export function Settings() {
   }
 
   return (
-    <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-3">
+    <div className="mx-auto max-w-[1240px] px-3.5 py-6 sm:px-4 sm:py-8 lg:px-6">
+      <header className="mb-5 flex flex-wrap items-end justify-between gap-3 sm:mb-6">
         <div>
-          <h1 className="flex items-center gap-2 text-[24px] font-semibold tracking-[-0.03em] text-ink">
-            <Settings2 size={20} className="text-[color:var(--accent)]" />
+          <h1 className="flex items-center gap-2 text-[21px] font-semibold tracking-[-0.03em] text-ink sm:text-[24px]">
+            <Settings2 size={19} className="text-[color:var(--accent)] sm:h-5 sm:w-5" />
             {t('settings.title')}
           </h1>
           <p className="mt-1.5 text-[12.5px] text-muted">{t('settings.subtitle')}</p>
@@ -161,7 +161,27 @@ export function Settings() {
           <LoadingBlock rows={4} />
         ) : (
           <Panel className="overflow-hidden">
-            <div className="overflow-x-auto">
+            <ul className="divide-y divide-line sm:hidden">
+              {(data?.sources ?? []).map((s) => (
+                <li key={s.id} className="px-3.5 py-3 text-[12px]">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="truncate font-medium text-ink">{s.name}</span>
+                    <Badge tone={s.status === 'ok' ? 'accent' : s.status === 'degraded' ? 'amber' : 'danger'}>
+                      {s.status}
+                    </Badge>
+                  </div>
+                  <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-faint">
+                    <span className="font-mono">{s.kind}</span>
+                    <span className="num text-muted">{s.itemsLastRun > 0 ? `+${s.itemsLastRun}` : '0'} items</span>
+                    {s.latencyMs != null && <span className="num">{s.latencyMs}ms</span>}
+                    <span className="ml-auto num">{s.lastRunAt ? relativeTime(s.lastRunAt, lang) : '—'}</span>
+                  </div>
+                  {s.lastError && <div className="mt-1 truncate text-[10.5px] text-[color:var(--danger)]">{s.lastError}</div>}
+                </li>
+              ))}
+            </ul>
+
+            <div className="hidden overflow-x-auto sm:block">
               <table className="w-full min-w-[640px] text-left text-[12px]">
                 <thead>
                   <tr className="border-b border-line text-[10.5px] uppercase tracking-[0.06em] text-faint">

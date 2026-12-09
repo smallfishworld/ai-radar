@@ -1,4 +1,4 @@
-import { ArrowUpRight, BookOpen, GitFork, Sparkles, Star } from 'lucide-react';
+import { ArrowUpRight, BookOpen, GitFork, Sparkles, Star, TrendingUp } from 'lucide-react';
 import type { ModelInfo, Repo, ToolInfo } from '../types';
 import { useI18n } from '../lib/i18n';
 import { formatContext, formatDate, formatNumber, formatPrice, relativeTime } from '../lib/format';
@@ -28,25 +28,46 @@ export function RepoCard({ repo, compact = false }: { repo: Repo; compact?: bool
   const langColor = (repo.language && LANG_COLORS[repo.language]) || 'var(--accent)';
   const zreadUrl = `https://zread.ai/${repo.fullName}`;
   const deepwikiUrl = `https://deepwiki.com/${repo.fullName}`;
+  const createdMs = Date.parse(repo.createdAt);
+  const isNew = !Number.isNaN(createdMs) && Date.now() - createdMs <= 30 * 86_400_000;
+  const hasDayGain = repo.growthDay != null && repo.growthDay > 0;
+  const hasWeekGain = !hasDayGain && repo.growthWeek != null && repo.growthWeek > 0;
 
   return (
-    <article className="panel panel-hover group flex flex-col gap-2.5 p-4">
-      <div className="flex items-start justify-between gap-3">
+    <article className="panel panel-hover group flex flex-col gap-2.5 p-3.5 sm:p-4">
+      <div className="flex items-start justify-between gap-2.5 sm:gap-3">
         <div className="min-w-0 flex-1">
-          <a
-            href={repo.url}
-            target="_blank"
-            rel="noreferrer noopener"
-            className="inline-flex max-w-full items-center gap-1.5 text-[13.5px] font-medium text-ink hover:text-[color:var(--accent)]"
-          >
-            <span className="truncate">{repo.fullName}</span>
-            <ArrowUpRight size={13} className="shrink-0 text-faint" />
-          </a>
-          <div className="mt-1.5 flex flex-wrap items-center gap-2 text-[11px]">
+          <div className="flex items-center gap-1.5">
+            <a
+              href={repo.url}
+              target="_blank"
+              rel="noreferrer noopener"
+              className="inline-flex min-w-0 max-w-full items-center gap-1.5 text-[13.5px] font-medium text-ink hover:text-[color:var(--accent)]"
+            >
+              <span className="truncate">{repo.fullName}</span>
+              <ArrowUpRight size={13} className="shrink-0 text-faint" />
+            </a>
+            {isNew && (
+              <span className="shrink-0 rounded bg-[color:var(--accent-dim)] px-1.5 py-0.5 text-[9.5px] font-semibold text-[color:var(--accent)]">
+                {t('repos.newBadge')}
+              </span>
+            )}
+          </div>
+          <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-[11px] sm:gap-2">
             <span className="num inline-flex items-center gap-1 rounded-md border border-line bg-elevated/70 px-1.5 py-0.5 font-medium text-ink">
               <Star size={11} className="text-[color:var(--amber)]" fill="currentColor" />
               {formatNumber(repo.stars)}
             </span>
+            {hasDayGain && (
+              <span className="num inline-flex items-center gap-0.5 rounded-md border border-[color:var(--accent)]/35 bg-[color:var(--accent-dim)] px-1.5 py-0.5 font-medium text-[color:var(--accent)]">
+                <TrendingUp size={10} />+{formatNumber(repo.growthDay!)} {t('repos.todayGain')}
+              </span>
+            )}
+            {hasWeekGain && (
+              <span className="num inline-flex items-center gap-0.5 rounded-md border border-[color:var(--accent)]/30 bg-[color:var(--accent-dim)] px-1.5 py-0.5 font-medium text-[color:var(--accent)]">
+                <TrendingUp size={10} />+{formatNumber(repo.growthWeek!)}/{t('repos.weekGain')}
+              </span>
+            )}
             {repo.language && (
               <span className="inline-flex items-center gap-1.5 rounded-md border border-line px-1.5 py-0.5 text-muted">
                 <span className="h-2 w-2 rounded-full" style={{ backgroundColor: langColor }} />

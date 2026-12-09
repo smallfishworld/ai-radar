@@ -75,6 +75,77 @@ function toRepo(repo: GithubRepo): Repo {
   };
 }
 
+function daysAgoDate(days: number, now = Date.now()): string {
+  return new Date(now - days * 86_400_000).toISOString().slice(0, 10);
+}
+
+const AI_TRENDING_PATTERN =
+  /\b(ai|llm|gpt|claude|gemini|deepseek|qwen|llama|mistral|agent|agents|mcp|rag|diffusion|transformer|neural|embedding|vector|copilot|vllm|ollama|inference|multimodal|whisper|tts|asr|speech|vision|machine[- ]learning|deep[- ]learning|prompt|eval|benchmark|langchain|langgraph|autogen|crewai|comfyui|fine[- ]tun\w*|openclaw|codex)\b/i;
+
+async function fetchGithubTrendingAI(): Promise<{ fullName: string; starsToday: number | null }[]> {
+  try {
+    const res = await fetch('https://github.com/trending?since=daily', {
+      signal: AbortSignal.timeout(10000),
+      headers: {
+        'user-agent': config.userAgent,
+        accept: 'text/html',
+      },
+    });
+    if (!res.ok) return [];
+    const html = await res.text();
+    const articles = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) ?? [];
+    const matched: { fullName: string; starsToday: number | null }[] = [];
+
+    for (const block of articles) {
+      const repoMatch = block.match(/<h2[^>]*>[\s\S]*?href="\/([^/"\s]+\/[^/"\s]+)"/);
+      if (!repoMatch?.[1]) continue;
+      const fullName = repoMatch[1].trim();
+      const descMatch = block.match(/<p[^>]*>([\s\S]*?)<\/p>/);
+      const desc = (descMatch?.[1] ?? '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+      if (!AI_TRENDING_PATTERN.test(`${fullName} ${desc}`)) continue;
+
+      const todayMatch = block.match(/([\d,]+)\s+stars\s+today/i);
+      const starsToday = todayMatch ? Number(todayMatch[1].replace(/,/g, '')) : null;
+      matched.push({
+        fullName,
+        starsToday: Number.isFinite(starsToday) ? starsToday : null,
+      });
+      if (matched.length >= 12) break;
+    }
+    return matched;
+  } catch (error) {
+    console.warn('[github] trending page fetch skipped:', (error as Error).message);
+    return [];
+  }
+}
+
+function buildDynamicSearches(now = Date.now()): { id: string; query: string; sort: 'stars' | 'updated'; perPage: number }[] {
+  const d3 = daysAgoDate(3, now);
+  const d7 = daysAgoDate(7, now);
+  const d30 = daysAgoDate(30, now);
+  return [
+    {
+      id: 'new-7d',
+      query: `(ai OR llm OR agent OR mcp OR rag OR multimodal) created:>${d7} stars:>25`,
+      sort: 'stars',
+      perPage: 15,
+    },
+    {
+      id: 'new-30d',
+      query: `(ai OR llm OR agent OR mcp OR "coding agent" OR "ai-agent") created:>${d30} stars:>120`,
+      sort: 'stars',
+      perPage: 15,
+    },
+    {
+      id: 'active-rising',
+      query: `(topic:llm OR topic:ai-agent OR topic:mcp-server OR topic:ai-tools) pushed:>${d3} stars:80..15000`,
+      sort: 'updated',
+      perPage: 15,
+    },
+    ...GITHUB_SEARCHES.map((s) => ({ id: s.id, query: s.query, sort: 'stars' as const, perPage: 8 })),
+  ];
+}
+
 export const githubReposCollector: Collector = {
   id: 'github-repos',
   name: 'GitHub Trending',
@@ -82,10 +153,31 @@ export const githubReposCollector: Collector = {
   intervalMinutes: 60,
   async run() {
     const repos = new Map<string, Repo>();
-    for (const search of GITHUB_SEARCHES) {
+
+    // 1. 优先抓取 GitHub Trending Daily 中的 AI 相关项目（捕获当日真实 Star 飙升）
+    const trendingToday = await fetchGithubTrendingAI();
+    for (const entry of trendingToday) {
+      try {
+        const repo = await fetchJSON<GithubRepo>(`https://api.github.com/repos/${entry.fullName}`, {
+          headers: authHeaders(),
+          timeoutMs: 12000,
+        });
+        if (repo.archived) continue;
+        const mapped = toRepo(repo);
+        if (entry.starsToday != null && entry.starsToday > 0) {
+          mapped.growthDay = entry.starsToday;
+        }
+        repos.set(repo.full_name, mapped);
+      } catch (error) {
+        console.warn(`[github] trending repo "${entry.fullName}" failed:`, (error as Error).message);
+      }
+    }
+
+    // 2. 动态滚动窗口检索（近 7 天新秀 / 近 30 天黑马 / 近 3 天活跃中小项目）+ 生态基准检索
+    for (const search of buildDynamicSearches()) {
       const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(
         search.query,
-      )}&sort=stars&order=desc&per_page=12`;
+      )}&sort=${search.sort}&order=desc&per_page=${search.perPage}`;
       try {
         const data = await fetchJSON<GithubSearchResponse>(url, { headers: authHeaders(), timeoutMs: 15000 });
         for (const repo of data.items ?? []) {

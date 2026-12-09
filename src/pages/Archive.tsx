@@ -44,9 +44,9 @@ export function Archive({
   const report = useApi<{ report: WeeklyReport }>(week ? `/api/report?week=${week}` : null);
 
   return (
-    <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-5">
-        <h1 className="text-[24px] font-semibold tracking-[-0.03em] text-ink">{t('archive.title')}</h1>
+    <div className="mx-auto max-w-[1240px] px-3.5 py-6 sm:px-4 sm:py-8 lg:px-6">
+      <header className="mb-4 sm:mb-5">
+        <h1 className="text-[21px] font-semibold tracking-[-0.03em] text-ink sm:text-[24px]">{t('archive.title')}</h1>
         <p className="mt-1.5 text-[12.5px] text-muted">{t('archive.subtitle')}</p>
       </header>
 
@@ -56,18 +56,20 @@ export function Archive({
         <LoadingBlock rows={4} />
       ) : (
         <div className="grid gap-5 lg:grid-cols-[240px_minmax(0,1fr)]">
-          <aside className="space-y-4">
+          <aside className="min-w-0 space-y-4">
             <Panel className="p-3 lg:sticky lg:top-[72px]">
               <div className="mb-2 flex items-center gap-1.5 px-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-faint">
                 <CalendarDays size={12} /> {t('archive.dates')}
               </div>
-              <ul className="max-h-[420px] space-y-0.5 overflow-y-auto pr-1">
+              <ul className="no-scrollbar flex gap-1.5 overflow-x-auto pb-0.5 lg:block lg:max-h-[420px] lg:space-y-0.5 lg:overflow-y-auto lg:pb-0 lg:pr-1">
                 {(data?.dates ?? []).map((d) => (
-                  <li key={d.date}>
+                  <li key={d.date} className="shrink-0">
                     <button
                       onClick={() => setDate(d.date)}
-                      className={`flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-2 text-left text-[12px] transition ${
-                        date === d.date ? 'bg-elevated text-ink' : 'text-muted hover:bg-elevated/60 hover:text-ink'
+                      className={`flex items-center justify-between gap-2 whitespace-nowrap rounded-lg border px-2.5 py-2 text-left text-[12px] transition lg:w-full lg:border-transparent ${
+                        date === d.date
+                          ? 'border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] font-medium text-ink lg:bg-elevated'
+                          : 'border-line text-muted hover:bg-elevated/60 hover:text-ink'
                       }`}
                     >
                       <span className="num">{d.date}</span>

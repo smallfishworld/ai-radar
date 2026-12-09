@@ -13,10 +13,10 @@ export function Trends() {
   const { data, loading, error, reload } = useApi<TrendsData>(`/api/trends?days=${days}`);
 
   return (
-    <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-5 flex flex-wrap items-end justify-between gap-3">
+    <div className="mx-auto max-w-[1240px] px-3.5 py-6 sm:px-4 sm:py-8 lg:px-6">
+      <header className="mb-4 flex flex-wrap items-end justify-between gap-3 sm:mb-5">
         <div>
-          <h1 className="text-[24px] font-semibold tracking-[-0.03em] text-ink">{t('trends.title')}</h1>
+          <h1 className="text-[21px] font-semibold tracking-[-0.03em] text-ink sm:text-[24px]">{t('trends.title')}</h1>
           <p className="mt-1.5 text-[12.5px] text-muted">{t('trends.subtitle')}</p>
         </div>
         <div className="flex items-center gap-1.5">

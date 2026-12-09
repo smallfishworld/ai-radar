@@ -31,7 +31,7 @@ export function LogoWordmark({ compact = false }: { compact?: boolean }) {
       {!compact && (
         <span className="flex flex-col leading-none">
           <span className="text-[14.5px] font-semibold tracking-[-0.02em] text-ink">AI Radar</span>
-          <span className="mt-[3px] text-[10px] tracking-[0.02em] text-faint">Less Noise. More Signal.</span>
+          <span className="mt-[3px] hidden text-[10px] tracking-[0.02em] text-faint sm:block">Less Noise. More Signal.</span>
         </span>
       )}
     </span>

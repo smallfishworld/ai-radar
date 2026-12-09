@@ -3,6 +3,7 @@ import { config } from '../config';
 import type { Category, Digest, NewsItem, Repo, StoreState, WeeklyReport } from '../types';
 import { CATEGORY_IDS } from '../types';
 import { CATEGORY_ZH } from '../pipeline/classify';
+import { repoMomentumScore } from '../pipeline/news';
 import { hashId, sanitizeUntrusted } from '../utils/text';
 import { chatJSON, isAiEnabled, markValidated, providerIdentity } from './provider';
 
@@ -299,7 +300,8 @@ export async function analyzeReposWithAI(
   if (!isAiEnabled()) return 0;
 
   const jobs: { repo: Repo; key: string }[] = [];
-  const ordered = repos.slice().sort((a, b) => b.stars - a.stars);
+  const now = Date.now();
+  const ordered = repos.slice().sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now));
 
   for (const repo of ordered) {
     if (repo.analysisMode === 'ai' && repo.summaryZh) continue;

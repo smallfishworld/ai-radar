@@ -164,6 +164,33 @@ export function recomputeGrowth(repos: Repo[]): void {
   }
 }
 
+/**
+ * 综合动量分：让“今日/本周飙升 + 新近诞生高增速 + 近期活跃维护”的项目自然浮到前面，
+ * 避免高总 Star 的老牌巨无霸长期霸榜导致每天内容一成不变。
+ */
+export function repoMomentumScore(repo: Repo, now = Date.now()): number {
+  const dayGain = repo.growthDay != null && repo.growthDay > 0 ? Math.min(160, Math.log10(1 + repo.growthDay) * 36) : 0;
+  const weekGain = repo.growthWeek != null && repo.growthWeek > 0 ? Math.min(100, Math.log10(1 + repo.growthWeek) * 22) : 0;
+
+  const createdMs = Date.parse(repo.createdAt);
+  const ageDays = Number.isNaN(createdMs) ? 365 : Math.max(1, (now - createdMs) / 86_400_000);
+  let velocityBonus = 0;
+  if (ageDays <= 90) {
+    const starsPerDay = repo.stars / ageDays;
+    velocityBonus = Math.min(48, Math.log10(1 + starsPerDay) * 20);
+    if (ageDays <= 14) velocityBonus += 14;
+    else if (ageDays <= 30) velocityBonus += 8;
+  }
+
+  const pushedMs = Date.parse(repo.pushedAt);
+  const pushedDays = Number.isNaN(pushedMs) ? 90 : Math.max(0, (now - pushedMs) / 86_400_000);
+  const freshness =
+    pushedDays <= 2 ? 16 : pushedDays <= 7 ? 11 : pushedDays <= 14 ? 6 : pushedDays <= 30 ? 2 : -8;
+
+  const starBaseline = Math.log10(1 + Math.max(0, repo.stars)) * 3.5;
+  return dayGain + weekGain + velocityBonus + freshness + starBaseline;
+}
+
 export function ingestRepos(state: StoreState, incoming: Repo[]): number {
   let updated = 0;
   const today = dateKey();
@@ -199,15 +226,22 @@ export function ingestRepos(state: StoreState, incoming: Repo[]): number {
     existing.url = repo.url;
 
     recomputeGrowth([existing]);
+    // 若历史快照尚无昨日基准，保留来自 GitHub Trending Daily 的当日真实增量
+    if (existing.growthDay == null && repo.growthDay != null && repo.growthDay > 0) {
+      existing.growthDay = repo.growthDay;
+    }
     updated += 1;
   }
 
-  // 价值分析：仅在存在可验证信号时生成结构化判断
+  // 价值分析：随最新 Star 与增量同步刷新结构化判断
   for (const repo of state.repos) {
-    if (repo.valueAnalysis) continue;
     const bits: string[] = [];
     bits.push(`累计 ${repo.stars.toLocaleString('en-US')} Star、${repo.forks.toLocaleString('en-US')} Fork`);
-    if (repo.growthWeek != null) bits.push(`近 7 天新增 ${repo.growthWeek.toLocaleString('en-US')} Star`);
+    if (repo.growthDay != null && repo.growthDay > 0) {
+      bits.push(`今日新增 ${repo.growthDay.toLocaleString('en-US')} Star`);
+    } else if (repo.growthWeek != null && repo.growthWeek > 0) {
+      bits.push(`近 7 天新增 ${repo.growthWeek.toLocaleString('en-US')} Star`);
+    }
     if (repo.language) bits.push(`主要语言 ${repo.language}`);
     if (repo.license) bits.push(`许可证 ${repo.license}`);
     const activityText =
@@ -223,8 +257,16 @@ export function ingestRepos(state: StoreState, incoming: Repo[]): number {
     repo.valueAnalysis = `${bits.join('，')}${focus ? `；主要方向：${focus}` : ''}。`;
   }
 
-  state.repos = state.repos
-    .sort((a, b) => b.stars - a.stars)
-    .slice(0, 200);
+  // 均衡保留：前 160 个高动量/新锐项目 + 前 80 个高总 Star 生态基准项目，避免新秀被老项目挤出
+  const now = Date.now();
+  const byMomentum = state.repos.slice().sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now));
+  const byStars = state.repos.slice().sort((a, b) => b.stars - a.stars);
+  const kept = new Map<string, Repo>();
+  for (const r of byMomentum.slice(0, 160)) kept.set(r.id, r);
+  for (const r of byStars) {
+    if (kept.size >= 240) break;
+    if (!kept.has(r.id)) kept.set(r.id, r);
+  }
+  state.repos = [...kept.values()].sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now));
   return updated;
 }

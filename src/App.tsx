@@ -96,8 +96,8 @@ export default function App() {
 
       <main className="flex-1">{pages[path] ?? pages['/']}</main>
 
-      <footer className="mt-12 border-t border-line">
-        <div className="mx-auto flex max-w-[1240px] flex-col gap-4 px-4 py-8 lg:flex-row lg:items-center lg:justify-between lg:px-6">
+      <footer className="mt-10 border-t border-line sm:mt-12">
+        <div className="safe-bottom mx-auto flex max-w-[1240px] flex-col gap-4 px-3.5 py-6 sm:px-4 sm:py-8 lg:flex-row lg:items-center lg:justify-between lg:px-6">
           <div className="flex items-center gap-2.5">
             <RadarLogo size={22} animated={false} />
             <div>

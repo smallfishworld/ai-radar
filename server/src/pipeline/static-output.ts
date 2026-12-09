@@ -93,25 +93,49 @@ function summarizeDay(day: string, items: NewsItem[]): HistoryIndexEntry {
 
 /**
  * 基于已持久化的按日快照（history/YYYY-MM-DD.json）计算仓库真实的 1 天 / 7 天 Star 增量。
+ * 若恰好缺少 -1 天或 -7 天快照，自动回退到邻近日期快照，避免漏跑一次导致全量增长为空。
  */
 export async function applySnapshotGrowth(
   dataDir: string,
   repos: Repo[],
   today: string,
 ): Promise<Repo[]> {
-  const [dailySnap, weeklySnap] = await Promise.all([
+  const [snap1, snap2, snap7, snap6, snap8] = await Promise.all([
     readJsonFile<HistoryDaySnapshot | null>(path.join(dataDir, 'history', `${offsetDay(today, -1)}.json`), null),
+    readJsonFile<HistoryDaySnapshot | null>(path.join(dataDir, 'history', `${offsetDay(today, -2)}.json`), null),
     readJsonFile<HistoryDaySnapshot | null>(path.join(dataDir, 'history', `${offsetDay(today, -7)}.json`), null),
+    readJsonFile<HistoryDaySnapshot | null>(path.join(dataDir, 'history', `${offsetDay(today, -6)}.json`), null),
+    readJsonFile<HistoryDaySnapshot | null>(path.join(dataDir, 'history', `${offsetDay(today, -8)}.json`), null),
   ]);
 
-  const dailyMap = new Map((dailySnap?.repos ?? []).map((r) => [r.fullName, r.stars]));
-  const weeklyMap = new Map((weeklySnap?.repos ?? []).map((r) => [r.fullName, r.stars]));
+  const day1Map = new Map((snap1?.repos ?? []).map((r) => [r.fullName, r.stars]));
+  const day2Map = new Map((snap2?.repos ?? []).map((r) => [r.fullName, r.stars]));
+  const weekMaps = [snap7, snap6, snap8]
+    .filter((s): s is HistoryDaySnapshot => Boolean(s))
+    .map((s) => new Map(s.repos.map((r) => [r.fullName, r.stars])));
 
-  return repos.map((repo) => ({
-    ...repo,
-    growthDay: dailyMap.has(repo.fullName) ? repo.stars - dailyMap.get(repo.fullName)! : repo.growthDay,
-    growthWeek: weeklyMap.has(repo.fullName) ? repo.stars - weeklyMap.get(repo.fullName)! : repo.growthWeek,
-  }));
+  return repos.map((repo) => {
+    let growthDay = repo.growthDay;
+    if (day1Map.has(repo.fullName)) {
+      growthDay = repo.stars - day1Map.get(repo.fullName)!;
+    } else if (day2Map.has(repo.fullName)) {
+      growthDay = Math.round((repo.stars - day2Map.get(repo.fullName)!) / 2);
+    }
+
+    let growthWeek = repo.growthWeek;
+    for (const wMap of weekMaps) {
+      if (wMap.has(repo.fullName)) {
+        growthWeek = repo.stars - wMap.get(repo.fullName)!;
+        break;
+      }
+    }
+
+    return {
+      ...repo,
+      growthDay,
+      growthWeek,
+    };
+  });
 }
 
 /**

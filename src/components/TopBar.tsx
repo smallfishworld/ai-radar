@@ -32,7 +32,7 @@ export function TopBar({
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-[color:var(--bg)]/85 backdrop-blur-xl">
-      <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-3 px-4 lg:px-6">
+      <div className="mx-auto flex h-[52px] max-w-[1240px] items-center gap-2 px-3.5 sm:h-14 sm:gap-3 sm:px-4 lg:px-6">
         <button onClick={() => navigate('/')} className="shrink-0" aria-label="AI Radar">
           <LogoWordmark />
         </button>
@@ -53,7 +53,7 @@ export function TopBar({
           ))}
         </nav>
 
-        <div className="ml-auto flex items-center gap-1">
+        <div className="ml-auto flex items-center gap-0.5 sm:gap-1">
           <button
             onClick={onSearch}
             className="hidden h-8 items-center gap-2 rounded-lg border border-line px-2.5 text-[12px] text-muted transition hover:border-line-strong hover:text-ink sm:flex"
@@ -64,10 +64,10 @@ export function TopBar({
           </button>
           <button
             onClick={onSearch}
-            className="grid h-8 w-8 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:hidden"
+            className="grid h-9 w-9 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:hidden"
             aria-label={t('common.search')}
           >
-            <Search size={15} />
+            <Search size={16} />
           </button>
           <a
             href={staticUrl('feed.xml')}
@@ -82,29 +82,29 @@ export function TopBar({
           <button
             onClick={() => navigate('/settings')}
             className={cn(
-              'grid h-8 w-8 place-items-center rounded-lg transition hover:bg-elevated hover:text-ink',
+              'grid h-9 w-9 place-items-center rounded-lg transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8',
               path === '/settings' ? 'bg-elevated text-[color:var(--accent)]' : 'text-muted',
             )}
             title={t('nav.settings')}
             aria-label={t('nav.settings')}
           >
-            <Settings2 size={15} />
+            <Settings2 size={16} className="sm:h-[15px] sm:w-[15px]" />
           </button>
           <button
             onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')}
-            className="grid h-8 w-8 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink"
+            className="grid h-9 w-9 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
             title={t('common.lang')}
             aria-label={t('common.lang')}
           >
-            <Languages size={15} />
+            <Languages size={16} className="sm:h-[15px] sm:w-[15px]" />
           </button>
           <button
             onClick={toggle}
-            className="grid h-8 w-8 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink"
+            className="grid h-9 w-9 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
             title={t('common.theme')}
             aria-label={t('common.theme')}
           >
-            {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
+            {theme === 'dark' ? <Sun size={16} className="sm:h-[15px] sm:w-[15px]" /> : <Moon size={16} className="sm:h-[15px] sm:w-[15px]" />}
           </button>
           <a
             href="https://github.com/smallfishworld/ai-radar"
@@ -119,22 +119,28 @@ export function TopBar({
         </div>
       </div>
 
-      <div className="border-t border-line lg:hidden">
-        <div className="flex gap-1 overflow-x-auto px-3 py-1.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+      <nav className="border-t border-line lg:hidden" aria-label="Mobile navigation">
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto px-3.5 py-2">
           {NAV.map((item) => (
             <button
               key={item.path}
               onClick={() => navigate(item.path)}
               className={cn(
-                'shrink-0 rounded-lg px-2.5 py-1.5 text-[12.5px] transition',
-                path === item.path ? 'bg-elevated text-ink' : 'text-muted',
+                'inline-flex shrink-0 items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[12.5px] leading-none transition',
+                path === item.path
+                  ? 'border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] font-medium text-ink'
+                  : 'border-transparent text-muted active:bg-elevated',
               )}
             >
-              {t(item.key)}
+              {item.path === '/saved' && <Bookmark size={11} />}
+              <span>{t(item.key)}</span>
+              {item.path === '/saved' && savedCount > 0 && (
+                <span className="num rounded bg-elevated px-1 py-0.5 text-[10px] text-faint">{savedCount}</span>
+              )}
             </button>
           ))}
         </div>
-      </div>
+      </nav>
     </header>
   );
 }

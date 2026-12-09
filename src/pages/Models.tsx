@@ -38,24 +38,26 @@ export function Models() {
   }
 
   return (
-    <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-5">
-        <h1 className="text-[24px] font-semibold tracking-[-0.03em] text-ink">{t('models.title')}</h1>
+    <div className="mx-auto max-w-[1240px] px-3.5 py-6 sm:px-4 sm:py-8 lg:px-6">
+      <header className="mb-4 sm:mb-5">
+        <h1 className="text-[21px] font-semibold tracking-[-0.03em] text-ink sm:text-[24px]">{t('models.title')}</h1>
         <p className="mt-1.5 text-[12.5px] text-muted">{t('models.subtitle')}</p>
       </header>
 
-      <div className="mb-5 flex flex-wrap items-center gap-1.5">
-        <span className="text-[11px] text-faint">{t('models.vendor')}</span>
-        <ChipButton active={vendor === ''} onClick={() => setVendor('')}>
-          {t('common.all')}
-        </ChipButton>
-        {(data?.vendors ?? []).map((v) => (
-          <ChipButton key={v} active={vendor === v} onClick={() => setVendor(vendor === v ? '' : v)}>
-            {v}
+      <div className="mb-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-1.5">
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:overflow-visible sm:pb-0">
+          <span className="shrink-0 text-[11px] text-faint">{t('models.vendor')}</span>
+          <ChipButton active={vendor === ''} onClick={() => setVendor('')}>
+            {t('common.all')}
           </ChipButton>
-        ))}
-        <div className="ml-3 flex items-center gap-1.5">
-          <span className="text-[11px] text-faint">{t('models.filterOpen')}</span>
+          {(data?.vendors ?? []).map((v) => (
+            <ChipButton key={v} active={vendor === v} onClick={() => setVendor(vendor === v ? '' : v)}>
+              {v}
+            </ChipButton>
+          ))}
+        </div>
+        <div className="flex items-center gap-1.5 sm:ml-3">
+          <span className="shrink-0 text-[11px] text-faint">{t('models.filterOpen')}</span>
           <ChipButton active={open === 'true'} onClick={() => setOpen(open === 'true' ? '' : 'true')}>
             {t('models.open')}
           </ChipButton>
@@ -76,10 +78,10 @@ export function Models() {
             </button>
           </div>
           <div className="overflow-x-auto">
-            <table className="w-full min-w-[560px] text-left text-[12px]">
+            <table className="w-full min-w-[520px] text-left text-[12px]">
               <thead>
                 <tr className="text-[11px] text-faint">
-                  <th className="px-4 py-2 font-normal">—</th>
+                  <th className="sticky left-0 bg-panel px-3.5 py-2 font-normal sm:px-4">—</th>
                   {compare.map((m) => (
                     <th key={m.id} className="px-4 py-2 font-medium text-ink">
                       {m.name}
@@ -132,10 +134,10 @@ export function Models() {
                   key={model.id}
                   className="grid grid-cols-2 gap-x-3 gap-y-2 px-4 py-3 text-[12px] transition hover:bg-elevated/60 lg:grid-cols-[minmax(180px,1.4fr)_minmax(90px,0.7fr)_100px_110px_120px_80px_40px] lg:items-center"
                 >
-                  <div className="col-span-2 flex min-w-0 items-start gap-2 lg:col-span-1">
+                  <div className="col-span-2 flex min-w-0 items-start gap-2.5 lg:col-span-1">
                     <button
                       onClick={() => toggleCompare(model.id)}
-                      className={`mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded border transition ${
+                      className={`mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded border transition sm:h-4 sm:w-4 ${
                         selected.includes(model.id)
                           ? 'border-[color:var(--accent)] bg-[color:var(--accent-dim)] text-[color:var(--accent)]'
                           : 'border-line-strong text-transparent hover:border-faint'
@@ -221,7 +223,7 @@ function Cell({ label, value, mono }: { label: string; value: string; mono?: boo
 function CompareRow({ label, values }: { label: string; values: string[] }) {
   return (
     <tr>
-      <td className="whitespace-nowrap px-4 py-2 text-[11px] text-faint">{label}</td>
+      <td className="sticky left-0 whitespace-nowrap bg-panel px-3.5 py-2 text-[11px] text-faint sm:px-4">{label}</td>
       {values.map((v, i) => (
         <td key={i} className="num px-4 py-2 text-ink/90">
           {v}

@@ -184,7 +184,6 @@ export const GITHUB_SEARCHES: { id: string; query: string; label: string }[] = [
   { id: 'agent-emerging', query: 'topic:ai-agent stars:>200', label: 'AI Agent 项目' },
   { id: 'ai-tools', query: 'topic:ai-tools stars:>300', label: 'AI 工具项目' },
   { id: 'mcp-server', query: 'topic:mcp-server stars:>150', label: 'MCP Server 项目' },
-  { id: 'new-ai', query: 'topic:artificial-intelligence created:>2026-01-01 stars:>200', label: '新兴 AI 项目' },
 ];
 
 export const HN_QUERIES = ['AI', 'LLM', 'OpenAI', 'Anthropic', 'agent', 'MCP'];

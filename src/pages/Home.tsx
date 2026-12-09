@@ -67,9 +67,9 @@ export function Home({
       {/* Hero */}
       <section className="relative overflow-hidden border-b border-line">
         <div className="pointer-events-none absolute inset-0 grid-bg" />
-        <div className="relative mx-auto max-w-[1240px] px-4 pb-8 pt-9 lg:px-6 lg:pt-12">
-          <div className="flex items-center gap-2 text-[11.5px] text-muted">
-            <span className="h-1.5 w-1.5 animate-pulseDot rounded-full bg-[color:var(--accent)]" />
+        <div className="relative mx-auto max-w-[1240px] px-3.5 pb-6 pt-6 sm:px-4 sm:pb-8 sm:pt-9 lg:px-6 lg:pt-12">
+          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11.5px] text-muted">
+            <span className="h-1.5 w-1.5 shrink-0 animate-pulseDot rounded-full bg-[color:var(--accent)]" />
             <span>{todayLabel(lang)}</span>
             <span className="text-line">/</span>
             <span>{aiEnabled ? t('mode.ai') : t('mode.aggregate')}</span>
@@ -81,12 +81,12 @@ export function Home({
             )}
           </div>
 
-          <div className="mt-3 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div className="mt-3 flex flex-col gap-5 sm:gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div>
-              <h1 className="text-[26px] font-semibold tracking-[-0.035em] text-ink lg:text-[34px]">
+              <h1 className="text-[22px] font-semibold tracking-[-0.035em] text-ink sm:text-[26px] lg:text-[34px]">
                 {t('home.overview')}
               </h1>
-              <p className="mt-2.5 max-w-[560px] text-[13px] leading-relaxed text-muted">
+              <p className="mt-2 max-w-[560px] text-[12.5px] leading-relaxed text-muted sm:mt-2.5 sm:text-[13px]">
                 {digest.coverage.itemCount > 0
                   ? `${t('home.coverage')}: ${digest.coverage.itemCount} ${t('common.items')} · ${digest.coverage.sourceCount} ${t('home.stats.sources')} · ${t('mode.heuristic')}`
                   : t('common.emptyHint')}
@@ -112,31 +112,31 @@ export function Home({
         </div>
       </section>
 
-      <div className="mx-auto max-w-[1240px] px-4 py-7 lg:px-6">
+      <div className="mx-auto max-w-[1240px] px-3.5 py-5 sm:px-4 sm:py-7 lg:px-6">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
           {/* Left column */}
-          <div className="min-w-0 space-y-8">
+          <div className="min-w-0 space-y-6 sm:space-y-8">
             {/* Headline */}
             {headline ? (
               <section>
                 <SectionHeader title={t('home.headline')} />
                 <button
                   onClick={() => onOpenItem(headline)}
-                  className="panel group relative w-full overflow-hidden p-5 text-left transition hover:border-line-strong lg:p-6"
+                  className="panel group relative w-full overflow-hidden p-4 text-left transition hover:border-line-strong sm:p-5 lg:p-6"
                 >
-                  <div className="flex items-center gap-2 text-[11px] text-faint">
+                  <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-faint">
                     <Badge tone="accent">{category(headline.category)}</Badge>
                     <span>{headline.source}</span>
                     <span>·</span>
                     <span>{relativeTime(headline.publishedAt, lang)}</span>
                   </div>
-                  <h2 className="mt-3 text-[20px] font-semibold leading-[1.4] tracking-[-0.02em] text-ink lg:text-[23px]">
+                  <h2 className="mt-2.5 text-[17.5px] font-semibold leading-[1.42] tracking-[-0.02em] text-ink sm:mt-3 sm:text-[20px] lg:text-[23px]">
                     {headline.titleZh ?? headline.title}
                   </h2>
-                  <p className="mt-2.5 line-clamp-3 max-w-[780px] text-[13px] leading-[1.8] text-muted">
+                  <p className="mt-2 line-clamp-3 max-w-[780px] text-[12.5px] leading-[1.75] text-muted sm:mt-2.5 sm:text-[13px] sm:leading-[1.8]">
                     {headline.summary}
                   </p>
-                  <div className="mt-4 flex items-center gap-4">
+                  <div className="mt-3.5 flex flex-wrap items-center gap-2 sm:mt-4 sm:gap-4">
                     <div className="flex items-center gap-1.5">
                       <ScorePill label={t('common.importance')} value={headline.importance} />
                       <ScorePill label={t('common.heat')} value={headline.heat} />

@@ -72,24 +72,24 @@ export function SearchPalette({ open, onClose, onOpenItem }: { open: boolean; on
   if (!open) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-[12vh]">
+    <div className="fixed inset-0 z-50 flex items-start justify-center px-3 pt-4 sm:px-4 sm:pt-[12vh]">
       <div className="absolute inset-0 bg-black/55 backdrop-blur-[2px]" onClick={onClose} />
       <div className="relative w-full max-w-[600px] overflow-hidden rounded-2xl border border-line-strong bg-panel shadow-soft animate-rise">
-        <div className="flex items-center gap-2.5 border-b border-line px-4">
-          <Search size={15} className="text-faint" />
+        <div className="flex items-center gap-2.5 border-b border-line px-3.5 sm:px-4">
+          <Search size={15} className="shrink-0 text-faint" />
           <input
             ref={inputRef}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t('common.searchPlaceholder')}
-            className="h-12 flex-1 bg-transparent text-[13.5px] text-ink outline-none placeholder:text-faint"
+            className="h-12 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:text-[13.5px]"
           />
           {loading && <Loader2 size={14} className="animate-spin text-faint" />}
-          <button onClick={onClose} className="rounded p-1 text-faint hover:text-ink" aria-label={t('common.close')}>
-            <X size={15} />
+          <button onClick={onClose} className="grid h-8 w-8 place-items-center rounded-lg text-faint hover:bg-elevated hover:text-ink" aria-label={t('common.close')}>
+            <X size={16} />
           </button>
         </div>
-        <div className="max-h-[52vh] overflow-y-auto p-2">
+        <div className="max-h-[65vh] overflow-y-auto p-2 sm:max-h-[52vh]">
           {items.length === 0 && !loading && (
             <p className="px-3 py-8 text-center text-[12.5px] text-faint">{t('feed.noResults')}</p>
           )}

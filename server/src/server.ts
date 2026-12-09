@@ -7,6 +7,7 @@ import { config } from './config';
 import { isAnalysisAvailable } from './ai/analyzer';
 import { buildDigest, buildWeeklyReport, selectDailyItems } from './pipeline/digest';
 import { CATEGORY_ZH } from './pipeline/classify';
+import { repoMomentumScore } from './pipeline/news';
 import { isRunning, schedulerState } from './pipeline/run';
 import { triggerManualRun, schedulerInfo } from './scheduler';
 import { store } from './store';
@@ -77,32 +78,41 @@ function rankings(state: StoreState, date: string) {
 
 function repoRanking(state: StoreState, window: string): { items: Repo[]; growthAvailable: boolean } {
   const repos = state.repos.slice();
-  const growthAvailable = repos.some((r) => r.growthDay != null || r.growthWeek != null);
+  const now = Date.now();
+  const growthAvailable = repos.some((r) => (r.growthDay ?? 0) > 0 || (r.growthWeek ?? 0) > 0);
 
   switch (window) {
-    case 'today': {
-      const withGrowth = repos.filter((r) => r.growthDay != null).sort((a, b) => (b.growthDay ?? 0) - (a.growthDay ?? 0));
-      return { items: (withGrowth.length ? withGrowth : repos.sort((a, b) => b.stars - a.stars)).slice(0, 30), growthAvailable };
-    }
+    case 'popular':
+      return { items: repos.sort((a, b) => b.stars - a.stars).slice(0, 48), growthAvailable };
+    case 'active':
+      return { items: repos.sort((a, b) => Date.parse(b.pushedAt) - Date.parse(a.pushedAt)).slice(0, 48), growthAvailable };
     case 'emerging': {
-      const cutoff = Date.now() - 365 * 864e5;
-      const items = repos
-        .filter((r) => Date.parse(r.createdAt) > cutoff)
-        .sort((a, b) => b.stars - a.stars)
-        .slice(0, 30);
-      return { items: items.length ? items : repos.sort((a, b) => b.stars - a.stars).slice(0, 30), growthAvailable };
+      const byVelocity = (a: Repo, b: Repo) => {
+        const ageA = Math.max(1, (now - Date.parse(a.createdAt)) / 864e5);
+        const ageB = Math.max(1, (now - Date.parse(b.createdAt)) / 864e5);
+        return (b.stars / ageB + (b.growthDay ?? 0) * 2) - (a.stars / ageA + (a.growthDay ?? 0) * 2);
+      };
+      for (const days of [90, 180, 365]) {
+        const cutoff = now - days * 864e5;
+        const pool = repos.filter((r) => Date.parse(r.createdAt) > cutoff);
+        if (pool.length >= 6) return { items: pool.sort(byVelocity).slice(0, 48), growthAvailable };
+      }
+      return { items: repos.sort(byVelocity).slice(0, 48), growthAvailable };
+    }
+    case 'today': {
+      const withGrowth = repos.filter((r) => (r.growthDay ?? 0) > 0).sort((a, b) => (b.growthDay ?? 0) - (a.growthDay ?? 0));
+      return { items: (withGrowth.length ? withGrowth : repos.sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now))).slice(0, 48), growthAvailable };
     }
     case 'growing': {
-      const items = repos
-        .filter((r) => (r.growthWeek ?? 0) > 0)
-        .sort((a, b) => (b.growthWeek ?? 0) - (a.growthWeek ?? 0))
-        .slice(0, 30);
-      return { items: items.length ? items : repos.sort((a, b) => b.stars - a.stars).slice(0, 30), growthAvailable };
+      const items = repos.filter((r) => (r.growthWeek ?? 0) > 0).sort((a, b) => (b.growthWeek ?? 0) - (a.growthWeek ?? 0));
+      return { items: (items.length ? items : repos.sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now))).slice(0, 48), growthAvailable };
     }
-    default: {
-      const items = repos.filter((r) => r.growthWeek != null).sort((a, b) => (b.growthWeek ?? 0) - (a.growthWeek ?? 0));
-      return { items: (items.length ? items : repos.sort((a, b) => b.stars - a.stars)).slice(0, 30), growthAvailable };
-    }
+    case 'trending':
+    default:
+      return {
+        items: repos.sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now)).slice(0, 48),
+        growthAvailable,
+      };
   }
 }
 
@@ -239,7 +249,7 @@ function handleAPI(req: http.IncomingMessage, res: http.ServerResponse, url: URL
     const today = dateKey();
     const digest = state.digests[today] ?? buildDigest(state, today);
     const ranked = rankings(state, today);
-    const repos = repoRanking(state, 'week');
+    const repos = repoRanking(state, 'trending');
     const models = state.models
       .slice()
       .sort((a, b) => (b.releaseDate ?? '').localeCompare(a.releaseDate ?? ''))

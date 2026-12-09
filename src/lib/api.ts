@@ -89,29 +89,65 @@ function nextBeijingRun(now: Date): string {
   return new Date(next).toISOString();
 }
 
+function repoMomentumScore(repo: Repo, now = Date.now()): number {
+  const dayGain = repo.growthDay != null && repo.growthDay > 0 ? Math.min(160, Math.log10(1 + repo.growthDay) * 36) : 0;
+  const weekGain = repo.growthWeek != null && repo.growthWeek > 0 ? Math.min(100, Math.log10(1 + repo.growthWeek) * 22) : 0;
+
+  const createdMs = Date.parse(repo.createdAt);
+  const ageDays = Number.isNaN(createdMs) ? 365 : Math.max(1, (now - createdMs) / 86_400_000);
+  let velocityBonus = 0;
+  if (ageDays <= 90) {
+    const starsPerDay = repo.stars / ageDays;
+    velocityBonus = Math.min(48, Math.log10(1 + starsPerDay) * 20);
+    if (ageDays <= 14) velocityBonus += 14;
+    else if (ageDays <= 30) velocityBonus += 8;
+  }
+
+  const pushedMs = Date.parse(repo.pushedAt);
+  const pushedDays = Number.isNaN(pushedMs) ? 90 : Math.max(0, (now - pushedMs) / 86_400_000);
+  const freshness =
+    pushedDays <= 2 ? 16 : pushedDays <= 7 ? 11 : pushedDays <= 14 ? 6 : pushedDays <= 30 ? 2 : -8;
+
+  const starBaseline = Math.log10(1 + Math.max(0, repo.stars)) * 3.5;
+  return dayGain + weekGain + velocityBonus + freshness + starBaseline;
+}
+
 function rankRepos(repos: Repo[], window: string): { items: Repo[]; growthAvailable: boolean } {
   const list = repos.slice();
+  const now = Date.now();
+  const growthAvailable = list.some((r) => (r.growthDay ?? 0) > 0 || (r.growthWeek ?? 0) > 0);
+
   switch (window) {
+    case 'popular':
+      return {
+        items: list.sort((a, b) => b.stars - a.stars).slice(0, 48),
+        growthAvailable,
+      };
     case 'active':
       return {
         items: list.sort((a, b) => Date.parse(b.pushedAt) - Date.parse(a.pushedAt)).slice(0, 48),
-        growthAvailable: false,
+        growthAvailable,
       };
     case 'emerging': {
-      const cutoff = Date.now() - 365 * 864e5;
-      const emerging = list
-        .filter((r) => Date.parse(r.createdAt) > cutoff)
-        .sort((a, b) => b.stars - a.stars)
-        .slice(0, 48);
-      return {
-        items: emerging.length ? emerging : list.sort((a, b) => b.stars - a.stars).slice(0, 48),
-        growthAvailable: false,
+      const byVelocity = (a: Repo, b: Repo) => {
+        const ageA = Math.max(1, (now - Date.parse(a.createdAt)) / 864e5);
+        const ageB = Math.max(1, (now - Date.parse(b.createdAt)) / 864e5);
+        return (b.stars / ageB + (b.growthDay ?? 0) * 2) - (a.stars / ageA + (a.growthDay ?? 0) * 2);
       };
+      for (const days of [90, 180, 365]) {
+        const cutoff = now - days * 864e5;
+        const emerging = list.filter((r) => Date.parse(r.createdAt) > cutoff);
+        if (emerging.length >= 6) {
+          return { items: emerging.sort(byVelocity).slice(0, 48), growthAvailable };
+        }
+      }
+      return { items: list.sort(byVelocity).slice(0, 48), growthAvailable };
     }
+    case 'trending':
     default:
       return {
-        items: list.sort((a, b) => b.stars - a.stars).slice(0, 48),
-        growthAvailable: false,
+        items: list.sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now)).slice(0, 48),
+        growthAvailable,
       };
   }
 }
@@ -200,11 +236,18 @@ function buildTrendsFromData(
     })
     .slice(0, 5);
 
-  const repos = latest.repos
-    .slice()
-    .sort((a, b) => b.stars - a.stars)
-    .slice(0, 8)
-    .map((r) => ({ name: r.fullName, growth: r.stars, stars: r.stars }));
+  const withGrowth = latest.repos.filter((r) => (r.growthWeek ?? 0) > 0 || (r.growthDay ?? 0) > 0);
+  const repos = (withGrowth.length
+    ? withGrowth
+        .slice()
+        .sort((a, b) => (b.growthWeek ?? b.growthDay ?? 0) - (a.growthWeek ?? a.growthDay ?? 0))
+        .slice(0, 8)
+        .map((r) => ({ name: r.fullName, growth: r.growthWeek ?? r.growthDay ?? 0, stars: r.stars }))
+    : latest.repos
+        .slice()
+        .sort((a, b) => repoMomentumScore(b, now) - repoMomentumScore(a, now))
+        .slice(0, 8)
+        .map((r) => ({ name: r.fullName, growth: r.stars, stars: r.stars })));
 
   const vendors = Object.entries(vendorCount)
     .filter(([, count]) => count > 0)
@@ -255,7 +298,7 @@ export async function fetchApi<T>(path: string, _signal?: AbortSignal): Promise<
     const byId = new Map(latest.news.map((n) => [n.id, n]));
     const picks = latest.digest.itemIds.map((id) => byId.get(id)).filter((x): x is NewsItem => Boolean(x));
     const headline = (latest.digest.headlineId ? byId.get(latest.digest.headlineId) : null) ?? picks[0] ?? null;
-    const repos = rankRepos(latest.repos, 'week');
+    const repos = rankRepos(latest.repos, 'trending');
     const models = latest.models
       .slice()
       .sort((a, b) => (b.releaseDate ?? '').localeCompare(a.releaseDate ?? ''))
@@ -348,7 +391,7 @@ export async function fetchApi<T>(path: string, _signal?: AbortSignal): Promise<
   }
 
   if (pathname === '/api/repos') {
-    const win = url.searchParams.get('window') ?? 'week';
+    const win = url.searchParams.get('window') ?? 'trending';
     const language = url.searchParams.get('language') ?? '';
     const q = (url.searchParams.get('q') ?? '').trim().toLowerCase();
     let { items, growthAvailable } = rankRepos(latest.repos, win);

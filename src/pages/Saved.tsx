@@ -68,11 +68,11 @@ export function Saved({
   }
 
   return (
-    <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
+    <div className="mx-auto max-w-[1240px] px-3.5 py-6 sm:px-4 sm:py-8 lg:px-6">
+      <header className="mb-5 flex flex-wrap items-end justify-between gap-3 sm:mb-6 sm:gap-4">
         <div>
-          <h1 className="flex items-center gap-2 text-[24px] font-semibold tracking-[-0.03em] text-ink">
-            <Bookmark size={20} className="text-[color:var(--accent)]" />
+          <h1 className="flex items-center gap-2 text-[21px] font-semibold tracking-[-0.03em] text-ink sm:text-[24px]">
+            <Bookmark size={19} className="text-[color:var(--accent)] sm:h-5 sm:w-5" />
             {t('saved.title')}
           </h1>
           <p className="mt-1.5 text-[12.5px] text-muted">{t('saved.subtitle')}</p>
@@ -80,15 +80,15 @@ export function Saved({
 
         {items.length > 0 && (
           <div className="flex flex-wrap items-center gap-2">
-            <Button variant="outline" onClick={handleCopyMarkdown}>
+            <Button variant="outline" size="sm" onClick={handleCopyMarkdown}>
               {copied ? <Check size={13} /> : <Copy size={13} />}
               {copied ? t('common.copied') : t('saved.copyMd')}
             </Button>
-            <Button variant="outline" onClick={handleDownloadMarkdown}>
+            <Button variant="outline" size="sm" onClick={handleDownloadMarkdown}>
               <Download size={13} />
               {t('saved.exportMd')}
             </Button>
-            <Button variant="ghost" onClick={clearFavorites}>
+            <Button variant="ghost" size="sm" onClick={clearFavorites}>
               <Trash2 size={13} />
               {t('saved.clear')}
             </Button>
@@ -99,12 +99,12 @@ export function Saved({
       {favorites.size > 0 && (
         <div className="panel mb-5 p-3">
           <div className="flex items-center gap-2 rounded-lg border border-line bg-bg px-3">
-            <Search size={14} className="text-faint" />
+            <Search size={14} className="shrink-0 text-faint" />
             <input
               value={q}
               onChange={(e) => setQ(e.target.value)}
               placeholder={t('common.searchPlaceholder')}
-              className="h-9 flex-1 bg-transparent text-[13px] text-ink outline-none placeholder:text-faint"
+              className="h-10 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:h-9 sm:text-[13px]"
             />
           </div>
         </div>

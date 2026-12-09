@@ -38,7 +38,7 @@ export function NewsRow({
     <article
       onClick={() => onOpen(item)}
       className={cn(
-        'panel panel-hover group cursor-pointer px-4 py-3.5',
+        'panel panel-hover group cursor-pointer px-3.5 py-3 sm:px-4 sm:py-3.5',
         matchedKeywords.length > 0 && 'border-[color:var(--accent)]/40',
         focused && 'ring-1 ring-[color:var(--accent)] bg-elevated',
       )}
@@ -48,17 +48,22 @@ export function NewsRow({
         if (e.key === 'Enter') onOpen(item);
       }}
     >
-      <div className="flex items-start gap-3.5">
+      <div className="flex items-start gap-2.5 sm:gap-3.5">
         {index != null && (
-          <span className="num mt-[3px] w-5 shrink-0 text-[11.5px] tabular-nums text-faint">
+          <span className="num mt-[3px] hidden w-5 shrink-0 text-[11.5px] tabular-nums text-faint sm:inline-block">
             {String(index).padStart(2, '0')}
           </span>
         )}
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-faint">
+          <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[11px] text-faint sm:gap-x-2">
+            {index != null && (
+              <span className="num font-medium tabular-nums text-faint sm:hidden">
+                #{String(index).padStart(2, '0')}
+              </span>
+            )}
             <span className="text-[color:var(--accent)]/90">{category(item.category)}</span>
             <span className="text-line">/</span>
-            <span>{item.source}</span>
+            <span className="max-w-[140px] truncate sm:max-w-none">{item.source}</span>
             <span className="text-line">·</span>
             <span>{relativeTime(item.publishedAt, lang)}</span>
             {item.analysisMode === 'ai' && (
@@ -88,12 +93,12 @@ export function NewsRow({
               </a>
             )}
           </div>
-          <h3 className="mt-1.5 text-[14px] font-medium leading-[1.5] tracking-[-0.01em] text-ink transition group-hover:text-ink">
+          <h3 className="mt-1.5 text-[14px] font-medium leading-[1.48] tracking-[-0.01em] text-ink transition group-hover:text-ink">
             {displayTitle}
           </h3>
           <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-relaxed text-muted">{displaySummary}</p>
           {(item.tags.length > 0 || matchedKeywords.length > 0) && (
-            <div className="mt-2.5 flex flex-wrap gap-1.5">
+            <div className="mt-2 flex flex-wrap gap-1 sm:mt-2.5 sm:gap-1.5">
               {matchedKeywords.map((kw) => (
                 <span
                   key={`wl-${kw}`}
@@ -111,15 +116,15 @@ export function NewsRow({
           )}
         </div>
         <div className="flex shrink-0 flex-col items-center gap-1.5">
-          {showScore && <ScoreRing value={item.importance} size={38} />}
-          <div className="flex items-center gap-1">
+          {showScore && <ScoreRing value={item.importance} size={36} />}
+          <div className="flex items-center gap-0.5 sm:gap-1">
             <span className="num inline-flex items-center gap-0.5 text-[10px] text-faint">
               <Flame size={10} /> {item.heat}
             </span>
             <button
               onClick={handleFavorite}
               className={cn(
-                'grid h-6 w-6 place-items-center rounded-md transition',
+                'grid h-7 w-7 place-items-center rounded-md transition sm:h-6 sm:w-6',
                 favorited ? 'text-[color:var(--accent)]' : 'text-faint hover:text-ink',
               )}
               title={favorited ? t('common.favorited') : t('common.favorite')}

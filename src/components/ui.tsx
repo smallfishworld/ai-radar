@@ -157,10 +157,10 @@ export function SectionHeader({
   className?: string;
 }) {
   return (
-    <div className={cn('mb-4 flex items-end justify-between gap-4', className)}>
-      <div>
+    <div className={cn('mb-3.5 flex flex-col gap-1.5 sm:mb-4 sm:flex-row sm:items-end sm:justify-between sm:gap-4', className)}>
+      <div className="min-w-0">
         <h2 className="text-[15px] font-semibold tracking-tight text-ink">{title}</h2>
-        {subtitle && <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{subtitle}</p>}
+        {subtitle && <p className="mt-1 text-[12px] leading-relaxed text-muted sm:text-[12.5px]">{subtitle}</p>}
       </div>
       {action && <div className="shrink-0">{action}</div>}
     </div>
