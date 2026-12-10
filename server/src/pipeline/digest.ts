@@ -1,6 +1,6 @@
 import type { Digest, NewsItem, StoreState, WeeklyReport } from '../types';
 import { CATEGORY_ZH } from './classify';
-import { dateKey, hoursSince, isoNow, weekKey } from '../utils/text';
+import { beijingDay, dateKey, hoursSince, isoNow, weekKey } from '../utils/text';
 
 function countBy<T>(items: T[], key: (item: T) => string): Record<string, number> {
   const out: Record<string, number> = {};
@@ -17,9 +17,18 @@ function topEntries(record: Record<string, number>, n: number): [string, number]
     .slice(0, n);
 }
 
-export function selectDailyItems(state: StoreState, date: string, now = Date.now()): NewsItem[] {
-  const isToday = date === dateKey();
-  const start = Date.parse(`${date}T00:00:00.000Z`);
+type DigestCalendar = 'utc' | 'beijing';
+
+export function selectDailyItems(
+  state: StoreState,
+  date: string,
+  now = Date.now(),
+  calendar: DigestCalendar = 'utc',
+): NewsItem[] {
+  const dayKey = calendar === 'beijing' ? beijingDay : dateKey;
+  const isToday = date === dayKey(new Date(now));
+  const offset = calendar === 'beijing' ? '+08:00' : 'Z';
+  const start = Date.parse(`${date}T00:00:00.000${offset}`);
   const end = start + 864e5;
   let pool = state.news.filter((item) => {
     const t = Date.parse(item.publishedAt);
@@ -32,8 +41,13 @@ export function selectDailyItems(state: StoreState, date: string, now = Date.now
   return pool;
 }
 
-export function buildDigest(state: StoreState, date: string, now = Date.now()): Digest {
-  const pool = selectDailyItems(state, date, now);
+export function buildDigest(
+  state: StoreState,
+  date: string,
+  now = Date.now(),
+  calendar: DigestCalendar = 'utc',
+): Digest {
+  const pool = selectDailyItems(state, date, now, calendar);
   const rankScore = (item: NewsItem) =>
     item.importance * 0.6 + item.heat * 0.4 + (item.analysisMode === 'ai' ? 14 : 0);
   const sorted = pool.slice().sort((a, b) => rankScore(b) - rankScore(a));
@@ -88,7 +102,7 @@ export function buildDigest(state: StoreState, date: string, now = Date.now()): 
       categories,
       rangeHours: 30,
     },
-    generatedAt: isoNow(),
+    generatedAt: new Date(now).toISOString(),
     mode: 'heuristic',
     origin: 'heuristic',
   };

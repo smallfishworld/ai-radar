@@ -13,14 +13,9 @@ import type {
   WeeklyReport,
 } from '../types';
 
-export function beijingDay(date: Date = new Date()): string {
-  return new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Asia/Shanghai',
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(date);
-}
+import { beijingDay } from '../utils/text';
+
+export { beijingDay };
 
 export function offsetDay(day: string, delta: number): string {
   return new Date(Date.parse(`${day}T00:00:00Z`) + delta * 86_400_000).toISOString().slice(0, 10);

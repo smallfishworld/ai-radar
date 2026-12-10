@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { buildDigest, selectDailyItems } from '../server/src/pipeline/digest';
+import { beijingDay } from '../server/src/utils/text';
 import { extractEntityKey, ingestNews } from '../server/src/pipeline/news';
 import { selectEditorialCandidates } from '../server/src/pipeline/selection';
 import { buildLlmsTxt, buildRssFeed } from '../server/src/pipeline/feeds-out';
@@ -29,6 +31,50 @@ function emptyState(): StoreState {
     aiCache: {},
   };
 }
+
+function digestFixture(records: [string, string][]): StoreState {
+  const state = emptyState();
+  state.news = records.map(([id, publishedAt]) => ({
+    id, publishedAt, title: id, titleZh: null, summary: id,
+    url: `https://example.com/${id}`, source: 'Test', sourceType: 'rss',
+    collectedAt: publishedAt, category: 'llm', tags: [],
+    importance: 80, heat: 60, impact: null, outlook: null, advice: null,
+    analysisMode: 'heuristic', analysisConfidence: 0.5,
+    alsoReportedBy: [], credibility: 90, language: 'en',
+  }));
+  return state;
+}
+
+test('scheduled Beijing digest keeps picks before and after UTC midnight', () => {
+  const state = digestFixture([
+    ['fresh', '2026-12-09T19:00:00Z'],
+    ['fallback', '2026-12-08T00:00:00Z'],
+    ['stale', '2026-12-05T19:00:00Z'],
+  ]);
+  for (const instant of ['2026-12-09T23:43:30Z', '2026-12-10T00:01:00Z']) {
+    const now = new Date(instant);
+    const digest = buildDigest(state, beijingDay(now), +now, 'beijing');
+    assert.equal(digest.date, '2026-12-10');
+    assert.equal(digest.generatedAt, now.toISOString());
+    assert.deepEqual(digest.itemIds, ['fresh', 'fallback']);
+  }
+});
+
+test('historical digest uses half-open midnight bounds in the chosen calendar', () => {
+  const state = digestFixture([
+    ['before-beijing', '2026-12-09T15:59:59.999Z'],
+    ['beijing-start', '2026-12-09T16:00:00Z'],
+    ['utc-start', '2026-12-10T00:00:00Z'],
+    ['before-beijing-end', '2026-12-10T15:59:59.999Z'],
+    ['beijing-end', '2026-12-10T16:00:00Z'],
+    ['utc-end', '2026-12-11T00:00:00Z'],
+  ]);
+  const now = Date.parse('2026-12-12T04:00:00Z');
+  assert.deepEqual(selectDailyItems(state, '2026-12-10', now, 'beijing').map((item) => item.id),
+    ['beijing-start', 'utc-start', 'before-beijing-end']);
+  assert.deepEqual(selectDailyItems(state, '2026-12-10', now).map((item) => item.id),
+    ['utc-start', 'before-beijing-end', 'beijing-end']);
+});
 
 test('extractEntityKey detects cross-language model launch entities', () => {
   assert.equal(extractEntityKey('OpenAI introduces GPT-5 with native reasoning'), 'gpt:5');
