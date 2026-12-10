@@ -91,6 +91,7 @@
 
 @layer components {
   .panel {
+    overflow-wrap: anywhere;
     background: var(--panel);
     border: 1px solid var(--line);
     border-radius: 16px;

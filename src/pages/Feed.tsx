@@ -133,10 +133,10 @@ export function Feed({
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={t('feed.searchPlaceholder')}
-            className="h-10 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:h-9 sm:text-[13px]"
+            className="h-10 min-w-0 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:h-9 sm:text-[13px]"
           />
           {q && (
-            <button onClick={() => setQ('')} className="text-[11px] text-faint hover:text-ink">
+            <button onClick={() => setQ('')} className="min-h-9 shrink-0 px-1.5 text-[11px] text-faint hover:text-ink sm:min-h-0 sm:px-0">
               {t('common.close')}
             </button>
           )}
@@ -164,13 +164,13 @@ export function Feed({
           {watchlist.map((kw) => (
             <span
               key={kw}
-              className="inline-flex h-7 items-center gap-1 rounded-md border border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] px-2 text-[11.5px] text-[color:var(--accent)] sm:h-6 sm:text-[11px]"
+              className="inline-flex h-8 max-w-full items-center rounded-md border border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] pl-2 text-[11.5px] text-[color:var(--accent)] sm:h-6 sm:text-[11px]"
             >
-              {kw}
+              <span className="truncate" title={kw}>{kw}</span>
               <button
                 type="button"
                 onClick={() => onRemoveWatch(kw)}
-                className="opacity-70 hover:opacity-100"
+                className="grid h-full w-8 shrink-0 place-items-center opacity-70 hover:opacity-100 sm:w-6"
                 aria-label={`Remove ${kw}`}
               >
                 <X size={10} />
@@ -182,7 +182,7 @@ export function Feed({
               value={watchInput}
               onChange={(e) => setWatchInput(e.target.value)}
               placeholder={t('feed.watchlistPlaceholder')}
-              className="h-8 w-32 rounded-l-md border border-line bg-bg px-2 text-[14px] text-ink outline-none placeholder:text-faint focus:border-[color:var(--accent)] sm:h-6 sm:w-28 sm:text-[11px]"
+              className="h-8 w-32 rounded-l-md border border-line bg-bg px-2 text-base text-ink outline-none placeholder:text-faint focus:border-[color:var(--accent)] sm:h-6 sm:w-28 sm:text-[11px]"
             />
             <button
               type="submit"

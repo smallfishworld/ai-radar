@@ -41,10 +41,10 @@ export function Repos() {
             value={q}
             onChange={(e) => setQ(e.target.value)}
             placeholder={t('repos.searchPlaceholder')}
-            className="h-10 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:h-9 sm:text-[13px]"
+            className="h-10 min-w-0 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:h-9 sm:text-[13px]"
           />
           {q && (
-            <button onClick={() => setQ('')} className="text-[11px] text-faint hover:text-ink">
+            <button onClick={() => setQ('')} className="min-h-9 shrink-0 px-1.5 text-[11px] text-faint hover:text-ink sm:min-h-0 sm:px-0">
               {t('common.close')}
             </button>
           )}
@@ -88,7 +88,7 @@ export function Repos() {
       ) : (data?.items.length ?? 0) === 0 ? (
         <EmptyState />
       ) : (
-        <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
           {data!.items.map((repo) => (
             <RepoCard key={repo.id} repo={repo} />
           ))}
