@@ -31,7 +31,7 @@ export function Home({
     return (
       <div className="mx-auto max-w-[1240px] px-4 py-8 lg:px-6">
         <Skeleton className="mb-4 h-8 w-72" />
-        <Skeleton className="mb-6 h-4 w-96" />
+        <Skeleton className="mb-6 h-4 w-96 max-w-full" />
         <div className="grid gap-4 lg:grid-cols-3">
           <div className="lg:col-span-2 space-y-3">
             <LoadingBlock rows={3} />
@@ -131,10 +131,10 @@ export function Home({
                     <span>{relativeTime(headline.publishedAt, lang)}</span>
                   </div>
                   <h2 className="mt-2.5 text-[17.5px] font-semibold leading-[1.42] tracking-[-0.02em] text-ink sm:mt-3 sm:text-[20px] lg:text-[23px]">
-                    {headline.titleZh ?? headline.title}
+                    {lang === 'en' ? headline.title : (headline.titleZh ?? headline.title)}
                   </h2>
                   <p className="mt-2 line-clamp-3 max-w-[780px] text-[12.5px] leading-[1.75] text-muted sm:mt-2.5 sm:text-[13px] sm:leading-[1.8]">
-                    {headline.summary}
+                    {lang === 'en' && headline.summaryEn ? headline.summaryEn : headline.summary}
                   </p>
                   <div className="mt-3.5 flex flex-wrap items-center gap-2 sm:mt-4 sm:gap-4">
                     <div className="flex items-center gap-1.5">
@@ -344,7 +344,7 @@ export function Home({
                   <span>·</span>
                   <span className="truncate">{item.source}</span>
                 </div>
-                <h3 className="line-clamp-2 text-[13px] font-medium leading-snug text-ink">{item.titleZh ?? item.title}</h3>
+                <h3 className="line-clamp-2 text-[13px] font-medium leading-snug text-ink">{lang === 'en' ? item.title : (item.titleZh ?? item.title)}</h3>
                 <div className="mt-auto flex items-center justify-between pt-1 text-[10.5px] text-faint">
                   <span>{relativeTime(item.publishedAt, lang)}</span>
                   <span className="num">{item.importance}</span>

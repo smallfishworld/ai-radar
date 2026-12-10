@@ -46,7 +46,7 @@ export function NewsDetail({
     <div className="fixed inset-0 z-50 flex justify-end">
       <div className="absolute inset-0 bg-black/50 backdrop-blur-[2px]" onClick={onClose} />
       <aside className="relative flex h-full w-full max-w-[620px] flex-col border-l border-line bg-panel shadow-soft animate-rise">
-        <div className="flex items-center justify-between gap-2 border-b border-line px-4 py-3 sm:px-5">
+        <div className="flex shrink-0 items-center justify-between gap-2 border-b border-line px-4 py-2 sm:px-5 sm:py-3">
           <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[11.5px] text-faint sm:gap-x-2">
             <span className="shrink-0 text-[color:var(--accent)]">{category(item.category)}</span>
             <span>/</span>
@@ -57,7 +57,7 @@ export function NewsDetail({
           <div className="flex shrink-0 items-center gap-1">
             <button
               onClick={() => onToggleFavorite(item.id)}
-              className={`grid h-9 w-9 place-items-center rounded-lg transition hover:bg-elevated sm:h-8 sm:w-8 ${
+              className={`grid h-11 w-11 place-items-center rounded-lg transition hover:bg-elevated sm:h-8 sm:w-8 ${
                 favorited ? 'text-[color:var(--accent)]' : 'text-muted'
               }`}
               aria-label={t('common.favorite')}
@@ -66,7 +66,7 @@ export function NewsDetail({
             </button>
             <button
               onClick={onClose}
-              className="grid h-9 w-9 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
+              className="grid h-11 w-11 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
               aria-label={t('common.close')}
             >
               <X size={17} className="sm:h-[16px] sm:w-[16px]" />
@@ -74,7 +74,7 @@ export function NewsDetail({
           </div>
         </div>
 
-        <div className="safe-bottom flex-1 overflow-y-auto px-4 py-4 sm:px-5 sm:py-5">
+        <div className="safe-bottom flex-1 overflow-y-auto overscroll-contain [overflow-wrap:anywhere] px-4 py-4 sm:px-5 sm:py-5">
           <h1 className="text-[17.5px] font-semibold leading-[1.45] tracking-[-0.015em] text-ink sm:text-[19px]">
             {displayTitle}
           </h1>

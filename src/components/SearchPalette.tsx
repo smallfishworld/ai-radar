@@ -82,14 +82,14 @@ export function SearchPalette({ open, onClose, onOpenItem }: { open: boolean; on
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={t('common.searchPlaceholder')}
-            className="h-12 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:text-[13.5px]"
+            className="h-12 min-w-0 flex-1 bg-transparent text-[16px] text-ink outline-none placeholder:text-faint sm:text-[13.5px]"
           />
           {loading && <Loader2 size={14} className="animate-spin text-faint" />}
-          <button onClick={onClose} className="grid h-8 w-8 place-items-center rounded-lg text-faint hover:bg-elevated hover:text-ink" aria-label={t('common.close')}>
+          <button onClick={onClose} className="grid h-11 w-11 shrink-0 place-items-center rounded-lg text-faint sm:h-8 sm:w-8 hover:bg-elevated hover:text-ink" aria-label={t('common.close')}>
             <X size={16} />
           </button>
         </div>
-        <div className="max-h-[65vh] overflow-y-auto p-2 sm:max-h-[52vh]">
+        <div className="max-h-[65dvh] overflow-y-auto overscroll-contain p-2 sm:max-h-[52vh]">
           {items.length === 0 && !loading && (
             <p className="px-3 py-8 text-center text-[12.5px] text-faint">{t('feed.noResults')}</p>
           )}
@@ -107,7 +107,7 @@ export function SearchPalette({ open, onClose, onOpenItem }: { open: boolean; on
             >
               <span className="num mt-0.5 w-6 shrink-0 text-[11px] text-faint">{item.importance}</span>
               <span className="min-w-0 flex-1">
-                <span className="block truncate text-[13px] text-ink">{item.titleZh ?? item.title}</span>
+                <span className="block truncate text-[13px] text-ink">{lang === 'en' ? item.title : (item.titleZh ?? item.title)}</span>
                 <span className="mt-0.5 flex items-center gap-1.5 text-[11px] text-faint">
                   {item.source} · {relativeTime(item.publishedAt, lang)}
                 </span>

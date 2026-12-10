@@ -1,4 +1,5 @@
 import { Bookmark, Github, Languages, Moon, Rss, Search, Settings2, Sun } from 'lucide-react';
+import { useEffect, useRef } from 'react';
 import { LogoWordmark } from './Logo';
 import { useI18n } from '../lib/i18n';
 import { useTheme } from '../lib/theme';
@@ -29,6 +30,11 @@ export function TopBar({
 }) {
   const { t, lang, setLang } = useI18n();
   const { theme, toggle } = useTheme();
+  const activeMobileTab = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    activeMobileTab.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  }, [path, lang]);
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-[color:var(--bg)]/85 backdrop-blur-xl">
@@ -42,6 +48,7 @@ export function TopBar({
             <button
               key={item.path}
               onClick={() => navigate(item.path)}
+              aria-current={path === item.path ? 'page' : undefined}
               className={cn('nav-link gap-1', path === item.path && 'nav-link-active')}
             >
               {item.path === '/saved' && <Bookmark size={12} />}
@@ -64,7 +71,7 @@ export function TopBar({
           </button>
           <button
             onClick={onSearch}
-            className="grid h-9 w-9 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:hidden"
+            className="grid h-11 w-11 place-items-center rounded-lg text-muted hover:bg-elevated hover:text-ink sm:hidden"
             aria-label={t('common.search')}
           >
             <Search size={16} />
@@ -82,7 +89,7 @@ export function TopBar({
           <button
             onClick={() => navigate('/settings')}
             className={cn(
-              'grid h-9 w-9 place-items-center rounded-lg transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8',
+              'grid h-11 w-11 place-items-center rounded-lg transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8',
               path === '/settings' ? 'bg-elevated text-[color:var(--accent)]' : 'text-muted',
             )}
             title={t('nav.settings')}
@@ -92,7 +99,7 @@ export function TopBar({
           </button>
           <button
             onClick={() => setLang(lang === 'zh' ? 'en' : 'zh')}
-            className="grid h-9 w-9 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
+            className="grid h-11 w-11 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
             title={t('common.lang')}
             aria-label={t('common.lang')}
           >
@@ -100,7 +107,7 @@ export function TopBar({
           </button>
           <button
             onClick={toggle}
-            className="grid h-9 w-9 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
+            className="grid h-11 w-11 place-items-center rounded-lg text-muted transition hover:bg-elevated hover:text-ink sm:h-8 sm:w-8"
             title={t('common.theme')}
             aria-label={t('common.theme')}
           >
@@ -120,13 +127,15 @@ export function TopBar({
       </div>
 
       <nav className="border-t border-line lg:hidden" aria-label="Mobile navigation">
-        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto px-3.5 py-2">
+        <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto scroll-px-3.5 px-3.5 py-0.5">
           {NAV.map((item) => (
             <button
               key={item.path}
               onClick={() => navigate(item.path)}
+              ref={path === item.path ? activeMobileTab : undefined}
+              aria-current={path === item.path ? 'page' : undefined}
               className={cn(
-                'inline-flex shrink-0 items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[12.5px] leading-none transition',
+                'inline-flex min-h-10 shrink-0 items-center gap-1 rounded-lg border px-2.5 py-1.5 text-[12.5px] leading-none transition',
                 path === item.path
                   ? 'border-[color:var(--accent)]/40 bg-[color:var(--accent-dim)] font-medium text-ink'
                   : 'border-transparent text-muted active:bg-elevated',
