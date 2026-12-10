@@ -6,7 +6,147 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:34:35 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:32:22 GMT</lastBuildDate>
+    <item>
+      <title>A 2.4M lipsync model that runs in the browser</title>
+      <link>https://research.callable.com.ai/lipsync/</link>
+      <guid isPermaLink="false">041866b56a7fab7a</guid>
+      <pubDate>Thu, 10 Dec 2026 02:25:28 GMT</pubDate>
+      <category>chip</category>
+      <description>no idea why no such thing existed so i trained and then distilled it. try it with a mic or a custom file. seems pretty fucking SOTA to me for it&apos;s size out of everything open-source/open-weight.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>2,880 live-verified free public APIs and $0-token AI endpoints</title>
+      <link>https://nexaiz.com/free-apis</link>
+      <guid isPermaLink="false">a2758c06cf00bc89</guid>
+      <pubDate>Thu, 10 Dec 2026 02:20:48 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
+      <link>https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/</link>
+      <guid isPermaLink="false">df4c6874f5362530</guid>
+      <pubDate>Thu, 10 Dec 2026 02:00:00 GMT</pubDate>
+      <category>business</category>
+      <description>Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
+
+来源：TechCrunch AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Yeet – Trigger Mac Antigravity Agent from iOS Share and Translate</title>
+      <link>https://yeet.xheldon.com/</link>
+      <guid isPermaLink="false">3317d82b447e90d9</guid>
+      <pubDate>Thu, 10 Dec 2026 01:54:12 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Yeet – Trigger Mac Antigravity Agent from iOS Share and Translate（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Batchplan – plan many robot arms at once, on GPUs without CUDA</title>
+      <link>https://github.com/natsuku-lab/batchplan</link>
+      <guid isPermaLink="false">7479e6436531b3ea</guid>
+      <pubDate>Thu, 10 Dec 2026 01:44:11 GMT</pubDate>
+      <category>chip</category>
+      <description>Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Live-program synths and effects in JavaScript inside Logic and Ableton</title>
+      <link>https://github.com/inkandswitch/universal-plugin</link>
+      <guid isPermaLink="false">474f10ec9c8c6186</guid>
+      <pubDate>Thu, 10 Dec 2026 01:40:25 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>GitHub availability report: November 2026</title>
+      <link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link>
+      <guid isPermaLink="false">b25cf17518b7f3a5</guid>
+      <pubDate>Thu, 10 Dec 2026 01:36:41 GMT</pubDate>
+      <category>coding</category>
+      <description>In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .
+
+来源：GitHub Blog · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>langchain-ai/langgraph 发布 1.3.1</title>
+      <link>https://github.com/langchain-ai/langgraph/releases/tag/1.3.1</link>
+      <guid isPermaLink="false">738fbc44fceeead8</guid>
+      <pubDate>Thu, 10 Dec 2026 01:28:12 GMT</pubDate>
+      <category>oss</category>
+      <description>Changes since 1.3.0 release(langgraph): 1.3.1 ( 10096) perf(langgraph): avoid copying already stamped message writes ( 10080) perf(langgraph): maintain message ID index across supersteps ( 10071) test(langgraph): pin mes…
+
+来源：GitHub Releases · 重要度：65/100</description>
+    </item>
+    <item>
+      <title>I built a trading terminal style FIRE simulation suite</title>
+      <link>https://nixieterminal.com/</link>
+      <guid isPermaLink="false">74cd2b42c9c8f0f4</guid>
+      <pubDate>Thu, 10 Dec 2026 01:18:21 GMT</pubDate>
+      <category>app</category>
+      <description>Hey HN! This one is for all of you FIRE folks out there (and financial independence enthusiasts in general).
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Paste one URL into Claude Code and it gets its own Linux machine</title>
+      <link>https://mcp.hermitbox.dev/</link>
+      <guid isPermaLink="false">cbd7f2c0c2947ff1</guid>
+      <pubDate>Thu, 10 Dec 2026 01:04:04 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Paste one URL into Claude Code and it gets its own Linux machine（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Let Claude read your small-business books (read-only MCP and OAuth)</title>
+      <link>https://github.com/bizbooks-pro/bizbooks-pro-mcp</link>
+      <guid isPermaLink="false">8e0d084798d2e15b</guid>
+      <pubDate>Thu, 10 Dec 2026 00:59:23 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Let Claude read your small-business books (read-only MCP and OAuth)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>I&apos;m building SpaceX Starbase at 1:1 scale in the browser (Three.js)</title>
+      <link>https://earthskip.com/?place=starbase&amp;trace=hn</link>
+      <guid isPermaLink="false">7fa21dc6e75dd927</guid>
+      <pubDate>Thu, 10 Dec 2026 00:55:26 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN — I&apos;m building Earthskip, a browser-based 1:1 playable replica of real-world places in Three.js/WebGL with zero app install (Santa Monica Promenade, Paris, Kyoto, SF, and for the last two days SpaceX Starbase in Bo…
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>langchain-ai/langgraph 发布 sdk==0.4.15</title>
+      <link>https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15</link>
+      <guid isPermaLink="false">87757203928daa00</guid>
+      <pubDate>Thu, 10 Dec 2026 00:54:58 GMT</pubDate>
+      <category>oss</category>
+      <description>Changes since sdk==0.4.14 release(sdk py): 0.4.15 ( 10095) release(langgraph): 1.3.0 ( 9994) chore(deps): bump langchain core from 1.8.5 to 1.9.0 in /libs/sdk py in the minor and patch group ( 10056) chore(deps): bump we…
+
+来源：GitHub Releases · 重要度：65/100</description>
+    </item>
+    <item>
+      <title>Nvidia just issued a slew of new warnings about problems with its business</title>
+      <link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</link>
+      <guid isPermaLink="false">1a0feb354722ac3a</guid>
+      <pubDate>Thu, 10 Dec 2026 00:38:14 GMT</pubDate>
+      <category>chip</category>
+      <description>Nvidia&apos;s official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
+
+来源：TechCrunch AI · 重要度：52/100</description>
+    </item>
     <item>
       <title>Hugging Face 趋势模型 · 2026-12-10</title>
       <link>https://huggingface.co/models?sort=trending</link>
@@ -26,6 +166,16 @@
       <description>open-docx-editor opens, edits and saves real Word documents in the browser. It&apos;s plain JavaScript with no server, no Office and no SharePoint. In the demo, the file you open stays in your browser.
 
 来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
+      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
+      <guid isPermaLink="false">117679e4d11280e2</guid>
+      <pubDate>Wed, 09 Dec 2026 23:56:27 GMT</pubDate>
+      <category>llm</category>
+      <description>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve…
+
+来源：Simon Willison · 重要度：57/100</description>
     </item>
     <item>
       <title>Sacramento Urban Layers</title>
@@ -88,6 +238,16 @@
 来源：Show HN · 重要度：55/100</description>
     </item>
     <item>
+      <title>datasette-llama-server-mac 1.1.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link>
+      <guid isPermaLink="false">3db18b26568675d3</guid>
+      <pubDate>Wed, 09 Dec 2026 22:58:54 GMT</pubDate>
+      <category>coding</category>
+      <description>Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and ha…
+
+来源：Simon Willison · 重要度：60/100</description>
+    </item>
+    <item>
       <title>Tutki – LaTeX editor with sub-second compile and agentic support</title>
       <link>https://tutki.app/</link>
       <guid isPermaLink="false">c0a7853481a8f584</guid>
@@ -96,6 +256,16 @@
       <description>Hi HN, I&apos;m Jack. I&apos;m going live with an online LaTeX editor.
 
 来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>datasette-llama-server 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
+      <guid isPermaLink="false">799ed3b92b4c701b</guid>
+      <pubDate>Wed, 09 Dec 2026 22:49:53 GMT</pubDate>
+      <category>llm</category>
+      <description>Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variatio…
+
+来源：Simon Willison · 重要度：60/100</description>
     </item>
     <item>
       <title>Severity filters for GitHub Copilot code review</title>
@@ -148,6 +318,16 @@
 来源：TechCrunch AI · 重要度：56/100</description>
     </item>
     <item>
+      <title>Zerostack Client SDK – the Unix-like library for building agents</title>
+      <link>https://crates.io/crates/zerostack-client-sdk</link>
+      <guid isPermaLink="false">f85facc6f37ff8af</guid>
+      <pubDate>Wed, 09 Dec 2026 22:15:10 GMT</pubDate>
+      <category>agent</category>
+      <description>Zerostack Client SDK – the Unix-like library for building agents
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
       <title>The Last Boring Slide</title>
       <link>https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah</link>
       <guid isPermaLink="false">97ddb9f278c0cb15</guid>
@@ -176,6 +356,16 @@
       <description>I saw Low-Poly Helsinki here on Monday ( https://news.ycombinator.com/item?id=50792969 ) and made one for Seoul. The map is all of Seoul rendered into image tiles, without WebGL, with Zpup.
 
 来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Anthropic announces Explore, a Claude artifacts app store</title>
+      <link>https://claude.com/resources/articles/explore-artifacts</link>
+      <guid isPermaLink="false">7f620094f3e091db</guid>
+      <pubDate>Wed, 09 Dec 2026 21:50:25 GMT</pubDate>
+      <category>llm</category>
+      <description>Anthropic announces Explore, a Claude artifacts app store
+
+来源：Hacker News · 重要度：56/100</description>
     </item>
     <item>
       <title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
@@ -216,200 +406,6 @@
       <description>After Oakland installed classroom air purifiers, kids missed less school
 
 来源：Hacker News · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Pixelfps,small NPM library for Three.js that trades pixel size for FPS</title>
-      <link>https://github.com/craftfortress/pixelfps</link>
-      <guid isPermaLink="false">ffb7ca68a0255e36</guid>
-      <pubDate>Wed, 09 Dec 2026 21:13:25 GMT</pubDate>
-      <category>app</category>
-      <description>It holds a target frame rate by changing the size of the pixels. It can be used in addition to other graphical processing saving stuff like geometry LOD When frames are slow, it draws the scene at a lower resolution.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Asc-MCP – let your coding agent ship your iOS app to the App Store</title>
-      <link>https://github.com/pofky/asc-mcp</link>
-      <guid isPermaLink="false">0e333d20294ead5e</guid>
-      <pubDate>Wed, 09 Dec 2026 21:04:12 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: Asc-MCP – let your coding agent ship your iOS app to the App Store（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
-      <link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/</link>
-      <guid isPermaLink="false">c8daf44ca4b775bf</guid>
-      <pubDate>Wed, 09 Dec 2026 20:53:13 GMT</pubDate>
-      <category>chip</category>
-      <description>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Diffwood 1.0 – Tauri v2 Mac app to view Git history</title>
-      <link>https://github.com/s-stude/diffwood</link>
-      <guid isPermaLink="false">39b54419d2ac65f0</guid>
-      <pubDate>Wed, 09 Dec 2026 20:52:58 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Diffwood 1.0 – Tauri v2 Mac app to view Git history（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Latchmap – rehearse P-256 passkey migrations before changing production</title>
-      <link>https://github.com/conxlgtm/latchmap</link>
-      <guid isPermaLink="false">059776e2581e56e6</guid>
-      <pubDate>Wed, 09 Dec 2026 20:48:08 GMT</pubDate>
-      <category>app</category>
-      <description>open to questions and feedback! I&apos;m also curious how others working on auth at scale are thinking about this problem given recent P256 rumblings.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Nostromo – 100 sleeping Kubernetes control planes in 160 MB of RAM</title>
-      <link>https://github.com/JustVugg/nostromo</link>
-      <guid isPermaLink="false">4dcdfbbb7a5ad9ef</guid>
-      <pubDate>Wed, 09 Dec 2026 20:47:25 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Nostromo – 100 sleeping Kubernetes control planes in 160 MB of RAM（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 | comfyanonymous/ComfyUI 发布 v0.48.0</title>
-      <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</link>
-      <guid isPermaLink="false">f90443991f151532</guid>
-      <pubDate>Wed, 09 Dec 2026 20:37:32 GMT</pubDate>
-      <category>oss</category>
-      <description>ComfyUI v0.48.0 的发布说明列出 Ideogram 4.6 支持、适用于 NVIDIA 和 AMD 的 Spark attention，以及通过 Model Sparse Attention 节点调用的方式；同时列出 Fast PAN2 和节点图前端体验改进。发布说明没有提供适用于所有显卡、驱动和模型的加速比例。
-
-影响分析：对使用 AMD 显卡的本地工作流，新增路径值得小范围试验，但是否可用取决于显卡架构、驱动、推理环境及节点依赖。社区已有用户报告更新后的 Ideogram 测试；这些个别配置不能外推为 AMD 显卡普遍提速。来源：https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0
-
-开发者建议：先备份现有工作流和环境，在测试实例升级并固定模型、种子、分辨率与采样步数，对比生成时间、显存、输出差异和节点报错；稳定后再更新常用生产工作流。
-
-来源：GitHub Releases · 重要度：73/100</description>
-    </item>
-    <item>
-      <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
-      <link>https://blog.cloudflare.com/new-security-audit-skill/</link>
-      <guid isPermaLink="false">771388c1de130d6b</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:24 GMT</pubDate>
-      <category>oss</category>
-      <description>Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.
-
-来源：Cloudflare AI · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>OpenAI&apos;s ChatGPT text watermark is too unreliable for everyday use</title>
-      <link>https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use/</link>
-      <guid isPermaLink="false">9a1b9f9a63eba3f8</guid>
-      <pubDate>Wed, 09 Dec 2026 20:27:00 GMT</pubDate>
-      <category>app</category>
-      <description>OpenAI’s textGrain detects its watermark in about 90 percent of unedited, watermarked GPT-5.4 samples. Randomly deleting 20 percent of the words drops detection to 47 percent.
-
-来源：The Decoder · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>anthropics/claude-code 发布 v2.1.341</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.341</link>
-      <guid isPermaLink="false">e2ecec11e3838ade</guid>
-      <pubDate>Wed, 09 Dec 2026 20:25:55 GMT</pubDate>
-      <category>mcp</category>
-      <description>What&apos;s changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short lived token Fixed sessions starting in auto mode when &quot;defaultMode&quot;: &quot;default&quot; i…
-
-来源：GitHub Releases · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Calendo.js, a date parser I put in front of my LLM</title>
-      <link>https://github.com/m-sanchez/calendo</link>
-      <guid isPermaLink="false">6063c4cc4603b9a1</guid>
-      <pubDate>Wed, 09 Dec 2026 20:23:37 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: Calendo.js, a date parser I put in front of my LLM（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>We recreated a climate map DOGE took down last year with public data</title>
-      <link>https://fulton-ring.github.io/nri-future-risk/</link>
-      <guid isPermaLink="false">2843e6a43405c6ac</guid>
-      <pubDate>Wed, 09 Dec 2026 20:05:33 GMT</pubDate>
-      <category>app</category>
-      <description>We recreated a climate map DOGE took down last year with public data
-
-来源：Hacker News · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>AI’s Jevons paradox may be losing steam</title>
-      <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
-      <guid isPermaLink="false">35de322c1006cee4</guid>
-      <pubDate>Wed, 09 Dec 2026 20:04:30 GMT</pubDate>
-      <category>research</category>
-      <description>New research from Citadel Securities and corporate spending platform Ramp suggests AI&apos;s Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>BoxCop – Open-source local guardrails for AI coding agents on macOS</title>
-      <link>https://github.com/LIT-Protocol/boxcop</link>
-      <guid isPermaLink="false">7430f88b2a80a627</guid>
-      <pubDate>Wed, 09 Dec 2026 19:51:36 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: BoxCop – Open-source local guardrails for AI coding agents on macOS（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Wrapped for your 2026 in AI coding</title>
-      <link>https://vibestreak.dev/wrapped</link>
-      <guid isPermaLink="false">adcdcf5930e48cb9</guid>
-      <pubDate>Wed, 09 Dec 2026 19:45:10 GMT</pubDate>
-      <category>coding</category>
-      <description>Spotify styled &quot;wrapped&quot; for your coding in Claude, Codex, Cursor, Copilot and Antigravity. Shareable as PDF (for LinkedIn), GIF (X) and PNGs (Instagram).
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Causal Analysis based on System Theory (akin to root cause analysis)</title>
-      <link>https://causal-analysis-based-on-system-theory.github.io/en-001/</link>
-      <guid isPermaLink="false">3c6b62969b31ef55</guid>
-      <pubDate>Wed, 09 Dec 2026 19:33:58 GMT</pubDate>
-      <category>coding</category>
-      <description>The purpose of CAST can be summarized in four points: Causal: Don&apos;t assume accidents are due to one &quot;root cause&quot; or a few &quot;probable causes&quot;, because it turns out that most accidents are actually due to many interacting c…
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>langchain-ai/langchain 发布 langchain-core==1.9.3</title>
-      <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3</link>
-      <guid isPermaLink="false">4be37775c522cf03</guid>
-      <pubDate>Wed, 09 Dec 2026 19:30:08 GMT</pubDate>
-      <category>oss</category>
-      <description>Changes since langchain core==1.9.2 release(core): 1.9.3 ( 42369) docs(core): mark finish signal APIs as added in langchain core 1.9.3 ( 42364) feat(core): raise IncompleteStreamError when a stream ends without a finish…
-
-来源：GitHub Releases · 重要度：64/100</description>
-    </item>
-    <item>
-      <title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</title>
-      <link>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</link>
-      <guid isPermaLink="false">5d93c3fbfd5ac924</guid>
-      <pubDate>Wed, 09 Dec 2026 19:24:38 GMT</pubDate>
-      <category>coding</category>
-      <description>Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.
-
-来源：Ars Technica · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time</title>
-      <link>https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/</link>
-      <guid isPermaLink="false">44aa1b86df358b25</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:55 GMT</pubDate>
-      <category>app</category>
-      <description>The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort.
-
-来源：The Decoder · 重要度：53/100</description>
     </item>
   </channel>
 </rss>
