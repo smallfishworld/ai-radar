@@ -6,7 +6,27 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:11:41 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:34:35 GMT</lastBuildDate>
+    <item>
+      <title>Hugging Face 趋势模型 · 2026-12-10</title>
+      <link>https://huggingface.co/models?sort=trending</link>
+      <guid isPermaLink="false">e5dec029d37edeb1</guid>
+      <pubDate>Thu, 10 Dec 2026 00:34:38 GMT</pubDate>
+      <category>oss</category>
+      <description>2026-12-10 Hugging Face 趋势榜前 6 个模型：1. Qwen/Qwen4-35B-A3B · ♥ 7,523 · 185,717 次下载；2. unsloth/Qwen4-35B-A3B-GGUF · ♥ 3,020 · 19,657,794 次下载；3. AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF · ♥ 2,071 · 5,282,855 次下载；4.
+
+来源：Hugging Face · 重要度：63/100</description>
+    </item>
+    <item>
+      <title>An MIT-licensed Word (.docx) editor that runs in the browser</title>
+      <link>https://janderson12345.github.io/open-docx-editor/</link>
+      <guid isPermaLink="false">92660f8e5ae5bd56</guid>
+      <pubDate>Thu, 10 Dec 2026 00:34:15 GMT</pubDate>
+      <category>app</category>
+      <description>open-docx-editor opens, edits and saves real Word documents in the browser. It&apos;s plain JavaScript with no server, no Office and no SharePoint. In the demo, the file you open stays in your browser.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>Sacramento Urban Layers</title>
       <link>https://urban-sac.parisosuch.com/</link>
@@ -46,6 +66,16 @@
       <description>Show HN: BoltOS kernel: an x86-64 hobby kernel（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations</link>
+      <guid isPermaLink="false">ec8b3cc9d965d33f</guid>
+      <pubDate>Wed, 09 Dec 2026 23:19:04 GMT</pubDate>
+      <category>app</category>
+      <description>OpenAI detailed new safeguards in ChatGPT to intervene in conversations that &quot;show persistent and concerning interest in violence,&quot; including automated in-chat warnings, ending conversations, and pausing users&apos; account a…
+
+来源：The Verge AI · 重要度：53/100</description>
     </item>
     <item>
       <title>Mizan 1.5 – Zero-dep local-first MCP hub and multi-agent OS (Node 24)</title>
@@ -248,14 +278,18 @@
 来源：Show HN · 重要度：49/100</description>
     </item>
     <item>
-      <title>comfyanonymous/ComfyUI 发布 v0.48.0</title>
+      <title>ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 | comfyanonymous/ComfyUI 发布 v0.48.0</title>
       <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0</link>
       <guid isPermaLink="false">f90443991f151532</guid>
       <pubDate>Wed, 09 Dec 2026 20:37:32 GMT</pubDate>
       <category>oss</category>
-      <description>Highlights Ideogram 4.6 Spark attention on both Nvidia and AMD: use the &quot;Model Sparse Attention&quot; node.
+      <description>ComfyUI v0.48.0 的发布说明列出 Ideogram 4.6 支持、适用于 NVIDIA 和 AMD 的 Spark attention，以及通过 Model Sparse Attention 节点调用的方式；同时列出 Fast PAN2 和节点图前端体验改进。发布说明没有提供适用于所有显卡、驱动和模型的加速比例。
 
-来源：GitHub Releases · 重要度：61/100</description>
+影响分析：对使用 AMD 显卡的本地工作流，新增路径值得小范围试验，但是否可用取决于显卡架构、驱动、推理环境及节点依赖。社区已有用户报告更新后的 Ideogram 测试；这些个别配置不能外推为 AMD 显卡普遍提速。来源：https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0
+
+开发者建议：先备份现有工作流和环境，在测试实例升级并固定模型、种子、分辨率与采样步数，对比生成时间、显存、输出差异和节点报错；稳定后再更新常用生产工作流。
+
+来源：GitHub Releases · 重要度：73/100</description>
     </item>
     <item>
       <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed</title>
@@ -298,6 +332,16 @@
 来源：Show HN · 重要度：48/100</description>
     </item>
     <item>
+      <title>We recreated a climate map DOGE took down last year with public data</title>
+      <link>https://fulton-ring.github.io/nri-future-risk/</link>
+      <guid isPermaLink="false">2843e6a43405c6ac</guid>
+      <pubDate>Wed, 09 Dec 2026 20:05:33 GMT</pubDate>
+      <category>app</category>
+      <description>We recreated a climate map DOGE took down last year with public data
+
+来源：Hacker News · 重要度：53/100</description>
+    </item>
+    <item>
       <title>AI’s Jevons paradox may be losing steam</title>
       <link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/</link>
       <guid isPermaLink="false">35de322c1006cee4</guid>
@@ -338,6 +382,16 @@
 来源：Show HN · 重要度：47/100</description>
     </item>
     <item>
+      <title>langchain-ai/langchain 发布 langchain-core==1.9.3</title>
+      <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3</link>
+      <guid isPermaLink="false">4be37775c522cf03</guid>
+      <pubDate>Wed, 09 Dec 2026 19:30:08 GMT</pubDate>
+      <category>oss</category>
+      <description>Changes since langchain core==1.9.2 release(core): 1.9.3 ( 42369) docs(core): mark finish signal APIs as added in langchain core 1.9.3 ( 42364) feat(core): raise IncompleteStreamError when a stream ends without a finish…
+
+来源：GitHub Releases · 重要度：64/100</description>
+    </item>
+    <item>
       <title>Backblaze customer found a tracking pixel that sent user file names to LinkedIn</title>
       <link>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</link>
       <guid isPermaLink="false">5d93c3fbfd5ac924</guid>
@@ -356,56 +410,6 @@
       <description>The CIA is sharing top-secret intelligence on China’s AI research with leading US companies like OpenAI, Anthropic, and Google, according to The Washington Post. A new unit was created specifically for the effort.
 
 来源：The Decoder · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
-      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
-      <guid isPermaLink="false">4fd2cc89ad01d2aa</guid>
-      <pubDate>Wed, 09 Dec 2026 19:14:53 GMT</pubDate>
-      <category>chip</category>
-      <description>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)
-
-来源：Hugging Face · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Claude’s new explore page will let you find artifacts created by your colleagues</title>
-      <link>https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/</link>
-      <guid isPermaLink="false">827b8056b75b1997</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 GMT</pubDate>
-      <category>llm</category>
-      <description>Anthropic is also releasing a curated page of public artifacts.
-
-来源：TechCrunch AI · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Design interview, create apps with taste</title>
-      <link>https://github.com/Zazai840/design-interview</link>
-      <guid isPermaLink="false">da9d5b2ffb24d6d4</guid>
-      <pubDate>Wed, 09 Dec 2026 18:58:45 GMT</pubDate>
-      <category>app</category>
-      <description>An agent skill that interviews you like a senior product designer and writes a design system holding only your taste.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>OpenAI says its internal model&apos;s compute-driven jump unlocks &quot;exciting frontier capabilities&quot;</title>
-      <link>https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/</link>
-      <guid isPermaLink="false">2a06e2adc7321937</guid>
-      <pubDate>Wed, 09 Dec 2026 18:51:07 GMT</pubDate>
-      <category>app</category>
-      <description>OpenAI trained an internal AI model to optimize engineering designs autonomously in simulations of fluid mechanics, structural mechanics, and robotics.
-
-来源：The Decoder · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>FRCC – A C compiler written in Rust</title>
-      <link>https://github.com/FrankerRewool/franker-compiler</link>
-      <guid isPermaLink="false">6047d197dbb27d2f</guid>
-      <pubDate>Wed, 09 Dec 2026 18:43:11 GMT</pubDate>
-      <category>app</category>
-      <description>Hi HN, Out of frustration at the slowness of GCC and for the love of low level optimisation, I have been building a standalone Rust based x86-64 Linux C compiler, which I am calling FRCC.
-
-来源：Show HN · 重要度：47/100</description>
     </item>
   </channel>
 </rss>
