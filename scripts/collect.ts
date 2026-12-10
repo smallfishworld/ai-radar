@@ -34,7 +34,6 @@ import { ingestNews, ingestRepos } from '../server/src/pipeline/news';
 import { dispatchNotifications } from '../server/src/pipeline/notify';
 import { selectEditorialCandidates } from '../server/src/pipeline/selection';
 import {
-  beijingDay,
   readJsonFile,
   writeJsonAtomic,
   writeStaticShards,
@@ -48,7 +47,7 @@ import type {
   StoreState,
   ToolInfo,
 } from '../server/src/types';
-import { hashId, isoNow, normalizeUrl, weekKey } from '../server/src/utils/text';
+import { beijingDay, hashId, isoNow, normalizeUrl, weekKey } from '../server/src/utils/text';
 
 const dataDir = path.resolve(process.cwd(), config.staticDataDir);
 const publicDir = path.dirname(dataDir);
@@ -281,7 +280,7 @@ async function main() {
   }
 
   // 6. 构建当日精选与周报（支持带角标的 AI 综述）
-  const digest = buildDigest(state, today, now.getTime());
+  const digest = buildDigest(state, today, now.getTime(), 'beijing');
   const existingDigest = state.digests[today];
   if (existingDigest?.mode === 'ai' && existingDigest.insight) {
     digest.insight = existingDigest.insight;
