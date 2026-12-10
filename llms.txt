@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-10T02:32:22.019Z
+- Updated: 2026-12-10T11:34:46.445Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -24,27 +24,27 @@ Mazda and OpenAI demonstrate agent-driven CAD and simulation, but simulated gain
 
 ## Top Signals
 
-1. [Anthropic 限制用 Claude 开发针对广泛部署密码体系的新攻击 (Our policy now prohibits using Claude to research ways to break cryptography)](https://www.anthropic.com/legal/aup) — Hacker News · score 84/100
-2. [OpenAI 与 Mazda 用 Astra 联动 CAD 和仿真探索汽车设计 (How Mazda and OpenAI are rethinking automotive design with Astra)](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog · score 83/100
-3. [Google 扩大全球 Gemini 企业 Agent，预览独立身份的团队 Minis (Bringing the Gemini agent to businesses everywhere)](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) — Google Blog · score 83/100
-4. [OpenAI 披露推理资源估算：单次查询中位电耗 0.33 Wh (How much water and electricity does AI use?)](https://openai.com/index/how-much-water-and-electricity-does-ai-use) — OpenAI Blog · score 81/100
-5. [ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 (comfyanonymous/ComfyUI 发布 v0.48.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — GitHub Releases · score 77/100
-6. [Amazon Transcribe 新增同步 API：短音频单次请求返回结果 (Get transcripts in seconds with the new Amazon Transcribe synchronous API)](https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/) — AWS Machine Learning · score 76/100
-7. [Google 与南非合作研发 Policy Compass，核验政策经济论证 (We’re co-designing an AI research assistant for policymakers.)](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) — Google AI Blog · score 73/100
+1. [Anthropic 限制用 Claude 开发针对广泛部署密码体系的新攻击 (Our policy now prohibits using Claude to research ways to break cryptography)](https://www.anthropic.com/legal/aup) — Hacker News · score 86/100
+2. [Google 扩大全球 Gemini 企业 Agent，预览独立身份的团队 Minis (Bringing the Gemini agent to businesses everywhere)](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) — Google Blog · score 86/100
+3. [OpenAI 与 Mazda 用 Astra 联动 CAD 和仿真探索汽车设计 (How Mazda and OpenAI are rethinking automotive design with Astra)](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog · score 85/100
+4. [OpenAI 披露推理资源估算：单次查询中位电耗 0.33 Wh (How much water and electricity does AI use?)](https://openai.com/index/how-much-water-and-electricity-does-ai-use) — OpenAI Blog · score 83/100
+5. [ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 (comfyanonymous/ComfyUI 发布 v0.48.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — GitHub Releases · score 78/100
+6. [Google 与南非合作研发 Policy Compass，核验政策经济论证 (We’re co-designing an AI research assistant for policymakers.)](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) — Google AI Blog · score 74/100
+7. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 70/100
 8. [Hugging Face 趋势模型 · 2026-12-10](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-9. [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — Hacker News · score 60/100
-10. [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — Hacker News · score 59/100
+9. [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) — Hacker News · score 59/100
+10. [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — Hacker News · score 60/100
 
 ## Trending Open Source Repositories
 
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 4837 stars: Game-Anything: Play Games. Learn Anything
-- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) — 1651 stars: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
-- [sai2fast/zword](https://github.com/sai2fast/zword) — 1863 stars: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — 1417 stars: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
-- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — 2277 stars: An Agent Skill for making pixel art games and animations
-- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) — 648 stars: The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
-- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) — 1363 stars: 📚 《从零开始设计智能体》
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — 711 stars: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 5536 stars: Game-Anything: Play Games. Learn Anything
+- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) — 1777 stars: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+- [sai2fast/zword](https://github.com/sai2fast/zword) — 1988 stars: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — 1422 stars: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) — 1444 stars: 📚 《从零开始设计智能体》
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — 2338 stars: An Agent Skill for making pixel art games and animations
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — 773 stars: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) — 670 stars: The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
 
 ## Recent Models
 
