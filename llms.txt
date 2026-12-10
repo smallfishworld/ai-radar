@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-09T14:17:19.317Z
+- Updated: 2026-12-10T00:11:41.085Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-09)
+## Daily Insight (2026-12-10)
 
-本期覆盖 237 条信号、23 个来源，主要分布在AI 应用与产品（78 条）、AI 编程（43 条）、AI 大模型（37 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Google 发布 Nano Banana 3：支持对象级编辑、分层与透明背景」[1]。
+本期覆盖 268 条信号、21 个来源，主要分布在AI 应用与产品（89 条）、AI 编程（46 条）、AI 大模型（40 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、监管。头条聚焦「After Oakland installed classroom air purifiers, kids missed less school」[1]。
 
-Covered 237 signals from 23 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Google launches Nano Banana 3" [1].
+Covered 268 signals from 21 sources. Top tags: AI 工具、Show HN、Agent、编码助手、监管. Lead story: "After Oakland installed classroom air purifiers, kids missed less school" [1].
 
 ## Top Signals
 
-1. [Google 发布 Nano Banana 3：支持对象级编辑、分层与透明背景 (Google launches Nano Banana 3)](https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3) — Google Cloud Blog · score 87/100
-2. [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — Hacker News · score 65/100
-3. [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) — Hacker News · score 60/100
-4. [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — Hacker News · score 58/100
-5. [browser-use/browser-use 发布 1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — GitHub Releases · score 68/100
-6. [langchain-ai/langchain 发布 langchain==1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) — GitHub Releases · score 67/100
-7. [google-gemini/gemini-cli 发布 v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — GitHub Releases · score 65/100
-8. [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — OpenAI Blog · score 62/100
-9. [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — TechCrunch AI · score 59/100
-10. [Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime](https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/) — AWS Machine Learning · score 60/100
+1. [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — Hacker News · score 60/100
+2. [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) — Hacker News · score 59/100
+3. [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) — Hacker News · score 59/100
+4. [browser-use/browser-use 发布 1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — GitHub Releases · score 68/100
+5. [langchain-ai/langchain 发布 langchain==1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) — GitHub Releases · score 67/100
+6. [google-gemini/gemini-cli 发布 v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — GitHub Releases · score 65/100
+7. [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) — Google AI Blog · score 63/100
+8. [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/) — AWS Machine Learning · score 63/100
+9. [Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed](https://blog.cloudflare.com/new-security-audit-skill/) — Cloudflare AI · score 60/100
+10. [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog · score 62/100
 
 ## Trending Open Source Repositories
 
-- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 67005 stars: Hindsight: Agent Memory That Learns
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 319928 stars: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 14183 stars: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 62691 stars: Chrome DevTools for coding agents
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) — 158796 stars: Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained,…
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 218566 stars: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — 32935 stars: Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 269553 stars: The agent that grows with you
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 4672 stars: Game-Anything: Play Games. Learn Anything
+- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) — 1579 stars: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
+- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — 1416 stars: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
+- [sai2fast/zword](https://github.com/sai2fast/zword) — 1813 stars: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) — 642 stars: The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — 2256 stars: An Agent Skill for making pixel art games and animations
+- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — 701 stars: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
+- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) — 1344 stars: 📚 《从零开始设计智能体》
 
 ## Recent Models
 
