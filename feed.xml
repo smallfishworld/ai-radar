@@ -6,7 +6,57 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:34:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:59:25 GMT</lastBuildDate>
+    <item>
+      <title>Airap – Turn text into a full rap track</title>
+      <link>https://airap.io/</link>
+      <guid isPermaLink="false">5474176c62c62a16</guid>
+      <pubDate>Fri, 11 Dec 2026 01:55:49 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Airap – Turn text into a full rap track（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Dittoly – Orchestrate anything, Approved by people</title>
+      <link>https://github.com/SudoDevStudio/dittoly</link>
+      <guid isPermaLink="false">a861487d782542c8</guid>
+      <pubDate>Fri, 11 Dec 2026 01:08:34 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Dittoly – Orchestrate anything, Approved by people（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Nvidia’s stock gives back its Huang bump entirely</title>
+      <link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/</link>
+      <guid isPermaLink="false">55e4423f901062cc</guid>
+      <pubDate>Fri, 11 Dec 2026 00:55:42 GMT</pubDate>
+      <category>chip</category>
+      <description>Jensen Huang received a hero&apos;s welcome on Nov. 23. Less than three weeks later, Nvidia&apos;s stock has given back virtually all of the gains that came with it.
+
+来源：TechCrunch AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Lean 4 formalization of the Ashkenazi Ketubah and Tanaim</title>
+      <link>https://github.com/matanyall/lean-ketubah</link>
+      <guid isPermaLink="false">9207187d539fbbd8</guid>
+      <pubDate>Fri, 11 Dec 2026 00:54:47 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Lean 4 formalization of the Ashkenazi Ketubah and Tanaim（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Krewbot – Open-source Muse alternative that runs on your Mac</title>
+      <link>https://github.com/krewbot-organization/LocalMuse</link>
+      <guid isPermaLink="false">f56e4323c1034590</guid>
+      <pubDate>Fri, 11 Dec 2026 00:47:26 GMT</pubDate>
+      <category>oss</category>
+      <description>Show HN: Krewbot – Open-source Muse alternative that runs on your Mac（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
     <item>
       <title>openai/codex 发布 rust-v0.177.0</title>
       <link>https://github.com/openai/codex/releases/tag/rust-v0.177.0</link>
@@ -16,6 +66,16 @@
       <description>New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete.
 
 来源：GitHub Releases · 重要度：62/100</description>
+    </item>
+    <item>
+      <title>Artex: AI autonomous penetration testing system</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <guid isPermaLink="false">315b1944e606573b</guid>
+      <pubDate>Fri, 11 Dec 2026 00:31:36 GMT</pubDate>
+      <category>agent</category>
+      <description>Artex: AI autonomous penetration testing system
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>langchain-ai/langgraph 发布 cli==0.5.1</title>
@@ -346,66 +406,6 @@
       <description>Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors.
 
 来源：The Decoder · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Let AI intro you to ppl going to the same Luma events</title>
-      <link>https://meets.chat/</link>
-      <guid isPermaLink="false">9a4377bf5bf753b8</guid>
-      <pubDate>Thu, 10 Dec 2026 20:47:05 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Let AI intro you to ppl going to the same Luma events（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Anthropic officially launches Claude Duet in more than 150 countries without a waitlist</title>
-      <link>https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/</link>
-      <guid isPermaLink="false">875c3a8dc0baa42d</guid>
-      <pubDate>Thu, 10 Dec 2026 20:20:21 GMT</pubDate>
-      <category>app</category>
-      <description>Anthropic is dropping the waitlist for Claude Duet, its proactive AI work agent, and launching it in more than 150 countries.
-
-来源：The Decoder · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/</link>
-      <guid isPermaLink="false">7304657e771d0567</guid>
-      <pubDate>Thu, 10 Dec 2026 20:12:17 GMT</pubDate>
-      <category>agent</category>
-      <description>Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user&apos;s context from one conversation to the next.
-
-来源：AWS Machine Learning · 重要度：64/100</description>
-    </item>
-    <item>
-      <title>Graph Quest</title>
-      <link>https://github.com/gustavo-kineviz/graph-quest</link>
-      <guid isPermaLink="false">5b2079156f877324</guid>
-      <pubDate>Thu, 10 Dec 2026 20:03:01 GMT</pubDate>
-      <category>agent</category>
-      <description>I had a lot of trouble managing multiple agents so I tried to solve that while building something fun.
-
-来源：Show HN · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Simulate GitLab pipeline creation and job processing</title>
-      <link>https://github.com/t2bhuyen/gitlab-ci-sim</link>
-      <guid isPermaLink="false">773190ac8843a55a</guid>
-      <pubDate>Thu, 10 Dec 2026 19:42:25 GMT</pubDate>
-      <category>coding</category>
-      <description>I need a tool to simulate gitlab pipelines events and jobs process. It&apos;s too slow and painful to edit and guess on their UI. Even coding agent is not always getting the right.
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique</title>
-      <link>https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/</link>
-      <guid isPermaLink="false">dac325a2e44dc1d9</guid>
-      <pubDate>Thu, 10 Dec 2026 19:35:48 GMT</pubDate>
-      <category>app</category>
-      <description>Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does.
-
-来源：The Decoder · 重要度：56/100</description>
     </item>
   </channel>
 </rss>
