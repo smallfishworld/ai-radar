@@ -3,48 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-10T11:34:46.445Z
+- Updated: 2026-12-11T00:34:27.890Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-10)
+## Daily Insight (2026-12-11)
 
-第一条主线是 Agent 正从模型能力走向工作流和工具边界。Google 启动 AI Ultra 订阅接入第三方 coding agent 的限期试点，列出的 Pi、Hermes 等工具拥有独立月额度；试点截止时间与账号限制决定它应先作为验证渠道，不宜假设永久等同 API 服务。[7]
+本期覆盖 241 条信号、22 个来源，主要分布在AI 应用与产品（90 条）、AI 编程（39 条）、AI 大模型（31 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点」[1]。
 
-第二条主线是安全与治理。Anthropic 针对开发新密码攻击收紧 Claude 使用范围，引发研究边界争论；Cloudflare 则开源更新后的安全审计 skill，强调从真实漏洞与漏报中改进工作流程。[3][9] 工程团队可将模型审计与人工复核、可复现测试和最小权限结合。
-
-第三条主线是工程仿真：Mazda 与 OpenAI 让 Agent 调用 CAD 和求解器，展示用仿真筛选设计候选的可能性，但仿真改善不等同实车安全认证。[10]
-
-Agent workflows are expanding: Google's time-limited Ultra pilot gives eligible third-party coding agents a separate monthly allowance, with availability and eligibility constraints [7].
-
-Security teams face both tighter cryptanalysis rules and new open audit workflows; retain reproducible tests and human review [3][9].
-
-Mazda and OpenAI demonstrate agent-driven CAD and simulation, but simulated gains are not physical certification [10].
+Covered 241 signals from 22 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "comfyanonymous/ComfyUI 发布 v0.48.0" [1].
 
 ## Top Signals
 
-1. [Anthropic 限制用 Claude 开发针对广泛部署密码体系的新攻击 (Our policy now prohibits using Claude to research ways to break cryptography)](https://www.anthropic.com/legal/aup) — Hacker News · score 86/100
-2. [Google 扩大全球 Gemini 企业 Agent，预览独立身份的团队 Minis (Bringing the Gemini agent to businesses everywhere)](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) — Google Blog · score 86/100
-3. [OpenAI 与 Mazda 用 Astra 联动 CAD 和仿真探索汽车设计 (How Mazda and OpenAI are rethinking automotive design with Astra)](https://openai.com/index/mazda-openai-automotive-design-astra) — OpenAI Blog · score 85/100
-4. [OpenAI 披露推理资源估算：单次查询中位电耗 0.33 Wh (How much water and electricity does AI use?)](https://openai.com/index/how-much-water-and-electricity-does-ai-use) — OpenAI Blog · score 83/100
-5. [ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 (comfyanonymous/ComfyUI 发布 v0.48.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — GitHub Releases · score 78/100
-6. [Google 与南非合作研发 Policy Compass，核验政策经济论证 (We’re co-designing an AI research assistant for policymakers.)](https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/) — Google AI Blog · score 74/100
-7. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 70/100
-8. [Hugging Face 趋势模型 · 2026-12-10](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+1. [ComfyUI 0.48.0 支持 Ideogram 4.6 与 AMD/NVIDIA 稀疏注意力节点 (comfyanonymous/ComfyUI 发布 v0.48.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — GitHub Releases · score 79/100
+2. [Claude Code 2.1.341 新增短期令牌请求头助手并修复 MCP 重复登录 (anthropics/claude-code 发布 v2.1.341)](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — GitHub Releases · score 78/100
+3. [Anthropic 研究：预训练数据可能促成模型中的错位行为 (Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started)](https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/) — The Decoder · score 75/100
+4. [QVAC TranscribePsy2 开放 0.6B 与 254M 欧洲语言语音模型 (QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU)](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face · score 75/100
+5. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 73/100
+6. [Phycoder 用状态对齐强化学习训练机器人生成运动代码 (Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use)](https://arxiv.org/abs/2612.15470v1) — arXiv · score 73/100
+7. [Hugging Face 趋势模型 · 2026-12-10](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+8. [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910) — Hacker News · score 62/100
 9. [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) — Hacker News · score 59/100
 10. [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — Hacker News · score 60/100
 
 ## Trending Open Source Repositories
 
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 5536 stars: Game-Anything: Play Games. Learn Anything
-- [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) — 1777 stars: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
-- [sai2fast/zword](https://github.com/sai2fast/zword) — 1988 stars: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
-- [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — 1422 stars: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
-- [datawhalechina/how-agentic](https://github.com/datawhalechina/how-agentic) — 1444 stars: 📚 《从零开始设计智能体》
-- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — 2338 stars: An Agent Skill for making pixel art games and animations
-- [NVlabs/nanolize](https://github.com/NVlabs/nanolize) — 773 stars: Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD
-- [DominikScholz/walzer](https://github.com/DominikScholz/walzer) — 670 stars: The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 320885 stars (+2867/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 208531 stars (+2153/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 270216 stars (+1295/7d): The agent that grows with you
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — 1656 stars: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 219048 stars (+1205/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 92273 stars (+690/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 119381 stars (+1542/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 5789 stars: Game-Anything: Play Games. Learn Anything
 
 ## Recent Models
 
