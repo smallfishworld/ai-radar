@@ -6,7 +6,37 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:33:38 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:53:51 GMT</lastBuildDate>
+    <item>
+      <title>AI Era: an open timeline of artificial intelligence since 1700</title>
+      <link>https://eraofai.org/</link>
+      <guid isPermaLink="false">02690a331a4ecd6b</guid>
+      <pubDate>Sat, 12 Dec 2026 01:34:36 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: AI Era: an open timeline of artificial intelligence since 1700（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>langchain-ai/langchain 发布 langchain-openai==1.8.9</title>
+      <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9</link>
+      <guid isPermaLink="false">da1d84fdc8ab65df</guid>
+      <pubDate>Sat, 12 Dec 2026 00:52:04 GMT</pubDate>
+      <category>llm</category>
+      <description>Changes since langchain openai==1.8.8 test(openai): pin test_tool_use to Chat Completions ( 42427) test(openai): replace retired gpt 5 nano integration model ( 42426) release(openai): 1.8.9 ( 42424) chore(core): bump Lan…
+
+来源：GitHub Releases · 重要度：65/100</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra in GitHub Copilot</title>
+      <link>https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/</link>
+      <guid isPermaLink="false">6aa717d3a13acef0</guid>
+      <pubDate>Sat, 12 Dec 2026 00:36:06 GMT</pubDate>
+      <category>agent</category>
+      <description>GPT-6.3 Astra, OpenAI&apos;s latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work.
+
+来源：GitHub Changelog · 重要度：53/100</description>
+    </item>
     <item>
       <title>langchain-ai/langgraph 发布 1.3.3</title>
       <link>https://github.com/langchain-ai/langgraph/releases/tag/1.3.3</link>
@@ -88,6 +118,16 @@
 来源：GitHub Releases · 重要度：65/100</description>
     </item>
     <item>
+      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
+      <guid isPermaLink="false">1c8aad50fffc5ec1</guid>
+      <pubDate>Fri, 11 Dec 2026 23:13:05 GMT</pubDate>
+      <category>app</category>
+      <description>Now Google&apos;s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
+
+来源：The Verge AI · 重要度：53/100</description>
+    </item>
+    <item>
       <title>langchain-ai/langchain 发布 langchain-anthropic==1.9.1</title>
       <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1</link>
       <guid isPermaLink="false">fbf9cb8d3dc8a3f9</guid>
@@ -126,6 +166,16 @@
       <description>Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>AI is about to bestow income inequality we&apos;ve never seen before</title>
+      <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
+      <guid isPermaLink="false">43cc46385e1857f0</guid>
+      <pubDate>Fri, 11 Dec 2026 22:36:40 GMT</pubDate>
+      <category>app</category>
+      <description>AI is about to bestow income inequality we&apos;ve never seen before
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness</title>
@@ -168,6 +218,16 @@
 来源：Ars Technica · 重要度：54/100</description>
     </item>
     <item>
+      <title>datasette-graphql 3.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
+      <guid isPermaLink="false">176d910dd2717b0b</guid>
+      <pubDate>Fri, 11 Dec 2026 21:16:05 GMT</pubDate>
+      <category>coding</category>
+      <description>Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries.
+
+来源：Simon Willison · 重要度：60/100</description>
+    </item>
+    <item>
       <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
       <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
       <guid isPermaLink="false">8176e92ea46f9b60</guid>
@@ -176,6 +236,16 @@
       <description>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
 
 来源：Hacker News · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>Maryland declares emergency over cyberattacks targeting government agencies</title>
+      <link>https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292</link>
+      <guid isPermaLink="false">6b09dda90ea7f770</guid>
+      <pubDate>Fri, 11 Dec 2026 21:10:15 GMT</pubDate>
+      <category>policy</category>
+      <description>Maryland declares emergency over cyberattacks targeting government agencies
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
@@ -329,7 +399,7 @@
 
 开发者建议：先用现有代码评审、复杂调试及音视频样本做小规模 A/B 测试，记录正确率、耗时、总 token 和人工复核成本。持久模式设定预算、权限边界和可中断点，测试长上下文计费后再决定是否将其用于自动工作流。
 
-来源：Hacker News · 重要度：83/100</description>
+来源：Hacker News · 重要度：92/100</description>
     </item>
     <item>
       <title>NightChapter, an audiobook player that shows where you fell asleep</title>
@@ -340,76 +410,6 @@
       <description>I made NightChapter because I fall asleep to audiobooks and every morning I had to scrub back through and find where I fell asleep.
 
 来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>3D sun exposure simulation for the Netherlands</title>
-      <link>https://en.zonneuren.nl/</link>
-      <guid isPermaLink="false">d49f4e4383e2254e</guid>
-      <pubDate>Fri, 11 Dec 2026 18:52:24 GMT</pubDate>
-      <category>app</category>
-      <description>Happy to share a project that I&apos;ve been working on for the better part of a year. The idea is to show average hours of sun reaching each surface of a home over a year.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>HeadStart – Webcam head tracking for 100+ non-simulator games</title>
-      <link>https://headstart.decoupled.cam/announcement/</link>
-      <guid isPermaLink="false">d692b61a690181f5</guid>
-      <pubDate>Fri, 11 Dec 2026 18:39:49 GMT</pubDate>
-      <category>app</category>
-      <description>Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Why dim software factories are the way forward</title>
-      <link>https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/</link>
-      <guid isPermaLink="false">b6eb3b962eace9aa</guid>
-      <pubDate>Fri, 11 Dec 2026 18:23:07 GMT</pubDate>
-      <category>research</category>
-      <description>In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work.
-
-来源：MIT Technology Review · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Local agent memory that learns from agent trajectories, in Rust</title>
-      <link>https://github.com/A79-ai/ampup-memory</link>
-      <guid isPermaLink="false">05e0d99b3abbb995</guid>
-      <pubDate>Fri, 11 Dec 2026 18:12:12 GMT</pubDate>
-      <category>agent</category>
-      <description>Hi, Hacker News. This is Rahul Goel, a co-founder at Ampup. We have been thinking about how to make agents improve themselves, just like humans do.
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Epicenter – Agent skills that stop AI from building everything</title>
-      <link>https://github.com/kakiadev/epicenter</link>
-      <guid isPermaLink="false">18fc9eeb933fcc0d</guid>
-      <pubDate>Fri, 11 Dec 2026 18:06:28 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: Epicenter – Agent skills that stop AI from building everything（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Alibaba&apos;s Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code</title>
-      <link>https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/</link>
-      <guid isPermaLink="false">8a4efa2b8fe5cc44</guid>
-      <pubDate>Fri, 11 Dec 2026 17:47:29 GMT</pubDate>
-      <category>app</category>
-      <description>Alibaba&apos;s Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code.
-
-来源：The Decoder · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Pinin – Photo restoration, colorization and repair</title>
-      <link>https://pinin.ai/</link>
-      <guid isPermaLink="false">2c9dd603568f3cf0</guid>
-      <pubDate>Fri, 11 Dec 2026 17:32:11 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Pinin – Photo restoration, colorization and repair（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：46/100</description>
     </item>
   </channel>
 </rss>
