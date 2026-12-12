@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-11T12:20:19.745Z
+- Updated: 2026-12-12T00:33:38.441Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-11)
+## Daily Insight (2026-12-12)
 
-本期覆盖 230 条信号、20 个来源，主要分布在AI 应用与产品（84 条）、AI 编程（31 条）、AI Agent（30 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Anthropic 研究：预训练数据可能促成模型中的错位行为」[1]。
+本期覆盖 232 条信号、21 个来源，主要分布在AI 应用与产品（76 条）、AI 编程（32 条）、AI 大模型（30 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式」[1]。
 
-Covered 230 signals from 20 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started" [1].
+Covered 232 signals from 21 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "GPT-6.3 Astra" [1].
 
 ## Top Signals
 
-1. [Anthropic 研究：预训练数据可能促成模型中的错位行为 (Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started)](https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/) — The Decoder · score 84/100
-2. [QVAC TranscribePsy2 开放 0.6B 与 254M 欧洲语言语音模型 (QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU)](https://huggingface.co/blog/qvac/transcribepsy2) — Hugging Face · score 82/100
-3. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 75/100
-4. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — Hacker News · score 63/100
-5. [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) — Hacker News · score 60/100
-6. [Two House bills target open-weight AI with KYC checks and weight-release bans](https://twitter.com/superalesha/status/2130956967006908910) — Hacker News · score 62/100
-7. [Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) — Show HN · score 66/100
-8. [langchain-ai/langgraph 发布 cli==0.5.1](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) — GitHub Releases · score 69/100
-9. [modelcontextprotocol/servers 发布 v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) — GitHub Releases · score 67/100
-10. [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/) — AWS Machine Learning · score 64/100
+1. [OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式 (GPT-6.3 Astra)](https://openai.com/index/introducing-gpt-6-3-astra/) — Hacker News · score 83/100
+2. [MCP Servers v2.8.0 修复 Fetch 资源耗尽和 Filesystem 目录绕过 (modelcontextprotocol/servers 发布 v2.8.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) — GitHub Releases · score 83/100
+3. [Dify 1.21.0 增加个人 Agent 接入与可选 A2A 外部 Agent (langgenius/dify 发布 1.21.0)](https://github.com/langgenius/dify/releases/tag/1.21.0) — GitHub Releases · score 79/100
+4. [Google 发布 Gemini Transcribe 1：长音频与实时语音分开处理 (Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors)](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) — The Decoder · score 77/100
+5. [Black Forest Labs 发布 FLUNG 8B，探索流模型并行生成文本 (Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique)](https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/) — The Decoder · score 74/100
+6. [Mini-Frontier-Lab 用 29 项任务衡量 Agent 完整模型研发能力 (Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?)](https://arxiv.org/abs/2612.17333v1) — arXiv · score 75/100
+7. [ATLAS 用 Agent 自动迭代低资源语音识别实验 (ATLAS: Agentic ASR Tuning for Research Labor Scaling)](https://arxiv.org/abs/2612.17287v1) — arXiv · score 71/100
+8. [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News · score 61/100
+9. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — Hacker News · score 63/100
+10. [langchain-ai/langgraph 发布 cli==0.5.1](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) — GitHub Releases · score 69/100
 
 ## Trending Open Source Repositories
 
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 321104 stars (+3086/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 208851 stars (+2473/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 270551 stars (+1630/7d): The agent that grows with you
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 92642 stars (+1059/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — 2348 stars: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 219263 stars (+1420/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — 6073 stars: Game-Anything: Play Games. Learn Anything
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 119515 stars (+1676/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 209391 stars (+3013/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 4967 stars: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 321357 stars (+3339/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 1937 stars: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 92926 stars (+1343/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 219471 stars (+1628/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 270702 stars (+1781/7d): The agent that grows with you
+- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — 2632 stars: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
 
 ## Recent Models
 
