@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-12T01:53:51.087Z
+- Updated: 2026-12-12T12:29:56.895Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-12)
 
-本期覆盖 196 条信号、20 个来源，主要分布在AI 应用与产品（72 条）、AI 大模型（29 条）、AI Agent（26 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式」[1]。
+本期覆盖 155 条信号、17 个来源，主要分布在AI 应用与产品（63 条）、AI 大模型（22 条）、AI Agent（18 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式」[1]。
 
-Covered 196 signals from 20 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "GPT-6.3 Astra" [1].
+Covered 155 signals from 17 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "GPT-6.3 Astra" [1].
 
 ## Top Signals
 
-1. [OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式 (GPT-6.3 Astra)](https://openai.com/index/introducing-gpt-6-3-astra/) — Hacker News · score 92/100
-2. [MCP Servers v2.8.0 修复 Fetch 资源耗尽和 Filesystem 目录绕过 (modelcontextprotocol/servers 发布 v2.8.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) — GitHub Releases · score 88/100
-3. [Google 发布 Gemini Transcribe 1：长音频与实时语音分开处理 (Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors)](https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/) — The Decoder · score 83/100
-4. [Dify 1.21.0 增加个人 Agent 接入与可选 A2A 外部 Agent (langgenius/dify 发布 1.21.0)](https://github.com/langgenius/dify/releases/tag/1.21.0) — GitHub Releases · score 83/100
-5. [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News · score 61/100
-6. [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) — Hacker News · score 63/100
-7. [langchain-ai/langgraph 发布 cli==0.5.1](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) — GitHub Releases · score 69/100
-8. [How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory](https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/) — AWS Machine Learning · score 64/100
-9. [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — Simon Willison · score 61/100
-10. [How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 61/100
+1. [OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式 (GPT-6.3 Astra)](https://openai.com/index/introducing-gpt-6-3-astra/) — Hacker News · score 95/100
+2. [MCP Servers v2.8.0 修复 Fetch 资源耗尽和 Filesystem 目录绕过 (modelcontextprotocol/servers 发布 v2.8.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) — GitHub Releases · score 90/100
+3. [Dify 1.21.0 增加个人 Agent 接入与可选 A2A 外部 Agent (langgenius/dify 发布 1.21.0)](https://github.com/langgenius/dify/releases/tag/1.21.0) — GitHub Releases · score 84/100
+4. [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — Hacker News · score 61/100
+5. [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) — Hacker News · score 58/100
+6. [langchain-ai/langgraph 发布 1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) — GitHub Releases · score 65/100
+7. [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — Simon Willison · score 61/100
+8. [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) — Simon Willison · score 60/100
+9. [Real-world business test shows leading AI agents still cannot turn a profit](https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/) — The Decoder · score 58/100
+10. [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) — OpenAI Blog · score 59/100
 
 ## Trending Open Source Repositories
 
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 209451 stars (+3073/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 5027 stars: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 321375 stars (+3357/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 1992 stars: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 92963 stars (+1380/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 219491 stars (+1648/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 270717 stars (+1796/7d): The agent that grows with you
-- [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — 2646 stars: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 209958 stars (+3580/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 5462 stars: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 321570 stars (+3552/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 93217 stars (+1634/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 2334 stars: Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 219624 stars (+1781/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 270841 stars (+1920/7d): The agent that grows with you
+- [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) — 38540 stars: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 
 ## Recent Models
 

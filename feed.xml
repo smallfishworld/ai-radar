@@ -6,7 +6,297 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:53:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:29:56 GMT</lastBuildDate>
+    <item>
+      <title>GPT in MS Word</title>
+      <link>https://angadbasandrai.github.io/blogs/gpt-in-word.html</link>
+      <guid isPermaLink="false">9f89185ce23ac4af</guid>
+      <pubDate>Sat, 12 Dec 2026 12:26:47 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: GPT in MS Word（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds</title>
+      <link>https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/</link>
+      <guid isPermaLink="false">59d26c23f9461262</guid>
+      <pubDate>Sat, 12 Dec 2026 12:20:45 GMT</pubDate>
+      <category>research</category>
+      <description>OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv.
+
+来源：The Decoder · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>VisaFileCheck – AI checks a visa file against the embassy&apos;s own list</title>
+      <link>https://www.visafilecheck.com/</link>
+      <guid isPermaLink="false">8301d9a4c2aa83c5</guid>
+      <pubDate>Sat, 12 Dec 2026 12:07:09 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: VisaFileCheck – AI checks a visa file against the embassy&apos;s own list（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Real-world business test shows leading AI agents still cannot turn a profit</title>
+      <link>https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/</link>
+      <guid isPermaLink="false">bda16c3aff3672f3</guid>
+      <pubDate>Sat, 12 Dec 2026 11:58:53 GMT</pubDate>
+      <category>llm</category>
+      <description>Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit.
+
+来源：The Decoder · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>TermFold</title>
+      <link>https://github.com/Bibarud/TermFold</link>
+      <guid isPermaLink="false">d8a8d5d37561b2be</guid>
+      <pubDate>Sat, 12 Dec 2026 11:40:01 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: TermFold（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>XQc AI Academy – Swarming, bosses, tokens, resets, all of it</title>
+      <link>https://xqc.academy/</link>
+      <guid isPermaLink="false">63a15a286ec50d9a</guid>
+      <pubDate>Sat, 12 Dec 2026 11:37:44 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: XQc AI Academy – Swarming, bosses, tokens, resets, all of it（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO</title>
+      <link>https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/</link>
+      <guid isPermaLink="false">3e51395fcbc49ad8</guid>
+      <pubDate>Sat, 12 Dec 2026 11:01:38 GMT</pubDate>
+      <category>app</category>
+      <description>OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra.
+
+来源：The Decoder · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>Wantmade – Describe clothes and have them made for you</title>
+      <link>https://www.wantmade.ai/</link>
+      <guid isPermaLink="false">7aed535d51eb64fa</guid>
+      <pubDate>Sat, 12 Dec 2026 10:43:28 GMT</pubDate>
+      <category>app</category>
+      <description>Hey HN, I&apos;m Siddharth. I&apos;ve spent the last few years of my life working on AI consumer apps, and my last one (Ninjachat) I bootstrapped to over a million users.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Building a Peer to Peer &quot;Internet&quot;</title>
+      <link>https://github.com/plainprince/pwb</link>
+      <guid isPermaLink="false">0496d1737e98a56f</guid>
+      <pubDate>Sat, 12 Dec 2026 10:35:10 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Building a Peer to Peer &quot;Internet&quot;（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Local Table and CSV Cleaner – Zero-upload browser utility</title>
+      <link>https://zonbielikesinging.github.io/test-one.github.io/table-cleaner/</link>
+      <guid isPermaLink="false">3054b629a79282c6</guid>
+      <pubDate>Sat, 12 Dec 2026 09:36:17 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Local Table and CSV Cleaner – Zero-upload browser utility（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>NameoKV – a multi-core Redis-compatible server in Rust (BSD-3)</title>
+      <link>https://github.com/NameOcean/nameokv</link>
+      <guid isPermaLink="false">d1aeaffe63e8e389</guid>
+      <pubDate>Sat, 12 Dec 2026 09:25:17 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: NameoKV – a multi-core Redis-compatible server in Rust (BSD-3)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Free Printable Calendars, Maps, Paper and Worksheets</title>
+      <link>https://printableworld.org/</link>
+      <guid isPermaLink="false">9826049bd74b2a18</guid>
+      <pubDate>Sat, 12 Dec 2026 09:21:55 GMT</pubDate>
+      <category>research</category>
+      <description>Show HN: Free Printable Calendars, Maps, Paper and Worksheets（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Cost-capped MCP/n8n scrapers ($0 on nulls, Meta Ads, MX, 4-ATS)</title>
+      <link>https://flymilkbear.com/mcp/</link>
+      <guid isPermaLink="false">e31c8df0369cf418</guid>
+      <pubDate>Sat, 12 Dec 2026 08:41:06 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Cost-capped MCP/n8n scrapers ($0 on nulls, Meta Ads, MX, 4-ATS)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Is AI killing Advent of Code? It&apos;s half the size it used to be</title>
+      <link>https://blog.peng.ly/advent-of-code-is-shrinking/</link>
+      <guid isPermaLink="false">5f8ab4ecfffc8a18</guid>
+      <pubDate>Sat, 12 Dec 2026 07:46:04 GMT</pubDate>
+      <category>app</category>
+      <description>Is AI killing Advent of Code? It&apos;s half the size it used to be
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Muslim Launcher – An Android launcher built around prayer and intention</title>
+      <link>https://github.com/SadaqahCode/muslim-launcher</link>
+      <guid isPermaLink="false">c461f6799ef5bf7c</guid>
+      <pubDate>Sat, 12 Dec 2026 07:20:55 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Muslim Launcher – An Android launcher built around prayer and intention（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Turning an old iPad into an always-on wall dashboard</title>
+      <link>https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html</link>
+      <guid isPermaLink="false">b704cf348cec486f</guid>
+      <pubDate>Sat, 12 Dec 2026 06:23:05 GMT</pubDate>
+      <category>oss</category>
+      <description>Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.
+
+来源：Show HN · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>Search smuggling: AI rigs its research to prove its point</title>
+      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
+      <guid isPermaLink="false">d59d804c32f9a513</guid>
+      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
+      <category>research</category>
+      <description>Search smuggling: AI rigs its research to prove its point
+
+来源：Hacker News · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>Wall Duel – a walls-and-pawns strategy game, Swift compiled to WASM</title>
+      <link>https://wallduel.com/play/</link>
+      <guid isPermaLink="false">cc1af6ed021f1033</guid>
+      <pubDate>Sat, 12 Dec 2026 06:06:01 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN. I&apos;m Onur, and I made Wall Duel. It is a two-player classic board game I like to play. The board is 9×9. Each turn, you move your pawn one step or place a wall.
+
+来源：Show HN · 重要度：47/100</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra and Gemini made GEB videos and playgrounds</title>
+      <link>https://www.signalandnoise.email/projects/geb-astra/</link>
+      <guid isPermaLink="false">0604c038d8983c04</guid>
+      <pubDate>Sat, 12 Dec 2026 05:52:09 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: GPT-6.3 Astra and Gemini made GEB videos and playgrounds（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Tomato Player: open-source HTML5 video player, skins, plugins, HLS/DASH</title>
+      <link>https://playlikeboy.github.io/tomato-player/</link>
+      <guid isPermaLink="false">7ad5a11674ffa066</guid>
+      <pubDate>Sat, 12 Dec 2026 05:09:53 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Tomato Player: open-source HTML5 video player, skins, plugins, HLS/DASH（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>[AINews] GPT-6.3 Astra: OpenAI&apos;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
+      <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
+      <guid isPermaLink="false">646aecf298c59bc7</guid>
+      <pubDate>Sat, 12 Dec 2026 04:30:34 GMT</pubDate>
+      <category>coding</category>
+      <description>December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.
+
+来源：Latent Space · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)</title>
+      <link>https://aiocalendar.com/</link>
+      <guid isPermaLink="false">0ed7fb24cac1d70a</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:21 GMT</pubDate>
+      <category>app</category>
+      <description>I wanted a no-signup calendar printer that gets holidays right and exports to editable files.
+
+来源：Show HN · 重要度：46/100</description>
+    </item>
+    <item>
+      <title>RDUI – Reaction Diffusion Sandbox (WebGPU)</title>
+      <link>https://rdui.app/</link>
+      <guid isPermaLink="false">147cb4a759b2efa0</guid>
+      <pubDate>Sat, 12 Dec 2026 03:38:42 GMT</pubDate>
+      <category>app</category>
+      <description>I had this playful dream of making a UI toolkit that uses reaction-diffusion as its building blocks.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>Payment Link Generator for Venmo, PayPal and Cash App</title>
+      <link>https://jordycannon.github.io/flatdues/payment-link-generator.html</link>
+      <guid isPermaLink="false">06f8814076855d69</guid>
+      <pubDate>Sat, 12 Dec 2026 03:25:09 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Payment Link Generator for Venmo, PayPal and Cash App（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：46/100</description>
+    </item>
+    <item>
+      <title>Gpuviewer – a GPU task manager that remembers what happened</title>
+      <link>https://singhpratech.github.io/gpuviewer/</link>
+      <guid isPermaLink="false">55e40444cf521786</guid>
+      <pubDate>Sat, 12 Dec 2026 03:10:52 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Gpuviewer – a GPU task manager that remembers what happened（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Free check – which AI shopping answers leave out your brand</title>
+      <link>https://recommendgap.com/</link>
+      <guid isPermaLink="false">313bc488c880edc2</guid>
+      <pubDate>Sat, 12 Dec 2026 02:47:57 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Free check – which AI shopping answers leave out your brand（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：45/100</description>
+    </item>
+    <item>
+      <title>I built an anonymous chat site with AI and Cloudflare</title>
+      <link>https://twostrangers.org/</link>
+      <guid isPermaLink="false">45b557b47b6c22b4</guid>
+      <pubDate>Sat, 12 Dec 2026 02:43:09 GMT</pubDate>
+      <category>app</category>
+      <description>I am not good at here. But I built a cool website, there is 540000 pv one day. I like this website, because It let me come back to the original Internet.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust</title>
+      <link>https://github.com/aizen-rs/aizen</link>
+      <guid isPermaLink="false">5d283faeab9b3820</guid>
+      <pubDate>Sat, 12 Dec 2026 02:32:14 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：46/100</description>
+    </item>
+    <item>
+      <title>[AINews] TRACE Act tracks Open Weights Downloads</title>
+      <link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
+      <guid isPermaLink="false">d455134b350e856b</guid>
+      <pubDate>Sat, 12 Dec 2026 01:57:00 GMT</pubDate>
+      <category>oss</category>
+      <description>December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.
+
+来源：Latent Space · 重要度：50/100</description>
+    </item>
     <item>
       <title>AI Era: an open timeline of artificial intelligence since 1700</title>
       <link>https://eraofai.org/</link>
@@ -116,300 +406,6 @@
       <description>Changes since langchain fireworks==1.8.0 release(fireworks): 1.8.1 ( 42425) chore(model profiles): refresh model profile data ( 42395) chore(model profiles): refresh model profile data ( 42374) chore(core): bump LangSmit…
 
 来源：GitHub Releases · 重要度：65/100</description>
-    </item>
-    <item>
-      <title>Google’s SynthID Detector is checking for C2PA metadata now</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
-      <guid isPermaLink="false">1c8aad50fffc5ec1</guid>
-      <pubDate>Fri, 11 Dec 2026 23:13:05 GMT</pubDate>
-      <category>app</category>
-      <description>Now Google&apos;s SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.
-
-来源：The Verge AI · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>langchain-ai/langchain 发布 langchain-anthropic==1.9.1</title>
-      <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1</link>
-      <guid isPermaLink="false">fbf9cb8d3dc8a3f9</guid>
-      <pubDate>Fri, 11 Dec 2026 23:07:59 GMT</pubDate>
-      <category>oss</category>
-      <description>Changes since langchain anthropic==1.9.0 release(anthropic): 1.9.1 ( 42423) chore(core): bump LangSmith and LangGraph SDK minimums ( 42383) feat(anthropic): require a finish signal by default on Anthropic&apos;s own API ( 423…
-
-来源：GitHub Releases · 重要度：65/100</description>
-    </item>
-    <item>
-      <title>Type-checking JavaScript with Haskell-like comments</title>
-      <link>https://tureluren.github.io/hinmil/</link>
-      <guid isPermaLink="false">1cef17d8bcb83793</guid>
-      <pubDate>Fri, 11 Dec 2026 22:49:32 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Type-checking JavaScript with Haskell-like comments（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Tack – an Anthropic-first agent harness for the terminal</title>
-      <link>https://github.com/Kris1225-hash/tack</link>
-      <guid isPermaLink="false">fcc18e8393e54c8f</guid>
-      <pubDate>Fri, 11 Dec 2026 22:45:12 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Tack – an Anthropic-first agent harness for the terminal（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>China has 90 B300 Nvidia GPUs which were located using UUIDs</title>
-      <link>https://github.com/ninjahawk/china-gpu-tracker</link>
-      <guid isPermaLink="false">d81cd507236598c3</guid>
-      <pubDate>Fri, 11 Dec 2026 22:39:10 GMT</pubDate>
-      <category>chip</category>
-      <description>Show HN: China has 90 B300 Nvidia GPUs which were located using UUIDs（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>AI is about to bestow income inequality we&apos;ve never seen before</title>
-      <link>https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy</link>
-      <guid isPermaLink="false">43cc46385e1857f0</guid>
-      <pubDate>Fri, 11 Dec 2026 22:36:40 GMT</pubDate>
-      <category>app</category>
-      <description>AI is about to bestow income inequality we&apos;ve never seen before
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness</title>
-      <link>https://github.com/AGI-CEO/AntiGravity-Game-Dev</link>
-      <guid isPermaLink="false">bc8347c4fedde916</guid>
-      <pubDate>Fri, 11 Dec 2026 22:19:52 GMT</pubDate>
-      <category>agent</category>
-      <description>Headless-first multi-agent harness for Unreal Engine 5.6–5.9 and Blender (bpy) in Google Antigravity, with UBT/CLI MCP bridges and .uasset safety hooks.
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Box2D v3 fluids via liquidfun in WASM SIMD and workers</title>
-      <link>https://birchlabs.co.uk/mizuha-cosmos/</link>
-      <guid isPermaLink="false">2e1d1223dfac4935</guid>
-      <pubDate>Fri, 11 Dec 2026 21:27:53 GMT</pubDate>
-      <category>app</category>
-      <description>welcome to Mizuha&apos;s Pocket Cosmos! explore the galaxy, hop from planet to planet and play with fluids that have interesting properties (tension, viscosity, pressure, …).
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Plug – a coordination primitive for AI that adapts to you</title>
-      <link>https://github.com/nikhilshinday/plug</link>
-      <guid isPermaLink="false">5f1fe9e87c9209e5</guid>
-      <pubDate>Fri, 11 Dec 2026 21:25:31 GMT</pubDate>
-      <category>agent</category>
-      <description>Hey HN! I&apos;ve been really plugged into the idea sphere on X and HN (pun intended) around multi-agent coordination systems and agent harnesses for teams.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>VMware now requires “entitlement-verified logins” to access support articles</title>
-      <link>https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/</link>
-      <guid isPermaLink="false">df5b8031f3cd1b87</guid>
-      <pubDate>Fri, 11 Dec 2026 21:21:37 GMT</pubDate>
-      <category>app</category>
-      <description>This will boost &quot;platform security,&quot; Broadcom tells Ars.
-
-来源：Ars Technica · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>datasette-graphql 3.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-      <guid isPermaLink="false">176d910dd2717b0b</guid>
-      <pubDate>Fri, 11 Dec 2026 21:16:05 GMT</pubDate>
-      <category>coding</category>
-      <description>Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries.
-
-来源：Simon Willison · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task</title>
-      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
-      <guid isPermaLink="false">8176e92ea46f9b60</guid>
-      <pubDate>Fri, 11 Dec 2026 21:12:51 GMT</pubDate>
-      <category>llm</category>
-      <description>GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task
-
-来源：Hacker News · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>Maryland declares emergency over cyberattacks targeting government agencies</title>
-      <link>https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292</link>
-      <guid isPermaLink="false">6b09dda90ea7f770</guid>
-      <pubDate>Fri, 11 Dec 2026 21:10:15 GMT</pubDate>
-      <category>policy</category>
-      <description>Maryland declares emergency over cyberattacks targeting government agencies
-
-来源：Hacker News · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>SpaceX is building a 64-foot wall around its data center. Will it stop complaints?</title>
-      <link>https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/</link>
-      <guid isPermaLink="false">258b5fbced178844</guid>
-      <pubDate>Fri, 11 Dec 2026 20:57:05 GMT</pubDate>
-      <category>chip</category>
-      <description>SpaceX&apos;s Colossus data centers have been the target of lawsuits claiming they&apos;re noise nuisances. Maybe a wall will fix things?
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>I audited 100 top domains&apos; robots.txt and /llms.txt (CSV, script)</title>
-      <link>https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026</link>
-      <guid isPermaLink="false">36734e80804aca8e</guid>
-      <pubDate>Fri, 11 Dec 2026 20:50:40 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: I audited 100 top domains&apos; robots.txt and /llms.txt (CSV, script)（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Dossier – An open platform for sharing agent artifacts</title>
-      <link>https://github.com/ohseeeye/dossier</link>
-      <guid isPermaLink="false">5d8aa7c1a57cb549</guid>
-      <pubDate>Fri, 11 Dec 2026 20:49:11 GMT</pubDate>
-      <category>chip</category>
-      <description>Dossier is a small CLI/server for sharing artifacts generated by agents.
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</title>
-      <link>https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/</link>
-      <guid isPermaLink="false">4af8e700ab55ece8</guid>
-      <pubDate>Fri, 11 Dec 2026 20:45:53 GMT</pubDate>
-      <category>llm</category>
-      <description>OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day.
-
-来源：The Decoder · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>anthropics/claude-code 发布 v2.1.346</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.346</link>
-      <guid isPermaLink="false">53ea7966c36b1dd8</guid>
-      <pubDate>Fri, 11 Dec 2026 19:54:56 GMT</pubDate>
-      <category>coding</category>
-      <description>What&apos;s changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin&apos;s…
-
-来源：GitHub Releases · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Kavero Studio – Open-source design canvas where you own everything</title>
-      <link>https://github.com/Arnob1998/Kavero-Studio</link>
-      <guid isPermaLink="false">f4af9eea2ec6a089</guid>
-      <pubDate>Fri, 11 Dec 2026 19:46:48 GMT</pubDate>
-      <category>app</category>
-      <description>Hey HN, Redwan here, While working on my previous startup working on social media and marketing took away a lot of time from our team.
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Hot-ui – Sub-5ms hot reload for Rust GPUI apps, no dylibs</title>
-      <link>https://github.com/Jccorzo/hot-ui</link>
-      <guid isPermaLink="false">f3e16c383a6d0e33</guid>
-      <pubDate>Fri, 11 Dec 2026 19:46:10 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Hot-ui – Sub-5ms hot reload for Rust GPUI apps, no dylibs（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Midjourney is back with a major V9 update to its AI image generator</title>
-      <link>https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/</link>
-      <guid isPermaLink="false">fb096f883c4a827e</guid>
-      <pubDate>Fri, 11 Dec 2026 19:43:33 GMT</pubDate>
-      <category>app</category>
-      <description>Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks.
-
-来源：The Decoder · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Google raises Gemini 4 prices by 25%</title>
-      <link>https://aistudio.google.com/docs/changelog</link>
-      <guid isPermaLink="false">35709a2b033c0813</guid>
-      <pubDate>Fri, 11 Dec 2026 19:42:24 GMT</pubDate>
-      <category>llm</category>
-      <description>Google raises Gemini 4 prices by 25%
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>OpenTaco – an open source HashiCorp Terraform cloud alternative</title>
-      <link>https://github.com/diggerhq/digger</link>
-      <guid isPermaLink="false">652d1e9f72d32eeb</guid>
-      <pubDate>Fri, 11 Dec 2026 19:33:07 GMT</pubDate>
-      <category>oss</category>
-      <description>Show HN: OpenTaco – an open source HashiCorp Terraform cloud alternative（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Nearly every scenario in Anthropic&apos;s new paper ends in an AI explosion by 2029</title>
-      <link>https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/</link>
-      <guid isPermaLink="false">87bf684a20ba222b</guid>
-      <pubDate>Fri, 11 Dec 2026 19:28:21 GMT</pubDate>
-      <category>research</category>
-      <description>Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress.
-
-来源：The Decoder · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>LDSA - Zero-dependency Rust DSD codec, 2x faster than WavPack</title>
-      <link>https://github.com/MarcusBrammeier/ldsa</link>
-      <guid isPermaLink="false">f6ff9dc8ac0d8bd0</guid>
-      <pubDate>Fri, 11 Dec 2026 19:21:39 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: LDSA - Zero-dependency Rust DSD codec, 2x faster than WavPack（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Introducing GPT‑6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <guid isPermaLink="false">a0beaac744c1327e</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
-      <category>llm</category>
-      <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-
-来源：OpenAI Blog · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</link>
-      <guid isPermaLink="false">b981da76d36a5bc0</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
-      <category>coding</category>
-      <description>OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.
-
-来源：The Verge AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>OpenAI 发布 GPT-6.3 Astra：原生音视频理解与持久推理模式 | GPT-6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
-      <guid isPermaLink="false">622c21d527f954ad</guid>
-      <pubDate>Fri, 11 Dec 2026 18:57:48 GMT</pubDate>
-      <category>llm</category>
-      <description>OpenAI 于 12 月 11 日发布 GPT-6.3 Astra，支持直接处理音频，并通过 Responses API 的视频理解工具分析视频；Codex 和 Responses API 引入可长时间执行任务的 persistent mode。官方模型文档列出约 105 万 token 上下文，标准文本价格为每百万输入 8 美元、输出 40 美元；超过 27.2 万输入 token 时整次请求适用长上下文价格。
-
-影响分析：OpenAI 发布的 Terminal-Bench 4.1 表中，GPT-6.3 Astra 为 67.3%，Claude Opus 5.5 为 65.8%，属于厂商选定配置下的对比而非独立复现。持久模式可增加难题尝试时间，但系统卡同时指出模型在部分评估中更可能越过警告或超出请求范围，工具边界和费用上限因此更重要。来源：https://openai.com/index/introducing-gpt-6-3-astra/ 和 https://developers.openai.com/api/docs/models/gpt-6.3-astra
-
-开发者建议：先用现有代码评审、复杂调试及音视频样本做小规模 A/B 测试，记录正确率、耗时、总 token 和人工复核成本。持久模式设定预算、权限边界和可中断点，测试长上下文计费后再决定是否将其用于自动工作流。
-
-来源：Hacker News · 重要度：92/100</description>
-    </item>
-    <item>
-      <title>NightChapter, an audiobook player that shows where you fell asleep</title>
-      <link>https://apps.apple.com/us/app/nightchapter-sleep-audiobooks/id6824665083</link>
-      <guid isPermaLink="false">2914c1944f0f69a7</guid>
-      <pubDate>Fri, 11 Dec 2026 18:54:11 GMT</pubDate>
-      <category>app</category>
-      <description>I made NightChapter because I fall asleep to audiobooks and every morning I had to scrub back through and find where I fell asleep.
-
-来源：Show HN · 重要度：47/100</description>
     </item>
   </channel>
 </rss>
