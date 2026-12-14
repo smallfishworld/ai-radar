@@ -6,7 +6,17 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:34:34 GMT</lastBuildDate>
+    <item>
+      <title>Fragment Shaders with GPT Astra 6.3</title>
+      <link>https://twitter.com/gokayfem/status/2132155118778757339</link>
+      <guid isPermaLink="false">efbc7cbe3706997d</guid>
+      <pubDate>Mon, 14 Dec 2026 00:19:10 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: Fragment Shaders with GPT Astra 6.3（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
     <item>
       <title>Hugging Face 趋势模型 · 2026-12-14</title>
       <link>https://huggingface.co/models?sort=trending</link>
@@ -48,6 +58,16 @@
 来源：Show HN · 重要度：49/100</description>
     </item>
     <item>
+      <title>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</title>
+      <link>https://simonwillison.net/2026/Dec/13/shot-scraper-video/</link>
+      <guid isPermaLink="false">01e948f56401a282</guid>
+      <pubDate>Sun, 13 Dec 2026 23:45:15 GMT</pubDate>
+      <category>coding</category>
+      <description>shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…
+
+来源：Simon Willison · 重要度：57/100</description>
+    </item>
+    <item>
       <title>An etcd-compatible server in Rust backed by SlateDB</title>
       <link>https://github.com/slatedb/slatedb-etcd</link>
       <guid isPermaLink="false">72e15f43211184ea</guid>
@@ -56,6 +76,16 @@
       <description>Show HN: An etcd-compatible server in Rust backed by SlateDB（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Why I Am Leaving Canonical</title>
+      <link>https://vurt.org/articles/leaving-canonical/</link>
+      <guid isPermaLink="false">b4412a361374b1d6</guid>
+      <pubDate>Sun, 13 Dec 2026 23:31:19 GMT</pubDate>
+      <category>app</category>
+      <description>Why I Am Leaving Canonical
+
+来源：Hacker News · 重要度：55/100</description>
     </item>
     <item>
       <title>Superglass – 2D/3D Agent Friendly Diagramming for Software Factories</title>
@@ -376,36 +406,6 @@
       <description>Hi HN, I&apos;ve been working on open-source CAD for a few years (oh boy is this a rabbit hole), but what happened in the last two months is absolutely insane.
 
 来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>SkillBridge – Remote MCP Gateway with Crypto and UPI Billing</title>
-      <link>https://skillbridge-gateway.vercel.app/</link>
-      <guid isPermaLink="false">ff17ed5423962b21</guid>
-      <pubDate>Sun, 13 Dec 2026 16:04:31 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: SkillBridge – Remote MCP Gateway with Crypto and UPI Billing（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Half-Life 2 and Episodes running smooth on low-power ARM64 devices</title>
-      <link>https://dedicatedtosoftware.com/ports/half-life-2/</link>
-      <guid isPermaLink="false">d3b89791183c2e79</guid>
-      <pubDate>Sun, 13 Dec 2026 16:01:03 GMT</pubDate>
-      <category>app</category>
-      <description>Hello HN! This is a passion project that I&apos;ve been obsessing over for the past few months.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>There’s more to the AI viking slop that’s circulating the internet</title>
-      <link>https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/</link>
-      <guid isPermaLink="false">392619e752cb566f</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:00 GMT</pubDate>
-      <category>coding</category>
-      <description>These videos echo Viking-inspired imagery that lingers around far-right political movements.
-
-来源：TechCrunch AI · 重要度：50/100</description>
     </item>
   </channel>
 </rss>
