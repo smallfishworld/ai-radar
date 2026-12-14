@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-14T00:34:34.902Z
+- Updated: 2026-12-14T10:59:34.400Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -24,27 +24,27 @@ Output volume is not economic value: SID estimates an indexed web equivalent of 
 
 ## Top Signals
 
-1. [NVIDIA Nanolize：隔离验证器重写代码，平均缩减 45.3%–58.8% 代码 token (Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch)](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/) — The Decoder · score 79/100
-2. [Hugging Face 趋势模型 · 2026-12-14](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-3. [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — Hacker News · score 60/100
-4. [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) — Hacker News · score 60/100
-5. [OpenAI claims a proof of Schanuel's conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) — Hacker News · score 58/100
-6. [openai/codex 发布 rust-v0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4) — GitHub Releases · score 61/100
-7. [Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome) — Show HN · score 55/100
-8. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — Simon Willison · score 57/100
+1. [NVIDIA Nanolize：隔离验证器重写代码，平均缩减 45.3%–58.8% 代码 token (Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch)](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/) — The Decoder · score 87/100
+2. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 72/100
+3. [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) — Hacker News · score 60/100
+4. [Hugging Face 趋势模型 · 2026-12-14](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+5. [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — Hacker News · score 60/100
+6. [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) — Hacker News · score 60/100
+7. [n8n-io/n8n 发布 stable](https://github.com/n8n-io/n8n/releases/tag/stable) — GitHub Releases · score 61/100
+8. [n8n-io/n8n 发布 n8n@3.5.8](https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.8) — GitHub Releases · score 61/100
 9. [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — Simon Willison · score 57/100
-10. [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — TechCrunch AI · score 56/100
+10. [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — Simon Willison · score 57/100
 
 ## Trending Open Source Repositories
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — 1341 stars (+718/7d): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 212797 stars (+6419/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — 3092 stars (+2023/7d): Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 211941 stars (+5563/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — 1218 stars (+595/7d): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 39044 stars (+3793/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 322451 stars (+4433/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 94156 stars (+2573/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 271658 stars (+2737/7d): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 220071 stars (+2228/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 39829 stars (+4578/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 94607 stars (+3024/7d): Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 322645 stars (+4627/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 271960 stars (+3039/7d): The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 220216 stars (+2373/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 
