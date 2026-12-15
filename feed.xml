@@ -6,7 +6,97 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:58:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:39:28 GMT</lastBuildDate>
+    <item>
+      <title>FPGAtor – browser-based Verilog/VHDL FPGA toolchain</title>
+      <link>https://fpgator.com/</link>
+      <guid isPermaLink="false">9a7e579d60491893</guid>
+      <pubDate>Tue, 15 Dec 2026 04:58:05 GMT</pubDate>
+      <category>coding</category>
+      <description>FPGAtor is a toolchain / IDE for small FPGA boards like Tang Nano, Tang Primer, iCE Sugar or Olimex (no Xilinx or Altera).
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Gremlins – Go mutation testing that a coding agent can run end to end</title>
+      <link>https://gremlins.dev/0.9/usage/agents/</link>
+      <guid isPermaLink="false">1adb8175d03e013f</guid>
+      <pubDate>Tue, 15 Dec 2026 04:14:11 GMT</pubDate>
+      <category>coding</category>
+      <description>e whole change and reports the numbers straight from the report.
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Jericho Falls – 2.6 MB, Verus-verified Rust app for Moondrop earbuds</title>
+      <link>https://github.com/ARelaxedScholar/jericho-falls</link>
+      <guid isPermaLink="false">4d865600a4844eca</guid>
+      <pubDate>Tue, 15 Dec 2026 03:46:20 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Jericho Falls – 2.6 MB, Verus-verified Rust app for Moondrop earbuds（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Di – a dependency injection container built on Go 1.27 generic methods</title>
+      <link>https://github.com/yandex/di</link>
+      <guid isPermaLink="false">2d706c4c2bd4b0b9</guid>
+      <pubDate>Tue, 15 Dec 2026 02:43:55 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Di – a dependency injection container built on Go 1.27 generic methods（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Phone theft risk for a walking route in São Paulo, from 386k reports</title>
+      <link>https://sp.mapadoroubo.com.br/</link>
+      <guid isPermaLink="false">862f454d7084d167</guid>
+      <pubDate>Tue, 15 Dec 2026 02:03:07 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Phone theft risk for a walking route in São Paulo, from 386k reports（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Brazil&apos;s Nubank will provide an MCP server for AI agents</title>
+      <link>https://nu-mcp.nubank.com.br/?lang=en</link>
+      <guid isPermaLink="false">2d99a31436496cdd</guid>
+      <pubDate>Tue, 15 Dec 2026 01:24:02 GMT</pubDate>
+      <category>mcp</category>
+      <description>Brazil&apos;s Nubank will provide an MCP server for AI agents
+
+来源：Hacker News · 重要度：60/100</description>
+    </item>
+    <item>
+      <title>comfyanonymous/ComfyUI 发布 v0.49.0</title>
+      <link>https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0</link>
+      <guid isPermaLink="false">94e0efa5129c4317</guid>
+      <pubDate>Tue, 15 Dec 2026 01:20:26 GMT</pubDate>
+      <category>chip</category>
+      <description>Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the &quot;Seemless Tiling&quot; and &quot;Seemless Tiling (VAE)&quot; nodes.
+
+来源：GitHub Releases · 重要度：64/100</description>
+    </item>
+    <item>
+      <title>Strawly, a market research tool for your agent</title>
+      <link>https://strawly.ai/sign-in</link>
+      <guid isPermaLink="false">1faaf763b283856b</guid>
+      <pubDate>Tue, 15 Dec 2026 01:08:54 GMT</pubDate>
+      <category>app</category>
+      <description>strawly lets your agent post snap polls on design decisions, product offerings, and more. We built the tool for our long-running agents that operate their own businesses, and we thought you might find it useful.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents</title>
+      <link>https://github.com/Getorquesta/orquesta-mesh</link>
+      <guid isPermaLink="false">f5067d26f6480265</guid>
+      <pubDate>Tue, 15 Dec 2026 01:02:00 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
     <item>
       <title>ChalkPair – a real-time meeting room in Phoenix LiveView, $0/month</title>
       <link>https://github.com/guihubie/chalkpair-liveview</link>
@@ -66,6 +156,16 @@
       <description>Changes since langchain==1.6.0 release(langchain): 1.7.0 ( 42480) perf(langchain): skip scrubbing omitted middleware inputs ( 42462) feat(langchain): deprecate the agent&apos;s v3 event streaming hooks ( 42405) fix(langchain)…
 
 来源：GitHub Releases · 重要度：69/100</description>
+    </item>
+    <item>
+      <title>macOS 27.3&apos;s New Accessibility Permission Will Break Many Desktop Apps</title>
+      <link>https://www.recall.ai/blog/ax-app-access</link>
+      <guid isPermaLink="false">ffc47b3cfc8aad82</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:08 GMT</pubDate>
+      <category>app</category>
+      <description>macOS 27.3&apos;s New Accessibility Permission Will Break Many Desktop Apps
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</title>
@@ -156,6 +256,16 @@
       <description>I wanted a maximum performance possible on my hardware, at highest possible quant with max performance with support for parallel agents. Result: q6, +240tps sustained decode.
 
 来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Google suspends work with AI data labeling startup Mercor</title>
+      <link>https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/</link>
+      <guid isPermaLink="false">03e08b6ebfde5924</guid>
+      <pubDate>Mon, 14 Dec 2026 21:58:06 GMT</pubDate>
+      <category>app</category>
+      <description>Google suspends work with AI data labeling startup Mercor
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>Programmatic Inference: Compiling Requests into Self-Verifying Programs</title>
@@ -296,116 +406,6 @@
       <description>Show HN: Gremlin++ a Graph Vector Query Language（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Nxa – a Rust coding agent that fits on a 1.44 MB floppy disk</title>
-      <link>https://github.com/immane/nxa</link>
-      <guid isPermaLink="false">a620e1e08154bbf7</guid>
-      <pubDate>Mon, 14 Dec 2026 20:36:16 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Nxa – a Rust coding agent that fits on a 1.44 MB floppy disk（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Retro Android video and IPTV / YT player with CRT/pocket TV bezels</title>
-      <link>https://github.com/sam-blakeman/retrotv</link>
-      <guid isPermaLink="false">9bb8764021fc32a4</guid>
-      <pubDate>Mon, 14 Dec 2026 20:33:36 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Retro Android video and IPTV / YT player with CRT/pocket TV bezels（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Microstacks – Compose containers like a filesystem</title>
-      <link>https://github.com/microstacks/shell</link>
-      <guid isPermaLink="false">66de34a463143214</guid>
-      <pubDate>Mon, 14 Dec 2026 20:31:22 GMT</pubDate>
-      <category>coding</category>
-      <description>Why do distributed systems need service discovery in the first place?
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>OSS Instinct</title>
-      <link>https://github.com/suarezc/errata-agent-oss</link>
-      <guid isPermaLink="false">b616e45c1597ff62</guid>
-      <pubDate>Mon, 14 Dec 2026 20:25:47 GMT</pubDate>
-      <category>app</category>
-      <description>I was really impressed by Instinct when I first tried it a few months ago. I spent a few weeks chatting with it and building my own version. I&apos;m open-sourcing what I learned and made.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>OpenAI launches Skydive to let ChatGPT control computers via live video</title>
-      <link>https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/</link>
-      <guid isPermaLink="false">b7ec5f09b0d671c2</guid>
-      <pubDate>Mon, 14 Dec 2026 20:08:32 GMT</pubDate>
-      <category>app</category>
-      <description>OpenAI&apos;s new &quot;Skydive&quot; adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen.
-
-来源：The Decoder · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>From pilot to production: What it takes to deploy AWS Quick at enterprise scale</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/</link>
-      <guid isPermaLink="false">c5a417ef62091767</guid>
-      <pubDate>Mon, 14 Dec 2026 20:02:11 GMT</pubDate>
-      <category>app</category>
-      <description>After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results.
-
-来源：AWS Machine Learning · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”</title>
-      <link>https://openai.com/index/norad-tracks-santa-2026</link>
-      <guid isPermaLink="false">596894ac2d3e333e</guid>
-      <pubDate>Mon, 14 Dec 2026 20:00:00 GMT</pubDate>
-      <category>llm</category>
-      <description>Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-
-来源：OpenAI Blog · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>Dis – Design alongside your coding agents</title>
-      <link>https://disein.app/</link>
-      <guid isPermaLink="false">23c1f9baa75b96ba</guid>
-      <pubDate>Mon, 14 Dec 2026 19:59:31 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Dis – Design alongside your coding agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>anthropics/claude-code 发布 v2.1.347</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.347</link>
-      <guid isPermaLink="false">cdc4b529722d0b60</guid>
-      <pubDate>Mon, 14 Dec 2026 19:55:28 GMT</pubDate>
-      <category>llm</category>
-      <description>What&apos;s changed Added /eval builder (beta on paid Claude plans) to test /code review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Clau…
-
-来源：GitHub Releases · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>OpenAI is folding ChatGPT&apos;s &quot;Work&quot; agent mode into regular chat</title>
-      <link>https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/</link>
-      <guid isPermaLink="false">ec0f21b96f97b96e</guid>
-      <pubDate>Mon, 14 Dec 2026 19:48:19 GMT</pubDate>
-      <category>app</category>
-      <description>OpenAI has scrapped its separate &quot;Work&quot; mode, bringing more sophisticated agent features directly into regular ChatGPT conversations.
-
-来源：The Decoder · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>WebRTC P2P file transfer reimagined</title>
-      <link>https://wormhole.airisk.fyi/</link>
-      <guid isPermaLink="false">8a9b5eb3a337256a</guid>
-      <pubDate>Mon, 14 Dec 2026 19:38:26 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: WebRTC P2P file transfer reimagined（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
     </item>
   </channel>
 </rss>
