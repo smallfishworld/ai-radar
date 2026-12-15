@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-15T05:39:28.100Z
+- Updated: 2026-12-15T17:03:08.760Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-15)
+## Daily Insight (2026-12-16)
 
-本期覆盖 187 条信号、20 个来源，主要分布在AI 应用与产品（86 条）、AI Agent（26 条）、AI 编程（21 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、Hacker News。头条聚焦「DeepSeek-V4.1-Flash-1214 升级 Agent 与电脑操作，deepseek-flash 已切换」[1]。
+本期覆盖 254 条信号、22 个来源，主要分布在AI 应用与产品（94 条）、AI Agent（42 条）、AI 编程（37 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、监管。头条聚焦「DeepSeek-V4.1-Flash-1214 升级 Agent 与电脑操作，deepseek-flash 已切换」[1]。
 
-Covered 187 signals from 20 sources. Top tags: AI 工具、Show HN、Agent、编码助手、Hacker News. Lead story: "DeepSeek 发布 V4.1-Flash-1214：更新默认 API 模型并增强 Computer Use" [1].
+Covered 254 signals from 22 sources. Top tags: AI 工具、Show HN、Agent、编码助手、监管. Lead story: "DeepSeek 发布 V4.1-Flash-1214：更新默认 API 模型并增强 Computer Use" [1].
 
 ## Top Signals
 
-1. [DeepSeek-V4.1-Flash-1214 升级 Agent 与电脑操作，deepseek-flash 已切换 (DeepSeek 发布 V4.1-Flash-1214：更新默认 API 模型并增强 Computer Use)](https://www.ithome.com/1/041/764.htm) — IT之家 · score 89/100
-2. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 75/100
-3. [Skydive](https://openai.com/index/meet-skydive/) — Hacker News · score 63/100
-4. [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) — Hacker News · score 60/100
-5. [Gemini Agent](https://gemini.google/overview/agent/) — Hacker News · score 63/100
-6. [Hugging Face 趋势模型 · 2026-12-14](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-7. [langchain-ai/langchain 发布 langchain==1.7.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0) — GitHub Releases · score 69/100
-8. [langchain-ai/langgraph 发布 checkpointconformance==0.0.3](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3) — GitHub Releases · score 65/100
-9. [re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands](https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/) — AWS Machine Learning · score 63/100
-10. [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) — OpenAI Blog · score 62/100
+1. [DeepSeek-V4.1-Flash-1214 升级 Agent 与电脑操作，deepseek-flash 已切换 (DeepSeek 发布 V4.1-Flash-1214：更新默认 API 模型并增强 Computer Use)](https://www.ithome.com/1/041/764.htm) — IT之家 · score 93/100
+2. [Skydive](https://openai.com/index/meet-skydive/) — Hacker News · score 63/100
+3. [Gemini Agent](https://gemini.google/overview/agent/) — Hacker News · score 63/100
+4. [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com/) — Hacker News · score 59/100
+5. [langchain-ai/langchain 发布 langchain==1.7.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0) — GitHub Releases · score 69/100
+6. [langchain-ai/langgraph 发布 checkpointconformance==0.0.3](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3) — GitHub Releases · score 65/100
+7. [langchain-ai/langgraph 发布 checkpoint==4.4.0](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0) — GitHub Releases · score 65/100
+8. [When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/) — AWS Machine Learning · score 62/100
+9. [Harness engineering in practice: moving Deep Insight from development to production](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/) — AWS Machine Learning · score 62/100
+10. [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 62/100
 
 ## Trending Open Source Repositories
 
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 6717 stars (+3480/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 2881 stars (+1962/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 6940 stars (+3703/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 2930 stars (+2011/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 15333 stars (+5763/7d): Autonomous Hacking Agent for Red Team
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 40978 stars (+5727/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 213725 stars (+6069/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 272802 stars (+3249/7d): The agent that grows with you
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323299 stars (+3371/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) — 1226 stars (+466/7d): Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 213328 stars (+6592/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 40535 stars (+5284/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 272415 stars (+3351/7d): The agent that grows with you
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323016 stars (+4337/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 220472 stars (+2432/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 
