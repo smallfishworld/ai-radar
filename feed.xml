@@ -6,7 +6,167 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:56:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:18:36 GMT</lastBuildDate>
+    <item>
+      <title>Positron Flux, the meta layer for engineering and agentic development</title>
+      <link>https://positronflux.com/</link>
+      <guid isPermaLink="false">3eda37439352b1e4</guid>
+      <pubDate>Wed, 16 Dec 2026 10:17:24 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Positron Flux, the meta layer for engineering and agentic development（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Scalix Desktop – AI workspace with inline browser Take Over and BYOK</title>
+      <link>https://scalix.world/desktop</link>
+      <guid isPermaLink="false">7d9fa5042296699d</guid>
+      <pubDate>Wed, 16 Dec 2026 09:38:27 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>I&apos;m done with GitHub minutes for good. Now I run CI on a spare phone</title>
+      <link>https://github.com/mission-kit/mini-runner</link>
+      <guid isPermaLink="false">cce85b0ab370a66c</guid>
+      <pubDate>Wed, 16 Dec 2026 09:27:38 GMT</pubDate>
+      <category>coding</category>
+      <description>I had this Galaxy A17 sitting in my drawer for decades. Now it&apos;s been running part of my CI. 142 runs since Dec 4. 131 passed, 1 failed, 10 cancelled.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Reactifact – typed artifacts and receipts for auditable AI agents</title>
+      <link>https://github.com/bzdvdn/reactifact</link>
+      <guid isPermaLink="false">24d25e8bf0c54199</guid>
+      <pubDate>Wed, 16 Dec 2026 09:21:31 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Reactifact – typed artifacts and receipts for auditable AI agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Google&apos;s new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs</title>
+      <link>https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/</link>
+      <guid isPermaLink="false">1be180f4e74e27c6</guid>
+      <pubDate>Wed, 16 Dec 2026 09:08:30 GMT</pubDate>
+      <category>app</category>
+      <description>Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track.
+
+来源：The Decoder · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>NoteRecall – Local-first notes with character-verified citations, MCP</title>
+      <link>https://www.zhiyuanv.com/en/gdpr-local-first-ai-notes.html</link>
+      <guid isPermaLink="false">d33105cbef9d9427</guid>
+      <pubDate>Wed, 16 Dec 2026 08:44:08 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: NoteRecall – Local-first notes with character-verified citations, MCP（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>n8n-io/n8n 发布 n8n@3.6.5</title>
+      <link>https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5</link>
+      <guid isPermaLink="false">c23a53ed5d8e097e</guid>
+      <pubDate>Wed, 16 Dec 2026 08:43:07 GMT</pubDate>
+      <category>oss</category>
+      <description>[3.6.5](https://github.com/n8n io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026 12 16) Bug Fixes editor: Keep inline text edit text in place when editing starts ([ 47626](https://github.com/n8n io/n8n/issues/47626)) ([3962fb5…
+
+来源：GitHub Releases · 重要度：61/100</description>
+    </item>
+    <item>
+      <title>The Illustrated Guide to SVG</title>
+      <link>https://xfq.github.io/svg-tutorial/</link>
+      <guid isPermaLink="false">5a122be77ff46fc1</guid>
+      <pubDate>Wed, 16 Dec 2026 07:50:27 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: The Illustrated Guide to SVG（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts</title>
+      <link>https://goldfish.getalby.com/</link>
+      <guid isPermaLink="false">414699b197e6152a</guid>
+      <pubDate>Wed, 16 Dec 2026 07:39:19 GMT</pubDate>
+      <category>coding</category>
+      <description>Hi HN, I&apos;m Roland, one of the Alby team members working on Goldfish. The past year the bitcoin community has experienced bad entropy (at least twice), supply chain attacks, and multiple customer data leaks.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>Country News on Your Palm with Social Interaction</title>
+      <link>https://qocial.com/news</link>
+      <guid isPermaLink="false">24fe18826d2db8f0</guid>
+      <pubDate>Wed, 16 Dec 2026 07:37:20 GMT</pubDate>
+      <category>app</category>
+      <description>We recently added a news Option where people can switch the country to read the news of their preferred nation. Let me know, what other country you would like to see news in our social network.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces</title>
+      <link>https://github.com/ezbz/meshy</link>
+      <guid isPermaLink="false">9168f25f99cc17cc</guid>
+      <pubDate>Wed, 16 Dec 2026 06:07:08 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Meshy – Encrypted peer-to-peer messaging between Claude Code workspaces（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>datasette 1.0a49</title>
+      <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
+      <guid isPermaLink="false">ab07df395bcbf72d</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:37 GMT</pubDate>
+      <category>coding</category>
+      <description>Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another…
+
+来源：Simon Willison · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>[AINews] GPT-6.3 Unshreds Paper and Shreds Minds</title>
+      <link>https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/</link>
+      <guid isPermaLink="false">511354e88054fef8</guid>
+      <pubDate>Wed, 16 Dec 2026 05:10:37 GMT</pubDate>
+      <category>llm</category>
+      <description>December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?
+
+来源：Latent Space · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Free 100% offline auditor for Claude/Cursor MCP security configs</title>
+      <link>https://tranhoangtu-it.github.io/mcp-shield/</link>
+      <guid isPermaLink="false">d12eac89bcc09a6f</guid>
+      <pubDate>Wed, 16 Dec 2026 05:04:39 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Undertone – Offline encrypted messaging using near-ultrasonic sound</title>
+      <link>https://sparkyniner.github.io/undertone/</link>
+      <guid isPermaLink="false">fa8249499f62edad</guid>
+      <pubDate>Wed, 16 Dec 2026 04:43:43 GMT</pubDate>
+      <category>app</category>
+      <description>hey everyone, I built this tryin to explore different ways of devices communicating with each other.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</title>
+      <link>https://github.com/yazinsai/localgpt</link>
+      <guid isPermaLink="false">40124d16157869f7</guid>
+      <pubDate>Wed, 16 Dec 2026 04:35:52 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
     <item>
       <title>Visual Basic for the Web, in 2027</title>
       <link>https://github.com/SafeScript/studio</link>
@@ -108,6 +268,16 @@
 来源：Hacker News · 重要度：64/100</description>
     </item>
     <item>
+      <title>How Deutsche Telekom turns conversation into connection</title>
+      <link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+      <guid isPermaLink="false">bab42aca1526c7eb</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <category>llm</category>
+      <description>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+
+来源：OpenAI Blog · 重要度：57/100</description>
+    </item>
+    <item>
       <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
       <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
       <guid isPermaLink="false">003613e8777db9b7</guid>
@@ -146,6 +316,16 @@
       <description>I would love to get feedback on the style, pacing, and content of this tutorial. This is the first step of me breaking out of my inertia to publish useful and consumable stuff on a regular basis.
 
 来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Crustdata</title>
+      <link>https://www.producthunt.com/products/crustdata-2</link>
+      <guid isPermaLink="false">7e30d8ee3fab6cc7</guid>
+      <pubDate>Tue, 15 Dec 2026 23:36:55 GMT</pubDate>
+      <category>coding</category>
+      <description>Real-Time B2B Data Provider for AI Agents Discussion | Link
+
+来源：Product Hunt · 重要度：52/100</description>
     </item>
     <item>
       <title>Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation</title>
@@ -226,186 +406,6 @@
       <description>Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database.
 
 来源：Simon Willison · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>SSH Client in a Browser Tab</title>
-      <link>https://ssh.vaultless.dev/</link>
-      <guid isPermaLink="false">2788da047fe944a9</guid>
-      <pubDate>Tue, 15 Dec 2026 22:24:55 GMT</pubDate>
-      <category>app</category>
-      <description>Hello everyone Was messing around and wrote a tcp to websocket pipe and a corresponding relay. Having fun with it all. Could have a lot of use cases
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>openai/codex 发布 rust-v0.178.0</title>
-      <link>https://github.com/openai/codex/releases/tag/rust-v0.178.0</link>
-      <guid isPermaLink="false">1bdc98f649c85e14</guid>
-      <pubDate>Tue, 15 Dec 2026 22:13:51 GMT</pubDate>
-      <category>llm</category>
-      <description>New Features New chats default to GPT 6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default.
-
-来源：GitHub Releases · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Gemini Decision 2</title>
-      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
-      <guid isPermaLink="false">79155542d04e6473</guid>
-      <pubDate>Tue, 15 Dec 2026 22:07:20 GMT</pubDate>
-      <category>llm</category>
-      <description>https://artificialanalysis.ai/evaluations/artificial-analysi...
-
-来源：Hacker News · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>Vybelog – Shared memory for coding agents</title>
-      <link>https://github.com/vybesystem/vybelog</link>
-      <guid isPermaLink="false">b2f6720c29f3353c</guid>
-      <pubDate>Tue, 15 Dec 2026 22:04:50 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Vybelog – Shared memory for coding agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>GitHub Copilot models deprecated on December 14, 2026</title>
-      <link>https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/</link>
-      <guid isPermaLink="false">8c4677a181316cba</guid>
-      <pubDate>Tue, 15 Dec 2026 21:59:30 GMT</pubDate>
-      <category>coding</category>
-      <description>As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions.
-
-来源：GitHub Changelog · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>AI was cheap until we couldn&apos;t work without it</title>
-      <link>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/</link>
-      <guid isPermaLink="false">44f12bb84cfa625f</guid>
-      <pubDate>Tue, 15 Dec 2026 21:57:34 GMT</pubDate>
-      <category>app</category>
-      <description>AI was cheap until we couldn&apos;t work without it
-
-来源：Hacker News · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</title>
-      <link>https://latent.space/p/harbor/</link>
-      <guid isPermaLink="false">ec5a269379cc7852</guid>
-      <pubDate>Tue, 15 Dec 2026 21:51:03 GMT</pubDate>
-      <category>agent</category>
-      <description>How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...
-
-来源：Latent Space · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Gemini’s computer use is now free on Mac</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free</link>
-      <guid isPermaLink="false">940236a6ee9b6f58</guid>
-      <pubDate>Tue, 15 Dec 2026 21:45:14 GMT</pubDate>
-      <category>app</category>
-      <description>Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.
-
-来源：The Verge AI · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Mosaio – File validation, processing, and storage with MCP support</title>
-      <link>https://www.mosaio.com/</link>
-      <guid isPermaLink="false">696aa4c07b9d0c41</guid>
-      <pubDate>Tue, 15 Dec 2026 21:38:51 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: Mosaio – File validation, processing, and storage with MCP support（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Nvidia is latest to challenge Jev with its first open weight decision model</title>
-      <link>https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/</link>
-      <guid isPermaLink="false">43f118581d7a1387</guid>
-      <pubDate>Tue, 15 Dec 2026 21:34:10 GMT</pubDate>
-      <category>chip</category>
-      <description>While much of the world is still pondering the Nvidia CEO&apos;s fall from grace, its employees remain working away, shipping products, including its first decision model.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Kimi K3.1 Pro is now available in GitHub Copilot</title>
-      <link>https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/</link>
-      <guid isPermaLink="false">21a455ad16cef536</guid>
-      <pubDate>Tue, 15 Dec 2026 21:31:11 GMT</pubDate>
-      <category>coding</category>
-      <description>Kimi K3.1 Pro, Moonshot AI&apos;s open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .
-
-来源：GitHub Changelog · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Voxima- offline proximity voice chat, with AI agents (iOS)</title>
-      <link>https://apps.apple.com/us/app/voxima/id6831063666</link>
-      <guid isPermaLink="false">31709342200df001</guid>
-      <pubDate>Tue, 15 Dec 2026 21:27:26 GMT</pubDate>
-      <category>app</category>
-      <description>I built IRL proximity chat, that makes connections happen for you while you&apos;re hanging out! Works entirely offline, for free, using ultra-wideband and BLE.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Lavalight, desktop app and CLI for the Basalt engine on Blackwell GPUs</title>
-      <link>https://github.com/fabwaseem/lavalight</link>
-      <guid isPermaLink="false">79526c299984512f</guid>
-      <pubDate>Tue, 15 Dec 2026 21:23:32 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Lavalight, desktop app and CLI for the Basalt engine on Blackwell GPUs（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Zero-Dependency 60 FPS WebGL2 GPU Liquidity Heatmap for Hyperliquid L2</title>
-      <link>https://velqiris-acquisition.netlify.app/heatmap.html</link>
-      <guid isPermaLink="false">d80c8697d215b839</guid>
-      <pubDate>Tue, 15 Dec 2026 21:21:01 GMT</pubDate>
-      <category>chip</category>
-      <description>Show HN: Zero-Dependency 60 FPS WebGL2 GPU Liquidity Heatmap for Hyperliquid L2（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>google-gemini/gemini-cli 发布 v0.74.0</title>
-      <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0</link>
-      <guid isPermaLink="false">d987ef8506d99d18</guid>
-      <pubDate>Tue, 15 Dec 2026 21:16:30 GMT</pubDate>
-      <category>oss</category>
-      <description>What&apos;s Changed fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google gemini/gemini cli/pull/30415 refactor(docker): ship bundled CLI on clean multi stage Nod…
-
-来源：GitHub Releases · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>GitHub Enterprise Cloud with data residency in India and Brazil is generally available</title>
-      <link>https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/</link>
-      <guid isPermaLink="false">48bb0f525d19d4eb</guid>
-      <pubDate>Tue, 15 Dec 2026 21:10:27 GMT</pubDate>
-      <category>coding</category>
-      <description>GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Ente…
-
-来源：GitHub Changelog · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>The New York Times reaches AI licensing deal with Google</title>
-      <link>https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal</link>
-      <guid isPermaLink="false">4c8e7aa07bec6362</guid>
-      <pubDate>Tue, 15 Dec 2026 21:09:49 GMT</pubDate>
-      <category>app</category>
-      <description>The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.
-
-来源：The Verge AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>WP Careers, every WordPress job read each morning, with an MCP server</title>
-      <link>https://wp-careers.com/</link>
-      <guid isPermaLink="false">423807cf4189fc99</guid>
-      <pubDate>Tue, 15 Dec 2026 20:57:25 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: WP Careers, every WordPress job read each morning, with an MCP server（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
     </item>
   </channel>
 </rss>
