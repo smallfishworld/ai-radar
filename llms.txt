@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-16T00:37:37.654Z
+- Updated: 2026-12-16T03:56:08.413Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -24,27 +24,27 @@ Checkpoint and conformance releases show that state recovery remains an active e
 
 ## Top Signals
 
-1. [LangChain 1.7.0 修复 PII 流式与持久化前脱敏并弃用 v3 钩子 (langchain-ai/langchain 发布 langchain==1.7.0)](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0) — GitHub Releases · score 85/100
-2. [Claude Code 2.1.347 增加历史 PR 评审评测并调整权限与配置加载 (anthropics/claude-code 发布 v2.1.347)](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — GitHub Releases · score 81/100
-3. [ComfyUI 0.49.0 增加无缝贴图与旧 NVIDIA 显卡稀疏注意力支持 (comfyanonymous/ComfyUI 发布 v0.49.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — GitHub Releases · score 78/100
-4. [DeepPCB：97% 布局通过 KiCad 检查，仅 31% 满足全部工程约束 (DeepPCB: Can AI Models Function as Practical PCB Co-Designers?)](https://arxiv.org/abs/2612.22897v1) — arXiv · score 79/100
-5. [BigRabbit 动态调整批次，缓解本地 MoE 专家缓存与上下文争显存 (BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching)](https://arxiv.org/abs/2612.22935v1) — arXiv · score 78/100
-6. [AtomHarness 以原子动作和按需恢复减少机器人 LLM 调用 (AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots)](https://arxiv.org/abs/2612.22959v1) — arXiv · score 74/100
-7. [Skydive](https://openai.com/index/meet-skydive/) — Hacker News · score 63/100
-8. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — Hacker News · score 60/100
-9. [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — Hacker News · score 59/100
-10. [When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/) — AWS Machine Learning · score 62/100
+1. [LangChain 1.7.0 修复 PII 流式与持久化前脱敏并弃用 v3 钩子 (langchain-ai/langchain 发布 langchain==1.7.0)](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0) — GitHub Releases · score 90/100
+2. [ComfyUI 0.49.0 增加无缝贴图与旧 NVIDIA 显卡稀疏注意力支持 (comfyanonymous/ComfyUI 发布 v0.49.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — GitHub Releases · score 83/100
+3. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) — Hacker News · score 64/100
+4. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — Hacker News · score 60/100
+5. [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — Hacker News · score 59/100
+6. [langchain-ai/langgraph 发布 checkpointconformance==0.0.3](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3) — GitHub Releases · score 65/100
+7. [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) — Google DeepMind · score 62/100
+8. [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) — Google DeepMind · score 62/100
+9. [When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/) — AWS Machine Learning · score 62/100
+10. [Harness engineering in practice: moving Deep Insight from development to production](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/) — AWS Machine Learning · score 62/100
 
 ## Trending Open Source Repositories
 
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7006 stars (+3769/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 16035 stars (+6465/7d): Autonomous Hacking Agent for Red Team
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 6646 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 2964 stars (+2045/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 213935 stars (+6279/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 41178 stars (+5927/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273021 stars (+3468/7d): The agent that grows with you
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323485 stars (+3557/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7023 stars (+3786/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 16390 stars (+6820/7d): Autonomous Hacking Agent for Red Team
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 8666 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 2986 stars (+2067/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 214044 stars (+6388/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 41311 stars (+6060/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273105 stars (+3552/7d): The agent that grows with you
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323562 stars (+3634/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 ## Recent Models
 

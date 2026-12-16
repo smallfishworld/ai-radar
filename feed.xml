@@ -6,7 +6,117 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 00:37:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:56:08 GMT</lastBuildDate>
+    <item>
+      <title>Visual Basic for the Web, in 2027</title>
+      <link>https://github.com/SafeScript/studio</link>
+      <guid isPermaLink="false">119f35c048c3aa9f</guid>
+      <pubDate>Wed, 16 Dec 2026 03:53:14 GMT</pubDate>
+      <category>chip</category>
+      <description>Show HN: Visual Basic for the Web, in 2027（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>I vibesweighted an AI with GPT-6.3 Astra</title>
+      <link>https://github.com/MatteoRaso/Vibesweighting/tree/master</link>
+      <guid isPermaLink="false">6ed370f839c7f225</guid>
+      <pubDate>Wed, 16 Dec 2026 03:44:03 GMT</pubDate>
+      <category>chip</category>
+      <description>Rather than train an AI in the conventional way, I had Astra manually modify the model&apos;s weights, run the model, and then use the score of the model to readjust the weights.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Meta brings Muse to India after forcing Instinct off WhatsApp</title>
+      <link>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</link>
+      <guid isPermaLink="false">bdbf3bef21229869</guid>
+      <pubDate>Wed, 16 Dec 2026 03:42:00 GMT</pubDate>
+      <category>app</category>
+      <description>Muse app will be available only on iOS in India at launch
+
+来源：TechCrunch AI · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>AI attack tools are making margin calls on tech debt</title>
+      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
+      <guid isPermaLink="false">8d286c5d2a39445b</guid>
+      <pubDate>Wed, 16 Dec 2026 03:26:39 GMT</pubDate>
+      <category>app</category>
+      <description>AI attack tools are making margin calls on tech debt
+
+来源：Hacker News · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Ballistik – multiplayer football with ball physics, in the browser</title>
+      <link>https://ballistik.io/</link>
+      <guid isPermaLink="false">089f8c89df8f8fdf</guid>
+      <pubDate>Wed, 16 Dec 2026 02:45:13 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Ballistik – multiplayer football with ball physics, in the browser（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>On-demand secret scanning expands to VS Code Chat</title>
+      <link>https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/</link>
+      <guid isPermaLink="false">8d580650b007512c</guid>
+      <pubDate>Wed, 16 Dec 2026 02:12:13 GMT</pubDate>
+      <category>coding</category>
+      <description>On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations.
+
+来源：GitHub Changelog · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Way faster lossless compression with LLMs</title>
+      <link>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/</link>
+      <guid isPermaLink="false">467051d5f6b263c4</guid>
+      <pubDate>Wed, 16 Dec 2026 01:42:12 GMT</pubDate>
+      <category>llm</category>
+      <description>Way faster lossless compression with LLMs
+
+来源：Hacker News · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>A music box for your 2026 GitHub graph</title>
+      <link>https://github.burd.in/u/buburdin</link>
+      <guid isPermaLink="false">4375ecda90c0afa9</guid>
+      <pubDate>Wed, 16 Dec 2026 01:31:11 GMT</pubDate>
+      <category>oss</category>
+      <description>i literally woke up one day with an image of a GitHub contribution graph going through a hand-cranked music box.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out</title>
+      <link>https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/</link>
+      <guid isPermaLink="false">1cdae8f4375c6f59</guid>
+      <pubDate>Wed, 16 Dec 2026 01:02:34 GMT</pubDate>
+      <category>app</category>
+      <description>Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out
+
+来源：Hacker News · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>We call upon Congress to protect open source and open-weight A.I.</title>
+      <link>https://openintelligence.foundation/protect-open-models/</link>
+      <guid isPermaLink="false">8aae19edda240730</guid>
+      <pubDate>Wed, 16 Dec 2026 00:36:57 GMT</pubDate>
+      <category>oss</category>
+      <description>https://web.archive.org/web/20261216004833/https://openintel...
+
+来源：Hacker News · 重要度：64/100</description>
+    </item>
+    <item>
+      <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
+      <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
+      <guid isPermaLink="false">003613e8777db9b7</guid>
+      <pubDate>Tue, 15 Dec 2026 23:54:07 GMT</pubDate>
+      <category>coding</category>
+      <description>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back…
+
+来源：Simon Willison · 重要度：60/100</description>
+    </item>
     <item>
       <title>RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama</title>
       <link>https://github.com/Hash-7777/HashGentic-CLI</link>
@@ -78,6 +188,16 @@
 来源：Show HN · 重要度：51/100</description>
     </item>
     <item>
+      <title>datasette-agent-sandbox-sprites 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
+      <guid isPermaLink="false">b69a3a9d6ad24e4c</guid>
+      <pubDate>Tue, 15 Dec 2026 22:58:14 GMT</pubDate>
+      <category>coding</category>
+      <description>Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly&apos;s new Sprites 2.0 .
+
+来源：Simon Willison · 重要度：60/100</description>
+    </item>
+    <item>
       <title>Polydag is a compiler for high volume agentic workflows</title>
       <link>https://www.polydag.com/</link>
       <guid isPermaLink="false">4ba7d9b25d0361d2</guid>
@@ -86,6 +206,16 @@
       <description>Show HN: Polydag is a compiler for high volume agentic workflows（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>datasette-agent-sandbox 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</link>
+      <guid isPermaLink="false">9c20c375d21def37</guid>
+      <pubDate>Tue, 15 Dec 2026 22:50:58 GMT</pubDate>
+      <category>agent</category>
+      <description>Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette
+
+来源：Simon Willison · 重要度：59/100</description>
     </item>
     <item>
       <title>datasette-secrets 0.3a1</title>
@@ -274,136 +404,6 @@
       <pubDate>Tue, 15 Dec 2026 20:57:25 GMT</pubDate>
       <category>mcp</category>
       <description>Show HN: WP Careers, every WordPress job read each morning, with an MCP server（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Momentum – a training app run by a team of five AI coaches (MIT)</title>
-      <link>https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/health_and_fitness/momentum</link>
-      <guid isPermaLink="false">b7de10139f41cbb1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:56:14 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Momentum – a training app run by a team of five AI coaches (MIT)（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>GitHub Enterprise Server 3.23 is now generally available</title>
-      <link>https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/</link>
-      <guid isPermaLink="false">025f8b29dc50adf1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:55:08 GMT</pubDate>
-      <category>oss</category>
-      <description>GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform.
-
-来源：GitHub Changelog · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Open Scraping Benchmark – 20 scraping tools vs. 150 real sites, daily</title>
-      <link>https://proxier.com/benchmarks/open-scraping</link>
-      <guid isPermaLink="false">79cb34be30eb7e6f</guid>
-      <pubDate>Tue, 15 Dec 2026 20:54:00 GMT</pubDate>
-      <category>research</category>
-      <description>As someone that&apos;s been doing web scraping for years, I have an aresenal of tools that I constantly juggle, so I built this benchmark and live tester to make it easy to track what&apos;s performing best and test against specif…
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>A new kind of cyberattack is targeting coding agents</title>
-      <link>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</link>
-      <guid isPermaLink="false">14dc9c22096096ac</guid>
-      <pubDate>Tue, 15 Dec 2026 20:49:47 GMT</pubDate>
-      <category>coding</category>
-      <description>The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.
-
-来源：TechCrunch AI · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>CVS&apos;s Mandatory Prescription App Trains AI/sells ads based on your health info</title>
-      <link>https://www.health100.com/phr_privacy_policy</link>
-      <guid isPermaLink="false">dd4f3b58134abc36</guid>
-      <pubDate>Tue, 15 Dec 2026 20:48:44 GMT</pubDate>
-      <category>app</category>
-      <description>CVS&apos;s Mandatory Prescription App Trains AI/sells ads based on your health info
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/</link>
-      <guid isPermaLink="false">1696c52903aa5773</guid>
-      <pubDate>Tue, 15 Dec 2026 20:43:18 GMT</pubDate>
-      <category>agent</category>
-      <description>Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale.
-
-来源：AWS Machine Learning · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Will a cuter robot get physical AI into homes faster?</title>
-      <link>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</link>
-      <guid isPermaLink="false">5525b8f1937c569e</guid>
-      <pubDate>Tue, 15 Dec 2026 20:28:45 GMT</pubDate>
-      <category>business</category>
-      <description>Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Terno – a local email client for Mac, Windows and Linux</title>
-      <link>https://terno.app/</link>
-      <guid isPermaLink="false">12b9e292954b4970</guid>
-      <pubDate>Tue, 15 Dec 2026 20:20:17 GMT</pubDate>
-      <category>app</category>
-      <description>I have 15 email accounts 14 Gmail and 1 IMAP, I&apos;ve been just using whatever, lately apple mail because it was just simple, I usually get around 90 emails each day, and each day I have to go thru them to find out that onl…
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Ocelot – Compiled programming language for modelling programs with FSP</title>
-      <link>https://github.com/ocelotlang/ocelot</link>
-      <guid isPermaLink="false">93ef2296d0fa9324</guid>
-      <pubDate>Tue, 15 Dec 2026 20:18:04 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Ocelot – Compiled programming language for modelling programs with FSP（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>anthropics/claude-code 发布 v2.1.348</title>
-      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.348</link>
-      <guid isPermaLink="false">31c5a99a1a50824d</guid>
-      <pubDate>Tue, 15 Dec 2026 20:07:02 GMT</pubDate>
-      <category>coding</category>
-      <description>What&apos;s changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+L…
-
-来源：GitHub Releases · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Anthropic rejects UK Parliament&apos;s second request for unredacted AI safety report</title>
-      <link>https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/</link>
-      <guid isPermaLink="false">e1941859964e0ead</guid>
-      <pubDate>Tue, 15 Dec 2026 19:56:35 GMT</pubDate>
-      <category>app</category>
-      <description>Anthropic has twice refused to give the UK Parliament an unredacted copy of METR&apos;s safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead.
-
-来源：The Decoder · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>AI agents are running into a busywork problem</title>
-      <link>https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/</link>
-      <guid isPermaLink="false">98c6b87180fc26fc</guid>
-      <pubDate>Tue, 15 Dec 2026 19:48:51 GMT</pubDate>
-      <category>agent</category>
-      <description>AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.
-
-来源：TechCrunch AI · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Hubnx Video – Free, open-source editor for talking videos with local AI</title>
-      <link>https://github.com/hubnx/video</link>
-      <guid isPermaLink="false">d8583ce4a8d75bda</guid>
-      <pubDate>Tue, 15 Dec 2026 19:41:30 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：51/100</description>
     </item>
