@@ -3,48 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-16T10:18:36.526Z
+- Updated: 2026-12-16T19:07:45.804Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-16)
+## Daily Insight (2026-12-17)
 
-一、桌面 Agent 正从问答转向实时执行。OpenAI Skydive 将语音或文字指令与 macOS 屏幕操作结合，首发覆盖特定 Pro 地区及全球 Business Premium，Windows 仍在计划中[2]；Gemini Agent 也以连续任务和个人助理作为入口[3]。两者都要求团队重新审视桌面权限、动作确认与用户接管。
+本期覆盖 308 条信号、21 个来源，主要分布在AI 应用与产品（99 条）、AI 编程（58 条）、AI 大模型（40 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「We call upon Congress to protect open source and open-weight A.I.」[1]。
 
-二、模型和编排层的行为会在不改业务代码时改变。DeepSeek 已将 deepseek-flash 指向 V4.1-Flash-1214，原有评测需要重跑[1]；LangChain 1.7.0 修复 PII 在流式输出及持久化前的脱敏，同时弃用部分 v3 事件钩子[5]。数据留存、历史检查点和第三方遥测仍需单独排查。
-
-三、Agent 投产的重点转向状态和人机协作。LangGraph 检查点及一致性测试包更新说明状态恢复仍是活跃工程领域[6][7]；技术团队应以实际任务的成功率、恢复行为、每次成功成本和风险动作拦截率衡量系统，而不是只看 token 单价或演示速度。
-
-Desktop agents are moving from answers to real-time actions: OpenAI's Skydive launches on macOS for specified Pro regions and Business Premium [2], while Gemini Agent also emphasizes continuous assistant workflows [3]. Permissions, confirmations and user takeover become operational requirements.
-
-Model and orchestration behavior can change without application code changes. DeepSeek's moving deepseek-flash alias now serves V4.1-Flash-1214 [1], while LangChain 1.7.0 fixes PII redaction before streaming or persistence and deprecates selected v3 hooks [5]. Audit historical checkpoints and external telemetry separately.
-
-Checkpoint and conformance releases show that state recovery remains an active engineering concern [6][7]. Measure task completion, recovery, cost per success and unsafe actions rather than relying on token price or demos alone.
+Covered 308 signals from 21 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "We call upon Congress to protect open source and open-weight A.I." [1].
 
 ## Top Signals
 
 1. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) — Hacker News · score 64/100
-2. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — Hacker News · score 60/100
-3. [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy) — Hacker News · score 59/100
-4. [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) — Google DeepMind · score 62/100
-5. [How Gemini 4 is helping scientists accelerate their research](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) — Google DeepMind · score 62/100
-6. [When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick](https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/) — AWS Machine Learning · score 62/100
-7. [Harness engineering in practice: moving Deep Insight from development to production](https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/) — AWS Machine Learning · score 62/100
-8. [Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 62/100
-9. [langchain-ai/langgraph 发布 cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) — GitHub Releases · score 63/100
-10. [n8n-io/n8n 发布 n8n@3.6.5](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5) — GitHub Releases · score 61/100
+2. [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — Hacker News · score 60/100
+3. [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — Hacker News · score 60/100
+4. [Hugging Face 趋势模型 · 2026-12-16](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+5. [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — OpenAI Blog · score 66/100
+6. [langchain-ai/langgraph 发布 1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — GitHub Releases · score 65/100
+7. [anthropics/claude-code 发布 v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349) — GitHub Releases · score 65/100
+8. [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) — Google DeepMind · score 63/100
+9. [Estimating LLM Serving Latency Near and Beyond the Training Data](https://arxiv.org/abs/2612.25078v1) — arXiv · score 65/100
+10. [Lyria 4: Evolving music generation into co-production](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) — Google DeepMind · score 62/100
 
 ## Trending Open Source Repositories
 
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7068 stars (+3831/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 12259 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 17049 stars (+7479/7d): Autonomous Hacking Agent for Red Team
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 3017 stars (+2098/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 214286 stars (+6630/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 41521 stars (+6270/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273325 stars (+3772/7d): The agent that grows with you
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323696 stars (+3768/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7140 stars (+3903/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 16960 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 17608 stars (+7586/7d): Autonomous Hacking Agent for Red Team
+- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 3034 stars (+2115/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 41521 stars (+5884/7d): Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a…
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 214574 stars (+6375/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273480 stars (+3626/7d): The agent that grows with you
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323865 stars (+3312/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 ## Recent Models
 
