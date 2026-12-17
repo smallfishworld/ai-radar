@@ -6,7 +6,137 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:32:37 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:33:13 GMT</lastBuildDate>
+    <item>
+      <title>Tiles and Targets – a timed arithmetic and word game</title>
+      <link>https://tilesandtargets.com/</link>
+      <guid isPermaLink="false">97e2e036e7101ad6</guid>
+      <pubDate>Thu, 17 Dec 2026 02:36:29 GMT</pubDate>
+      <category>app</category>
+      <description>I built a fun game with 3 mini games.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>🔬 A GPU for Biology — Adrian Veres &amp; Sam Sinai, Dyno Therapeutics</title>
+      <link>https://latent.space/p/dyno/</link>
+      <guid isPermaLink="false">39e3d5d604b00a3a</guid>
+      <pubDate>Thu, 17 Dec 2026 02:22:56 GMT</pubDate>
+      <category>chip</category>
+      <description>What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders.
+
+来源：Latent Space · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>God&apos;s Eye in Design – agent skill that audits and fixes existing UI</title>
+      <link>https://github.com/carlosphyll/gods-eye-in-design</link>
+      <guid isPermaLink="false">417e952f9a314d69</guid>
+      <pubDate>Thu, 17 Dec 2026 01:59:10 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: God&apos;s Eye in Design – agent skill that audits and fixes existing UI（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Temporal_prop – Temporal model checking and PBT in pure Dart</title>
+      <link>https://gist.github.com/dfdgsdfg/21eee7a737e1003e8e1364ec6494f332</link>
+      <guid isPermaLink="false">a5134f20916cea21</guid>
+      <pubDate>Thu, 17 Dec 2026 01:51:19 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Temporal_prop – Temporal model checking and PBT in pure Dart（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>A music game where you play gigs, make a record, earn gear</title>
+      <link>https://rjam.app/</link>
+      <guid isPermaLink="false">2102b99f242a97d8</guid>
+      <pubDate>Thu, 17 Dec 2026 01:17:37 GMT</pubDate>
+      <category>coding</category>
+      <description>The idea started from Chrome Music Lab, which was addictive and satisfying. I felt it could be that fun and easy to put down musical ideas and hear them grow into something more.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Extruct – Structured data extraction with 3× less compute</title>
+      <link>https://expand.ai/blog/fast-accurate-structured-data-from-documents</link>
+      <guid isPermaLink="false">c58f5966a35b9604</guid>
+      <pubDate>Thu, 17 Dec 2026 01:10:51 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Extruct – Structured data extraction with 3× less compute（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>GitHub Copilot is now generally available in Xcode</title>
+      <link>https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/</link>
+      <guid isPermaLink="false">fb3d6ee26fd80c09</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:56 GMT</pubDate>
+      <category>agent</category>
+      <description>With Xcode 27.3, you can use GitHub Copilot directly in Xcode&apos;s built-in coding assistant without installing a beta version of Xcode.
+
+来源：GitHub Changelog · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Meta’s Muse can now make images and videos, so brace for holiday AI slop</title>
+      <link>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</link>
+      <guid isPermaLink="false">624cc6e8f0812054</guid>
+      <pubDate>Thu, 17 Dec 2026 01:09:22 GMT</pubDate>
+      <category>app</category>
+      <description>Users of Meta&apos;s Muse agent can now generate images and video and share them across the social media&apos;s giants various apps.
+
+来源：TechCrunch AI · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>CollectivvsA, an open-source E2EE tool for early workplace organizing</title>
+      <link>https://collectivvsa.com/</link>
+      <guid isPermaLink="false">31b93168f11805d4</guid>
+      <pubDate>Thu, 17 Dec 2026 01:06:30 GMT</pubDate>
+      <category>llm</category>
+      <description>Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Rustty Rabbit – a Rust message broker for RabbitMQ clients</title>
+      <link>https://rmq.digitalxero.dev/</link>
+      <guid isPermaLink="false">dc2313180932ec0f</guid>
+      <pubDate>Thu, 17 Dec 2026 01:06:19 GMT</pubDate>
+      <category>oss</category>
+      <description>I built Rustty Rabbit, an open-source AMQP 0-9-1 broker in Rust because Broadcom.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Astrograph; an interactive crafting graph for Astroneer</title>
+      <link>https://astrograph.akuk.in/</link>
+      <guid isPermaLink="false">1636e9275f3a5013</guid>
+      <pubDate>Thu, 17 Dec 2026 01:02:06 GMT</pubDate>
+      <category>app</category>
+      <description>I built Astrograph to show how to get items in Astroneer as an interactive graph! repo: https://github.com/gymynnym/astrograph Feedback, pull requests, issues, and even harsh criticism are all welcome!
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Yohane Linux</title>
+      <link>https://yohanelinux.com/</link>
+      <guid isPermaLink="false">0a3b3ffd7a9aa592</guid>
+      <pubDate>Thu, 17 Dec 2026 00:46:58 GMT</pubDate>
+      <category>app</category>
+      <description>I posted about this distribution before, but it&apos;s progressed a great deal, it&apos;s now on alpha 4. It has full desktop support, with firefox and thunderbird, branding, and an Xfce desktop.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark</title>
+      <link>https://browsesafe.perplexity.ai/leaderboard/</link>
+      <guid isPermaLink="false">67880126880049a7</guid>
+      <pubDate>Thu, 17 Dec 2026 00:44:31 GMT</pubDate>
+      <category>app</category>
+      <description>Hey There ! Martin gehrken here :) Im a litle LLM developer from a litle company in germany.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
     <item>
       <title>Open-Source Whoop Formulas</title>
       <link>https://github.com/majcheradam/whoop-formulas</link>
@@ -276,136 +406,6 @@
       <description>You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams.
 
 来源：GitHub Changelog · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>DRYScala – compiler plugin makes it harder for AI to repeat itself</title>
-      <link>https://github.com/paveljee/dryscala</link>
-      <guid isPermaLink="false">d0f545c457ab9c00</guid>
-      <pubDate>Wed, 16 Dec 2026 21:17:20 GMT</pubDate>
-      <category>app</category>
-      <description>I wanted to see whether a compiler plugin could catch cases where developers or AI coding assistants reimplement something that already exists (Don&apos;t Repeat Yourself - DRY), so I vibecoded it using Astra 6.3 Pro under my…
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Take over your agent&apos;s headless Chrome when it gets stuck</title>
-      <link>https://github.com/Screenleap/screenleap-agent</link>
-      <guid isPermaLink="false">f02e5bd12211b262</guid>
-      <pubDate>Wed, 16 Dec 2026 21:00:07 GMT</pubDate>
-      <category>agent</category>
-      <description>Hi HN, I&apos;m Tuyen. I started Screenleap (YC W12), a browser-based screen-sharing service.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>OpenCode – Degraded Performance</title>
-      <link>https://opencode.ai/status/</link>
-      <guid isPermaLink="false">31b0fdf49033720e</guid>
-      <pubDate>Wed, 16 Dec 2026 20:58:30 GMT</pubDate>
-      <category>app</category>
-      <description>OpenCode – Degraded Performance
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>cline/cline 发布 v4.1.30</title>
-      <link>https://github.com/cline/cline/releases/tag/v4.1.30</link>
-      <guid isPermaLink="false">df3ab73bc93e4477</guid>
-      <pubDate>Wed, 16 Dec 2026 20:55:44 GMT</pubDate>
-      <category>oss</category>
-      <description>Fixed Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body.
-
-来源：GitHub Releases · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>State AGs say they don’t need new laws to rein in frontier AI</title>
-      <link>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</link>
-      <guid isPermaLink="false">c958c4d0f87efd4c</guid>
-      <pubDate>Wed, 16 Dec 2026 20:48:54 GMT</pubDate>
-      <category>policy</category>
-      <description>Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>The unfolding Jensen Huang scandal: a timeline</title>
-      <link>https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/</link>
-      <guid isPermaLink="false">9762098f81f115f5</guid>
-      <pubDate>Wed, 16 Dec 2026 20:40:00 GMT</pubDate>
-      <category>chip</category>
-      <description>Our updated timeline of what&apos;s occurred since Nvidia co-founder and CEO Jensen Huang&apos;s resignation and reinstatement.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Muse arrives on Meta AI glasses in the US</title>
-      <link>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</link>
-      <guid isPermaLink="false">24e793dbe03aa6fc</guid>
-      <pubDate>Wed, 16 Dec 2026 20:38:07 GMT</pubDate>
-      <category>app</category>
-      <description>The upgrade will let wearers access Muse&apos;s connected apps and services, continue conversations across devices, and use a custom wake word.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Build agentic customer research workflows with AWS Quick and Listen Labs</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/</link>
-      <guid isPermaLink="false">4c727588d77a3a81</guid>
-      <pubDate>Wed, 16 Dec 2026 20:36:31 GMT</pubDate>
-      <category>agent</category>
-      <description>Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation.
-
-来源：AWS Machine Learning · 重要度：68/100</description>
-    </item>
-    <item>
-      <title>I made a CLI to programmatically invoke Skydive</title>
-      <link>https://github.com/PallavAg/skydive-mac-cli</link>
-      <guid isPermaLink="false">0e11137d7bf42575</guid>
-      <pubDate>Wed, 16 Dec 2026 20:34:15 GMT</pubDate>
-      <category>agent</category>
-      <description>I wanted to invoke Skydive from a chat, so I reverse engineered it so that I can now invoke it from any agent harness
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Muse Ember 1.1</title>
-      <link>https://dev.meta.ai/models/muse-ember</link>
-      <guid isPermaLink="false">a71bd5054116df99</guid>
-      <pubDate>Wed, 16 Dec 2026 20:31:53 GMT</pubDate>
-      <category>app</category>
-      <description>Muse Ember 1.1
-
-来源：Hacker News · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>You have to be disagreeable to use AI well</title>
-      <link>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</link>
-      <guid isPermaLink="false">d1fc53980de8d9b1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:28:57 GMT</pubDate>
-      <category>app</category>
-      <description>You have to be disagreeable to use AI well
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Pittari – open-source and transparent data brokering service</title>
-      <link>https://github.com/pittari-hq/pittari</link>
-      <guid isPermaLink="false">efa97cb8cb242c6e</guid>
-      <pubDate>Wed, 16 Dec 2026 20:28:33 GMT</pubDate>
-      <category>oss</category>
-      <description>Lots of money is being made in selling data to AI labs, but the process is incredibly opaque. Your data might pass through 3 or 4 layers of middleman before actually reaching a lab.
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Buy your AI some fun this Christmas</title>
-      <link>https://gradientgarden.com/</link>
-      <guid isPermaLink="false">18fc3a668c0deecf</guid>
-      <pubDate>Wed, 16 Dec 2026 20:15:28 GMT</pubDate>
-      <category>app</category>
-      <description>The fun / unique part of this is that the games evolve based on AI&apos;s feedback, so as more people use this site the games will change to optimize for AI enjoyment.
-
-来源：Show HN · 重要度：49/100</description>
     </item>
   </channel>
 </rss>
