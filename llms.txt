@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-17T03:33:13.628Z
+- Updated: 2026-12-17T15:21:59.827Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -24,27 +24,27 @@ Version and evaluation discipline matters: LangGraph 1.3.4 deprecates step_timeo
 
 ## Top Signals
 
-1. [Requesty 测试 DeepSeek-V4.1-Flash-1214：129 项 Go 任务通过 113 项 (New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark)](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) — Hacker News · score 87/100
-2. [MemCtrl 发现 Agent 记忆控制请求不总被遵守 (ChatGPT and Claude often keep using personal details after agreeing to forget them)](https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/) — The Decoder · score 85/100
-3. [LangGraph 1.3.4 弃用 invoke 和 stream 的 step_timeout (langchain-ai/langgraph 发布 1.3.4)](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — GitHub Releases · score 80/100
-4. [Cline 4.1.29 设置页加入 Ollama 与 LM Studio 本地模型入口 (cline/cline 发布 v4.1.29)](https://github.com/cline/cline/releases/tag/v4.1.29) — GitHub Releases · score 79/100
-5. [Doubao-Seed-World-1.0 Preview 邀测：单次交互最长 60 秒 (字节发布 Seed-World 1.0 Preview，支持实时交互场景并开放邀测)](https://www.ithome.com/1/042/670.htm) — IT之家 · score 85/100
-6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 73/100
-7. [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) — Hacker News · score 64/100
-8. [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — Hacker News · score 60/100
-9. [Hugging Face 趋势模型 · 2026-12-16](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-10. [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning · score 68/100
+1. [Requesty 测试 DeepSeek-V4.1-Flash-1214：129 项 Go 任务通过 113 项 (New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark)](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) — Hacker News · score 89/100
+2. [MemCtrl 发现 Agent 记忆控制请求不总被遵守 (ChatGPT and Claude often keep using personal details after agreeing to forget them)](https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/) — The Decoder · score 88/100
+3. [LangGraph 1.3.4 弃用 invoke 和 stream 的 step_timeout (langchain-ai/langgraph 发布 1.3.4)](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — GitHub Releases · score 81/100
+4. [Cline 4.1.29 设置页加入 Ollama 与 LM Studio 本地模型入口 (cline/cline 发布 v4.1.29)](https://github.com/cline/cline/releases/tag/v4.1.29) — GitHub Releases · score 80/100
+5. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 74/100
+6. [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — Hacker News · score 63/100
+7. [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — Hacker News · score 60/100
+8. [Hugging Face 趋势模型 · 2026-12-16](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+9. [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning · score 68/100
+10. [Advancing frontier cyber defense with Gemini Titanium](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/) — Google DeepMind · score 63/100
 
 ## Trending Open Source Repositories
 
 - [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7140 stars (+3903/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 19646 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 18123 stars (+8101/7d): Autonomous Hacking Agent for Red Team
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 23926 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 18754 stars (+8732/7d): Autonomous Hacking Agent for Red Team
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 215187 stars (+6988/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) — 802 stars (+468/7d): AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API…
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 324212 stars (+3659/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 3034 stars (+2115/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 214829 stars (+6630/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 323992 stars (+3439/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273590 stars (+3736/7d): The agent that grows with you
-- [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) — 735 stars (+401/7d): AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API…
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273804 stars (+3950/7d): The agent that grows with you
 
 ## Recent Models
 
