@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-18T00:29:43.445Z
+- Updated: 2026-12-18T02:44:42.096Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-18)
 
-本期覆盖 267 条信号、21 个来源，主要分布在AI 应用与产品（103 条）、AI 编程（39 条）、AI 大模型（38 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理」[1]。
+本期覆盖 266 条信号、20 个来源，主要分布在AI 应用与产品（98 条）、AI 编程（44 条）、AI 大模型（34 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理」[1]。
 
-Covered 267 signals from 21 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations" [1].
+Covered 266 signals from 20 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations" [1].
 
 ## Top Signals
 
-1. [Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理 (Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations)](https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/) — The Decoder · score 81/100
-2. [Gemini Titanium 面向获审核机构的网络防御与安全研究 (Google launches Titanium, its first dedicated frontier cyber model)](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) — TechCrunch AI · score 78/100
-3. [MOSAIC 测试机器人先观察后接任务时的历史检索能力 (MOSAIC: Benchmarking Late-Bound Robotic Manipulation)](https://arxiv.org/abs/2612.27226v1) — arXiv · score 72/100
-4. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News · score 61/100
-5. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — Hacker News · score 60/100
-6. [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — Hacker News · score 63/100
-7. [Hugging Face 趋势模型 · 2026-12-16](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-8. [langchain-ai/langchain 发布 langchain-openai==1.8.11](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11) — GitHub Releases · score 69/100
-9. [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) — AWS Machine Learning · score 68/100
-10. [openai/codex 发布 rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) — GitHub Releases · score 65/100
+1. [Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理 (Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations)](https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/) — The Decoder · score 88/100
+2. [Gemini Titanium 面向获审核机构的网络防御与安全研究 (Google launches Titanium, its first dedicated frontier cyber model)](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) — TechCrunch AI · score 86/100
+3. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News · score 61/100
+4. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — Hacker News · score 60/100
+5. [Claude Conjectures](https://www.anthropic.com/conjectures) — Hacker News · score 60/100
+6. [langchain-ai/langchain 发布 langchain-openai==1.8.11](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11) — GitHub Releases · score 69/100
+7. [openai/codex 发布 rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) — GitHub Releases · score 65/100
+8. [google-gemini/gemini-cli 发布 v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) — GitHub Releases · score 64/100
+9. [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) — Simon Willison · score 61/100
+10. [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) — Hugging Face · score 60/100
 
 ## Trending Open Source Repositories
 
-- [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) — 7140 stars (+3903/7d): Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 19169 stars (+9147/7d): Autonomous Hacking Agent for Red Team
-- [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) — 802 stars (+468/7d): AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code API relay · AI API…
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 25825 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1062 stars (+600/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 215415 stars (+6564/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — 3034 stars (+2115/7d): Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 324375 stars (+3271/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 19263 stars (+9241/7d): Autonomous Hacking Agent for Red Team
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 26363 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1076 stars (+614/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 215483 stars (+6632/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 324405 stars (+3301/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 273961 stars (+3410/7d): The agent that grows with you
+- [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) — 821 stars (+302/7d): Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 221445 stars (+2182/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 

@@ -6,7 +6,127 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:29:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:44:42 GMT</lastBuildDate>
+    <item>
+      <title>AI Code Review – open-source PR reviewer where a verifier argues back</title>
+      <link>https://hemanth1999k.github.io/ai-code-review/</link>
+      <guid isPermaLink="false">539976a047425c0f</guid>
+      <pubDate>Fri, 18 Dec 2026 02:37:38 GMT</pubDate>
+      <category>oss</category>
+      <description>A self-hosted PR reviewer for GitHub and Bitbucket.
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Cateno – A minimal chain-reaction puzzle inspired by 2048 and Threes</title>
+      <link>https://playcateno.com/</link>
+      <guid isPermaLink="false">b1d203fac262b960</guid>
+      <pubDate>Fri, 18 Dec 2026 02:15:39 GMT</pubDate>
+      <category>app</category>
+      <description>Hey guys, I made this minimal game recently and its been a hit with my friends so I wanted to share it. Just a heads up that it is quite challenging. The goal of the game is to place tiles and clear the full board.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</link>
+      <guid isPermaLink="false">51ece29d8d93b458</guid>
+      <pubDate>Fri, 18 Dec 2026 02:01:55 GMT</pubDate>
+      <category>app</category>
+      <description>To power Meta&apos;s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.
+
+来源：The Verge AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>VibeDrop – show of your vibe coded app or tools</title>
+      <link>https://vibedrop.01a.in/</link>
+      <guid isPermaLink="false">5865dbb31d329c60</guid>
+      <pubDate>Fri, 18 Dec 2026 01:38:29 GMT</pubDate>
+      <category>app</category>
+      <description>Share your AI-built web apps, games, and weekend tools. Vote on the wildest builds, swap prompting notes, and rate the top pros &amp; cons.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
+      <link>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</link>
+      <guid isPermaLink="false">1fd9096066a5613b</guid>
+      <pubDate>Fri, 18 Dec 2026 01:32:25 GMT</pubDate>
+      <category>app</category>
+      <description>After a bumpy year, Murati&apos;s Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+
+来源：TechCrunch AI · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Postgres –&gt; SQLite sync for local-first apps</title>
+      <link>https://github.com/eddiew/warpsync</link>
+      <guid isPermaLink="false">363e76dfc19b9823</guid>
+      <pubDate>Fri, 18 Dec 2026 01:14:31 GMT</pubDate>
+      <category>app</category>
+      <description>I built WarpSync, a sync engine for local-first apps. It does reactive updates in ~3ms and local queries in &lt;100µs! Written &amp; optimized by AI.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Client-side MCP (mcp.json) validator and .env secret masker (no upload)</title>
+      <link>https://www.freetoolwise.com/tools/mcp-config-validator</link>
+      <guid isPermaLink="false">6a06f08f94a2a48b</guid>
+      <pubDate>Fri, 18 Dec 2026 01:14:25 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Client-side MCP (mcp.json) validator and .env secret masker (no upload)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
+      <link>https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/</link>
+      <guid isPermaLink="false">7496165dde4f4fbb</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:00 GMT</pubDate>
+      <category>coding</category>
+      <description>Copperhead&apos;s fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+
+来源：TechCrunch AI · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Corrected VS Code agent counts in Copilot usage metrics</title>
+      <link>https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/</link>
+      <guid isPermaLink="false">9f28c0960a3d9299</guid>
+      <pubDate>Fri, 18 Dec 2026 00:58:37 GMT</pubDate>
+      <category>coding</category>
+      <description>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers&apos; actual Copilot usage hasn&apos;t changed. Only how it&apos;s counted has.
+
+来源：GitHub Changelog · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Tuik Brain – Self-hosted multimodal second brain</title>
+      <link>https://github.com/Tuik-AI/tuikbrain</link>
+      <guid isPermaLink="false">562436cf339f3e96</guid>
+      <pubDate>Fri, 18 Dec 2026 00:50:09 GMT</pubDate>
+      <category>multimodal</category>
+      <description>Show HN: Tuik Brain – Self-hosted multimodal second brain（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>GitHub Copilot app versions now available in the usage metrics API</title>
+      <link>https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/</link>
+      <guid isPermaLink="false">7538f074915f7a45</guid>
+      <pubDate>Fri, 18 Dec 2026 00:46:43 GMT</pubDate>
+      <category>coding</category>
+      <description>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.
+
+来源：GitHub Changelog · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>A zoomable map of 6,291 music genres, built on Every Noise at Once data</title>
+      <link>https://skyofsound.com/</link>
+      <guid isPermaLink="false">b474ef932d3cb0b7</guid>
+      <pubDate>Fri, 18 Dec 2026 00:42:13 GMT</pubDate>
+      <category>app</category>
+      <description>I&apos;ve always found it pretty fascinating how we&apos;ve come to associate certain genres with certain sounds, like shoegaze clearly overlaps with dream pop but there&apos;s still a distinct sound to each of them.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
     <item>
       <title>Quoting Gilad Edelman</title>
       <link>https://simonwillison.net/2026/Dec/18/gilad-edelman/</link>
@@ -286,126 +406,6 @@
       <description>What&apos;s Changed fix(patch): cherry pick 34a994f to release/v0.74.0 pr 30864 to patch version v0.74.0 and create version 0.74.1 by @gemini cli robot in https://github.com/google gemini/gemini cli/pull/30908 Full Changelog…
 
 来源：GitHub Releases · 重要度：64/100</description>
-    </item>
-    <item>
-      <title>Smol Studio: Docker Desktop, using only a third of the memory</title>
-      <link>https://github.com/smol-machines/smol-studio</link>
-      <guid isPermaLink="false">1558487e20e4dfd3</guid>
-      <pubDate>Thu, 17 Dec 2026 20:45:16 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Smol Studio: Docker Desktop, using only a third of the memory（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Humanoit – Open-source 3D character editor in the browser</title>
-      <link>https://github.com/azakhary/humanoit</link>
-      <guid isPermaLink="false">a03c2ecac302ad8b</guid>
-      <pubDate>Thu, 17 Dec 2026 20:44:34 GMT</pubDate>
-      <category>coding</category>
-      <description>Video: https://youtu.be/QbsPAXk_zOc
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Lifefetch, a Rust fetch CLI for hardware era and local LLM fit</title>
-      <link>https://github.com/bhanuprassad/lifefetch</link>
-      <guid isPermaLink="false">8cdf0bd26c66ce86</guid>
-      <pubDate>Thu, 17 Dec 2026 20:43:28 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Turf – a new OpenTofu-based engine, MCP-native</title>
-      <link>https://turf.build/get-started/</link>
-      <guid isPermaLink="false">65897af856299d7d</guid>
-      <pubDate>Thu, 17 Dec 2026 20:38:08 GMT</pubDate>
-      <category>agent</category>
-      <description>Hi, let me introduce Turf, a new IaC tool derived from OpenTofu and designed to power autonomous infrastructure agents.
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>CloudDisk –Stream Google Drive, Dropbox and WebDAV into Finder on macOS</title>
-      <link>https://getclouddisk.com/</link>
-      <guid isPermaLink="false">5e882f89b8d5b703</guid>
-      <pubDate>Thu, 17 Dec 2026 20:30:13 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: CloudDisk –Stream Google Drive, Dropbox and WebDAV into Finder on macOS（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>SedimentDB – A document database for browser 991x faster than IndexedDB</title>
-      <link>https://github.com/Linefold/sedimentdb</link>
-      <guid isPermaLink="false">52596b41bb923c02</guid>
-      <pubDate>Thu, 17 Dec 2026 20:21:47 GMT</pubDate>
-      <category>oss</category>
-      <description>we open sourced sedimentdb, the database we built for our sync engine - a filtered count over 100k docs in the browser takes 0.09 ms sedimentdb (ours): 0.09 ms IndexedDB: 89 ms Dexie: 86 ms Check us out at https://github…
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Got 2026 budget left? Burn it</title>
-      <link>https://www.budgetbonfire.com/</link>
-      <guid isPermaLink="false">8cf9f1d1bb03b99f</guid>
-      <pubDate>Thu, 17 Dec 2026 20:19:53 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Got 2026 budget left? Burn it（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Rerun checks and manage reviews from pull request Overview</title>
-      <link>https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/</link>
-      <guid isPermaLink="false">5cbf090b9c647983</guid>
-      <pubDate>Thu, 17 Dec 2026 20:17:50 GMT</pubDate>
-      <category>oss</category>
-      <description>You can now rerun failed checks and manage reviews more easily from the new pull request Overview page. The post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog .
-
-来源：GitHub Changelog · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Claude&apos;s new Quick Write feature lets you dictate into almost any desktop app</title>
-      <link>https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/</link>
-      <guid isPermaLink="false">f6b630bb46eb110e</guid>
-      <pubDate>Thu, 17 Dec 2026 20:02:05 GMT</pubDate>
-      <category>app</category>
-      <description>Anthropic has added &quot;Quick Write&quot; to Claude&apos;s desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say.
-
-来源：The Decoder · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Do weather forecast hit? How compute changed landscape</title>
-      <link>https://gateweather.com/compare/</link>
-      <guid isPermaLink="false">9f8bcbbafe948a7a</guid>
-      <pubDate>Thu, 17 Dec 2026 19:56:51 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Do weather forecast hit? How compute changed landscape（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China</title>
-      <link>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</link>
-      <guid isPermaLink="false">25955f3191810eee</guid>
-      <pubDate>Thu, 17 Dec 2026 19:55:41 GMT</pubDate>
-      <category>chip</category>
-      <description>Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
-
-来源：TechCrunch AI · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Mythra – Open-Source AI Production Studio Demo</title>
-      <link>https://demo.mythra.tech/login</link>
-      <guid isPermaLink="false">728f70c4bdb60173</guid>
-      <pubDate>Thu, 17 Dec 2026 19:55:27 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Mythra – Open-Source AI Production Studio Demo（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：55/100</description>
     </item>
   </channel>
 </rss>
