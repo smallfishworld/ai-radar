@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-18T15:18:48.396Z
+- Updated: 2026-12-19T00:31:01.912Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-18)
+## Daily Insight (2026-12-19)
 
-本期覆盖 291 条信号、21 个来源，主要分布在AI 应用与产品（103 条）、AI 编程（43 条）、AI 大模型（34 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理」[1]。
+本期覆盖 263 条信号、20 个来源，主要分布在AI 应用与产品（89 条）、AI 编程（42 条）、AI Agent（34 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露」[1]。
 
-Covered 291 signals from 21 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations" [1].
+Covered 263 signals from 20 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "modelcontextprotocol/servers 发布 v2.9.0" [1].
 
 ## Top Signals
 
-1. [Gemini Live Duplex 1 全双工监听、观看与说话，Live 1 面向多语言语音代理 (Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations)](https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/) — The Decoder · score 91/100
-2. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News · score 61/100
-3. [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — Hacker News · score 60/100
-4. [Claude Conjectures](https://www.anthropic.com/conjectures) — Hacker News · score 60/100
-5. [langchain-ai/langchain 发布 langchain-openai==1.8.11](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11) — GitHub Releases · score 69/100
-6. [ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments](https://huggingface.co/papers/2612.28817) — Hugging Face Daily Papers · score 63/100
-7. [openai/codex 发布 rust-v0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) — GitHub Releases · score 65/100
-8. [langchain-ai/langchain 发布 langchain-fireworks==1.8.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2) — GitHub Releases · score 65/100
-9. [Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more](https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/) — The Decoder · score 63/100
-10. [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) — Hugging Face · score 60/100
+1. [MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露 (modelcontextprotocol/servers 发布 v2.9.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) — GitHub Releases · score 84/100
+2. [Qwen4 的 Pi Harness LoRA 覆盖三档推理并减少输出 (The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level)](https://huggingface.co/blog/qwen4-harness-adapters) — Hugging Face · score 80/100
+3. [研究：Agent 并发尖峰可能导致 vLLM 与 SGLang 前缀缓存持续抖动 (Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving)](https://arxiv.org/abs/2612.29390v1) — arXiv · score 79/100
+4. [Claude Conjectures 开放生物学候选假设目录并计划最高一亿美元资助 ([AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads)](https://latent.space/p/ainews-claude-conjectures/) — Latent Space · score 75/100
+5. [Hermes Mobile 登陆手机：自托管连接与云订阅分离 (Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more)](https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/) — The Decoder · score 71/100
+6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 70/100
+7. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News · score 61/100
+8. [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — Hacker News · score 60/100
+9. [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — Hacker News · score 60/100
+10. [107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) — Show HN · score 59/100
 
 ## Trending Open Source Repositories
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 29253 stars: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1153 stars (+691/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 30627 stars (+26537/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 19263 stars (+9241/7d): Autonomous Hacking Agent for Red Team
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 215841 stars (+6990/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 324609 stars (+3505/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274151 stars (+3600/7d): The agent that grows with you
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 352046 stars (+4057/7d): Skills for Real Engineers. Straight from my .agents directory.
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1182 stars (+720/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) — 1112 stars (+554/7d): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 221630 stars (+2367/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) — 837 stars (+318/7d): Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216025 stars (+6067/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274269 stars (+3428/7d): The agent that grows with you
 
 ## Recent Models
 
