@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-19T00:31:01.912Z
+- Updated: 2026-12-19T02:39:40.112Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-19)
 
-本期覆盖 263 条信号、20 个来源，主要分布在AI 应用与产品（89 条）、AI 编程（42 条）、AI Agent（34 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露」[1]。
+本期覆盖 217 条信号、18 个来源，主要分布在AI 应用与产品（80 条）、AI 编程（34 条）、AI Agent（29 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露」[1]。
 
-Covered 263 signals from 20 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "modelcontextprotocol/servers 发布 v2.9.0" [1].
+Covered 217 signals from 18 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "modelcontextprotocol/servers 发布 v2.9.0" [1].
 
 ## Top Signals
 
-1. [MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露 (modelcontextprotocol/servers 发布 v2.9.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) — GitHub Releases · score 84/100
-2. [Qwen4 的 Pi Harness LoRA 覆盖三档推理并减少输出 (The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level)](https://huggingface.co/blog/qwen4-harness-adapters) — Hugging Face · score 80/100
-3. [研究：Agent 并发尖峰可能导致 vLLM 与 SGLang 前缀缓存持续抖动 (Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving)](https://arxiv.org/abs/2612.29390v1) — arXiv · score 79/100
-4. [Claude Conjectures 开放生物学候选假设目录并计划最高一亿美元资助 ([AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads)](https://latent.space/p/ainews-claude-conjectures/) — Latent Space · score 75/100
-5. [Hermes Mobile 登陆手机：自托管连接与云订阅分离 (Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more)](https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/) — The Decoder · score 71/100
-6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 70/100
-7. [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — Hacker News · score 61/100
-8. [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — Hacker News · score 60/100
-9. [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — Hacker News · score 60/100
+1. [MCP Servers v2.9.0 修复文件读取与 Git 远端信息泄露 (modelcontextprotocol/servers 发布 v2.9.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) — GitHub Releases · score 91/100
+2. [Qwen4 的 Pi Harness LoRA 覆盖三档推理并减少输出 (The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level)](https://huggingface.co/blog/qwen4-harness-adapters) — Hugging Face · score 88/100
+3. [Claude Conjectures 开放生物学候选假设目录并计划最高一亿美元资助 ([AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads)](https://latent.space/p/ainews-claude-conjectures/) — Latent Space · score 83/100
+4. [Hermes Mobile 登陆手机：自托管连接与云订阅分离 (Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more)](https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/) — The Decoder · score 74/100
+5. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 73/100
+6. [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — Hacker News · score 60/100
+7. [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — Hacker News · score 60/100
+8. [Hugging Face 趋势模型 · 2026-12-19](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+9. [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — Hacker News · score 62/100
 10. [107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) — Show HN · score 59/100
 
 ## Trending Open Source Repositories
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 30627 stars (+26537/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 19263 stars (+9241/7d): Autonomous Hacking Agent for Red Team
-- [mattpocock/skills](https://github.com/mattpocock/skills) — 352046 stars (+4057/7d): Skills for Real Engineers. Straight from my .agents directory.
-- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1182 stars (+720/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
-- [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) — 1112 stars (+554/7d): GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
-- [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) — 837 stars (+318/7d): Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216025 stars (+6067/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274269 stars (+3428/7d): The agent that grows with you
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 30888 stars (+26798/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 352112 stars (+4123/7d): Skills for Real Engineers. Straight from my .agents directory.
+- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1191 stars (+729/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216070 stars (+6112/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274294 stars (+3453/7d): The agent that grows with you
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 324736 stars (+3166/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 3377 stars: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 63741 stars: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 
 ## Recent Models
 

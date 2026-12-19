@@ -6,7 +6,47 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:31:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:39:40 GMT</lastBuildDate>
+    <item>
+      <title>Hugging Face 趋势模型 · 2026-12-19</title>
+      <link>https://huggingface.co/models?sort=trending</link>
+      <guid isPermaLink="false">e5dec029d37edeb1</guid>
+      <pubDate>Sat, 19 Dec 2026 02:39:41 GMT</pubDate>
+      <category>llm</category>
+      <description>2026-12-19 Hugging Face 趋势榜前 6 个模型：1. deepseek-ai/DeepSeek-V4.1-Flash-1214 · ♥ 3,845 · 90,338 次下载；2. mistralai/NemoChonk-Nano-95B-A7B-Preview · ♥ 1,488 · 6,081 次下载；3.
+
+来源：Hugging Face · 重要度：63/100</description>
+    </item>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="false">1e81f7a864f175c4</guid>
+      <pubDate>Sat, 19 Dec 2026 01:45:19 GMT</pubDate>
+      <category>research</category>
+      <description>Expanding our safeguards on AI research
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Muse Video 2</title>
+      <link>https://dev.meta.ai/models/muse-video</link>
+      <guid isPermaLink="false">0767f447e2de80a2</guid>
+      <pubDate>Sat, 19 Dec 2026 01:23:13 GMT</pubDate>
+      <category>coding</category>
+      <description>Muse Video 2
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Agentsplit.net – open-source agent-native Splitwise alternative</title>
+      <link>https://agentsplit.net/</link>
+      <guid isPermaLink="false">2b613befcbba47bc</guid>
+      <pubDate>Sat, 19 Dec 2026 00:59:00 GMT</pubDate>
+      <category>agent</category>
+      <description>Hello HN. I for one am embracing the end of SaaS. I&apos;ve always thought Splitwise&apos;s paid plan was completely unreasonable and I think no one should have to pay for a service as simple as splitting expenses.
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
     <item>
       <title>Ward – count what Claude Code and Codex did on your Mac</title>
       <link>https://github.com/whereisdw/ward</link>
@@ -136,6 +176,16 @@
       <description>Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.
 
 来源：The Verge AI · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Next-token prediction in 0.76 milliseconds on a single CPU core</title>
+      <link>https://arxiv.org/abs/2612.28930</link>
+      <guid isPermaLink="false">3089d0aea3050596</guid>
+      <pubDate>Fri, 18 Dec 2026 22:32:29 GMT</pubDate>
+      <category>app</category>
+      <description>Next-token prediction in 0.76 milliseconds on a single CPU core
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>Get Google results past page 3 without signing in</title>
@@ -356,56 +406,6 @@
       <description>Show HN: Free launch-stack apps for agents (status, analytics, chat, docs)（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>GitHub Copilot models deprecated on December 18, 2026</title>
-      <link>https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/</link>
-      <guid isPermaLink="false">401c45935444695d</guid>
-      <pubDate>Fri, 18 Dec 2026 19:18:01 GMT</pubDate>
-      <category>coding</category>
-      <description>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).
-
-来源：GitHub Changelog · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
-      <link>https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/</link>
-      <guid isPermaLink="false">5dff4c69c91a5296</guid>
-      <pubDate>Fri, 18 Dec 2026 19:14:55 GMT</pubDate>
-      <category>app</category>
-      <description>Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today&apos;s encryption.
-
-来源：The Decoder · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Introducing GLM 5.4 on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/</link>
-      <guid isPermaLink="false">8ca9653b2f31063a</guid>
-      <pubDate>Fri, 18 Dec 2026 19:10:24 GMT</pubDate>
-      <category>llm</category>
-      <description>GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock.
-
-来源：AWS Machine Learning · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Gemini Helium in GitHub Copilot</title>
-      <link>https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/</link>
-      <guid isPermaLink="false">35e26314dba6b2fd</guid>
-      <pubDate>Fri, 18 Dec 2026 18:58:43 GMT</pubDate>
-      <category>agent</category>
-      <description>Google&apos;s Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls.
-
-来源：GitHub Changelog · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/</link>
-      <guid isPermaLink="false">f5ad7a2c1b75507f</guid>
-      <pubDate>Fri, 18 Dec 2026 18:44:55 GMT</pubDate>
-      <category>app</category>
-      <description>Amazon SageMaker AI inference recommendations now support numeric performance targets.
-
-来源：AWS Machine Learning · 重要度：56/100</description>
     </item>
   </channel>
 </rss>
