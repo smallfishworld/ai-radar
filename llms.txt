@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-20T00:33:29.949Z
+- Updated: 2026-12-20T02:23:02.841Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-20)
 
-本期覆盖 161 条信号、13 个来源，主要分布在AI 应用与产品（65 条）、AI 编程（31 条）、AI 大模型（22 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Anthropic。头条聚焦「Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求」[1]。
+本期覆盖 153 条信号、11 个来源，主要分布在AI 应用与产品（63 条）、AI 编程（28 条）、AI 大模型（18 条）。高频技术标签：Show HN、AI 工具、编码助手、Agent、Anthropic。头条聚焦「Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求」[1]。
 
-Covered 161 signals from 13 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Anthropic. Lead story: "Expanding our safeguards on AI research" [1].
+Covered 153 signals from 11 sources. Top tags: Show HN、AI 工具、编码助手、Agent、Anthropic. Lead story: "Expanding our safeguards on AI research" [1].
 
 ## Top Signals
 
-1. [Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求 (Expanding our safeguards on AI research)](https://www.anthropic.com/news/expanding-safeguards-ai-research) — Hacker News · score 77/100
-2. [Claude Code 2.1.353 正式支持 MCP Skills 并修复多项文件回退风险 (anthropics/claude-code 发布 v2.1.353)](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — GitHub Releases · score 83/100
-3. [Gemini Helium 面向高频 Agent 和编码任务，强调更低输出与延迟 (Google launches Gemini Helium, a fast new AI model for everyday work and AI agents)](https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/) — The Decoder · score 82/100
-4. [GLM 5.4 接入 Amazon Bedrock：循环层架构与跨区域推理 (Introducing GLM 5.4 on Amazon Bedrock)](https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/) — AWS Machine Learning · score 78/100
-5. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — Hacker News · score 61/100
-6. [Hugging Face 趋势模型 · 2026-12-19](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-7. [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — Hacker News · score 60/100
-8. [107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) — Show HN · score 59/100
-9. [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) — The Decoder · score 58/100
-10. [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/) — The Decoder · score 58/100
+1. [Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求 (Expanding our safeguards on AI research)](https://www.anthropic.com/news/expanding-safeguards-ai-research) — Hacker News · score 84/100
+2. [Claude Code 2.1.353 正式支持 MCP Skills 并修复多项文件回退风险 (anthropics/claude-code 发布 v2.1.353)](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — GitHub Releases · score 90/100
+3. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — Hacker News · score 61/100
+4. [Hugging Face 趋势模型 · 2026-12-19](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+5. [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — Hacker News · score 60/100
+6. [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) — The Decoder · score 58/100
+7. [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/) — The Decoder · score 58/100
+8. [Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory](https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/) — The Decoder · score 60/100
+9. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) — The Verge AI · score 57/100
+10. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge AI · score 57/100
 
 ## Trending Open Source Repositories
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 33805 stars (+29715/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4003 stars (+3138/7d): Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-- [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — 1232 stars (+770/7d): Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet asse…
-- [mattpocock/skills](https://github.com/mattpocock/skills) — 353059 stars (+5070/7d): Skills for Real Engineers. Straight from my .agents directory.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216643 stars (+5547/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 325155 stars (+3082/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274589 stars (+3260/7d): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 222006 stars (+2118/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 33958 stars (+29868/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4036 stars (+3171/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 353108 stars (+5119/7d): Skills for Real Engineers. Straight from my .agents directory.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216682 stars (+5586/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 325185 stars (+3112/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274612 stars (+3283/7d): The agent that grows with you
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 222022 stars (+2134/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 65662 stars: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 
 ## Recent Models
 

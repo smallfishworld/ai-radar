@@ -6,7 +6,37 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:33:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 02:23:02 GMT</lastBuildDate>
+    <item>
+      <title>N8n-xray – semantic diffs, linting, and offline replay for n8n</title>
+      <link>https://github.com/zzgtylor/n8n-xray</link>
+      <guid isPermaLink="false">6a4bcb3817e7fbb3</guid>
+      <pubDate>Sun, 20 Dec 2026 01:51:48 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>OpenAI&apos;s proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ</title>
+      <link>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</link>
+      <guid isPermaLink="false">1718d8664132d383</guid>
+      <pubDate>Sun, 20 Dec 2026 01:22:26 GMT</pubDate>
+      <category>app</category>
+      <description>OpenAI&apos;s proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Rattle-Mac – Run Anthropic&apos;s Rattle on macOS Apple Silicon in 1.1s</title>
+      <link>https://github.com/saadfikri/rattle-mac</link>
+      <guid isPermaLink="false">29f31a8a2b35efbf</guid>
+      <pubDate>Sun, 20 Dec 2026 00:38:40 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Rattle-Mac – Run Anthropic&apos;s Rattle on macOS Apple Silicon in 1.1s（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>Lsbmt – Mining Transformer weights from a public pool of random numbers</title>
       <link>https://github.com/aLexzzz430/lsbmt-miner</link>
@@ -116,6 +146,16 @@
       <description>Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>SSHush – a policy-aware SSH agent</title>
+      <link>https://sshu.sh/</link>
+      <guid isPermaLink="false">7517a8673365ec6c</guid>
+      <pubDate>Sat, 19 Dec 2026 22:27:57 GMT</pubDate>
+      <category>policy</category>
+      <description>SSHush – a policy-aware SSH agent
+
+来源：Hacker News · 重要度：58/100</description>
     </item>
     <item>
       <title>Real-Time -Analytic Complex Synthesizer</title>
@@ -366,46 +406,6 @@
       <description>Hi HN, I&apos;m sharing a project that I made a few months ago that has gotten some traction due to an gaming app I released on top of it.
 
 来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Guise – A profile switcher for Claude Code, Codex, and other CLI tools</title>
-      <link>https://guise.nightmode.dev/</link>
-      <guid isPermaLink="false">e350e16bcd71d7bb</guid>
-      <pubDate>Sat, 19 Dec 2026 18:13:08 GMT</pubDate>
-      <category>mcp</category>
-      <description>I work across multiple contracts, each with its own GitHub, cloud, and AI coding accounts.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Guess What AI&apos;s Think – Party Game</title>
-      <link>https://superdupersays.com/</link>
-      <guid isPermaLink="false">1d4957f82aa2e588</guid>
-      <pubDate>Sat, 19 Dec 2026 18:06:28 GMT</pubDate>
-      <category>app</category>
-      <description>We asked 27 frontier AIs a bunch of questions and you get points by guessing how they answered them. Like Family Feud but we survey AIs instead.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)</title>
-      <link>https://github.com/kate8382/AURA</link>
-      <guid isPermaLink="false">cef585c9f4340fef</guid>
-      <pubDate>Sat, 19 Dec 2026 18:05:19 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Aura v0.3.0 – Deterministic, zero-network guard for AI agents (NPM)（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Brilliant computer chip Diné weaving</title>
-      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
-      <guid isPermaLink="false">2c39a11c4d8d5249</guid>
-      <pubDate>Sat, 19 Dec 2026 17:58:06 GMT</pubDate>
-      <category>chip</category>
-      <description>Brilliant computer chip Diné weaving
-
-来源：Hacker News · 重要度：56/100</description>
     </item>
   </channel>
 </rss>
