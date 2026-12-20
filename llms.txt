@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-20T02:23:02.841Z
+- Updated: 2026-12-20T14:48:37.846Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-20)
 
-本期覆盖 153 条信号、11 个来源，主要分布在AI 应用与产品（63 条）、AI 编程（28 条）、AI 大模型（18 条）。高频技术标签：Show HN、AI 工具、编码助手、Agent、Anthropic。头条聚焦「Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求」[1]。
+本期覆盖 148 条信号、9 个来源，主要分布在AI 应用与产品（76 条）、AI 编程（19 条）、AI Agent（17 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、Anthropic。头条聚焦「Anthropic is becoming one of the greatest threats to scientific freedom」[1]。
 
-Covered 153 signals from 11 sources. Top tags: Show HN、AI 工具、编码助手、Agent、Anthropic. Lead story: "Expanding our safeguards on AI research" [1].
+Covered 148 signals from 9 sources. Top tags: AI 工具、Show HN、Agent、编码助手、Anthropic. Lead story: "Anthropic is becoming one of the greatest threats to scientific freedom" [1].
 
 ## Top Signals
 
-1. [Anthropic 计划从下一代 Opus 起限制 LLM 预训练研究请求 (Expanding our safeguards on AI research)](https://www.anthropic.com/news/expanding-safeguards-ai-research) — Hacker News · score 84/100
-2. [Claude Code 2.1.353 正式支持 MCP Skills 并修复多项文件回退风险 (anthropics/claude-code 发布 v2.1.353)](https://github.com/anthropics/claude-code/releases/tag/v2.1.353) — GitHub Releases · score 90/100
-3. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — Hacker News · score 61/100
-4. [Hugging Face 趋势模型 · 2026-12-19](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-5. [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) — Hacker News · score 60/100
-6. [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) — The Decoder · score 58/100
-7. [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/) — The Decoder · score 58/100
-8. [Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory](https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/) — The Decoder · score 60/100
+1. [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) — Hacker News · score 61/100
+2. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — Hacker News · score 61/100
+3. [Google releases an open-source tool that reduces coding agent token usage](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner) — Hacker News · score 66/100
+4. [A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) — Show HN · score 59/100
+5. [ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect) — Show HN · score 55/100
+6. [China's "World AI Cooperation Organization" officially begins operations in Shanghai](https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/) — The Decoder · score 60/100
+7. [OpenAI launches Skydive to let ChatGPT control computers via live video](https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/) — The Decoder · score 58/100
+8. [Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level](https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/) — The Decoder · score 58/100
 9. [Of course AI can’t make GTA VI](https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games) — The Verge AI · score 57/100
-10. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control) — The Verge AI · score 57/100
+10. [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) — Simon Willison · score 57/100
 
 ## Trending Open Source Repositories
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 33958 stars (+29868/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4036 stars (+3171/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 35383 stars (+31293/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4316 stars (+3451/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 325521 stars (+3448/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [mattpocock/skills](https://github.com/mattpocock/skills) — 353108 stars (+5119/7d): Skills for Real Engineers. Straight from my .agents directory.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216682 stars (+5586/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 325185 stars (+3112/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274612 stars (+3283/7d): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 222022 stars (+2134/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 65662 stars: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 216995 stars (+5899/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 274749 stars (+3420/7d): The agent that grows with you
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 66761 stars: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 222200 stars (+2312/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 
