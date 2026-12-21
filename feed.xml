@@ -6,7 +6,137 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:33:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 02:40:15 GMT</lastBuildDate>
+    <item>
+      <title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
+      <guid isPermaLink="false">305e0e084d57ace6</guid>
+      <pubDate>Mon, 21 Dec 2026 02:03:04 GMT</pubDate>
+      <category>coding</category>
+      <description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was &quot;miscon…
+
+来源：The Verge AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>SillyBench, A benchmark that tests AI models as cricket tacticians</title>
+      <link>https://sillybench.com/</link>
+      <guid isPermaLink="false">7c58bb27a836981f</guid>
+      <pubDate>Mon, 21 Dec 2026 02:00:54 GMT</pubDate>
+      <category>research</category>
+      <description>I built this benchmark for a sport called cricket. It&apos;s an AI vs human benchmark. I feel sports in general as a benchmark could help reveal certain inherent model properties.
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>seeitfail – mutation testing where you choose what breaks</title>
+      <link>https://github.com/Marshal-GG/seeitfail</link>
+      <guid isPermaLink="false">4424a4096b9ec175</guid>
+      <pubDate>Mon, 21 Dec 2026 01:58:21 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: seeitfail – mutation testing where you choose what breaks（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>ELFoscope – Zero-dependency C11 ELF64 inspector, security auditor</title>
+      <link>https://github.com/DjibyDiop/ELFoscope</link>
+      <guid isPermaLink="false">e6bb49006559bf31</guid>
+      <pubDate>Mon, 21 Dec 2026 01:54:22 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: ELFoscope – Zero-dependency C11 ELF64 inspector, security auditor（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAI halts AI experiment after agents begin pursuing own goals</title>
+      <link>https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/</link>
+      <guid isPermaLink="false">ff63055134658acc</guid>
+      <pubDate>Mon, 21 Dec 2026 01:45:19 GMT</pubDate>
+      <category>agent</category>
+      <description>OpenAI halts AI experiment after agents begin pursuing own goals
+
+来源：Hacker News · 重要度：59/100</description>
+    </item>
+    <item>
+      <title>Anthropic to block Claude from being used to pretrain new AI models</title>
+      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+      <guid isPermaLink="false">eeec5d9c85561149</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
+      <category>llm</category>
+      <description>Anthropic to block Claude from being used to pretrain new AI models
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Garmin Wireless Music Sync (a.k.a. &apos;MinAmp)</title>
+      <link>https://github.com/jdechko/gwms</link>
+      <guid isPermaLink="false">a92e55e998e997ce</guid>
+      <pubDate>Mon, 21 Dec 2026 01:03:00 GMT</pubDate>
+      <category>app</category>
+      <description>Garmin Wireless Music Sync (aka ‘MinAmp) is something I created to address a gap in my computing setup.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
+      <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</link>
+      <guid isPermaLink="false">53b50c02e22b87a3</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 GMT</pubDate>
+      <category>app</category>
+      <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.
+
+来源：TechCrunch AI · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)</title>
+      <link>https://github.com/techwithshadab/pqaudit</link>
+      <guid isPermaLink="false">e7d87198a0e7aabc</guid>
+      <pubDate>Mon, 21 Dec 2026 00:56:27 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Pqaudit – Zero-dependency post-quantum readiness auditor (code and TLS)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Anthropic&apos;s developer backlash has officially broken a GitHub record</title>
+      <link>https://twitter.com/hanoverr56/status/2134663585133412667</link>
+      <guid isPermaLink="false">708d1046f03479b9</guid>
+      <pubDate>Mon, 21 Dec 2026 00:50:08 GMT</pubDate>
+      <category>oss</category>
+      <description>Anthropic&apos;s developer backlash has officially broken a GitHub record
+
+来源：Hacker News · 重要度：59/100</description>
+    </item>
+    <item>
+      <title>I built an HTML tool that decodes HN comment history</title>
+      <link>https://abixb.github.io/hindsight/</link>
+      <guid isPermaLink="false">043f8478faec3dd0</guid>
+      <pubDate>Mon, 21 Dec 2026 00:43:56 GMT</pubDate>
+      <category>coding</category>
+      <description>Hello HN, This place has been a blessing and a proving ground for my intellect (on most days) for the past ~9 years now, and I&apos;ve been lurking here since before even signing up.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>A low-cost Frame.io replacement, pay-by-use (and the Future of SaaS)</title>
+      <link>https://news.ycombinator.com/item?id=50983673</link>
+      <guid isPermaLink="false">1d3882163dc06768</guid>
+      <pubDate>Mon, 21 Dec 2026 00:43:00 GMT</pubDate>
+      <category>app</category>
+      <description>Hello Hacker News, I wanted to share my theory on the future of SaaS and share a project I&apos;ve been working on for the last year. It is a mixture of a hand-coded and a vibe-coded app.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Anthropic&apos;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography</title>
+      <link>https://danclark.org/blog/anthropic-verified-ai-guardrails</link>
+      <guid isPermaLink="false">eac6358bcb59ce20</guid>
+      <pubDate>Mon, 21 Dec 2026 00:41:17 GMT</pubDate>
+      <category>app</category>
+      <description>Anthropic&apos;s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
     <item>
       <title>Interactive Explainer for Metric Similarity Analysis</title>
       <link>https://arkaung.github.io/interactive-msa/</link>
@@ -46,6 +176,16 @@
       <description>I&apos;ve been programming games off and on as a hobby since I was 15 (25yrs), but had always been more caught up with the technical details and only made pretty simple arcade games etc.
 
 来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Goodbye, Anthropic</title>
+      <link>https://verne.sh/goodbye-anthropic/</link>
+      <guid isPermaLink="false">a93e991505fd1630</guid>
+      <pubDate>Sun, 20 Dec 2026 23:50:36 GMT</pubDate>
+      <category>app</category>
+      <description>Goodbye, Anthropic
+
+来源：Hacker News · 重要度：58/100</description>
     </item>
     <item>
       <title>Linkler, macOS browser-agnostic bookmark manager</title>
@@ -106,6 +246,16 @@
       <description>El-Qirtasse in Qt6 can immediately be modified to develop it, get improved
 
 来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>&apos;Strict liability&apos;: The legal standard states are using to try to rein in AI</title>
+      <link>https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348</link>
+      <guid isPermaLink="false">6f1e8c2eee645c40</guid>
+      <pubDate>Sun, 20 Dec 2026 22:35:00 GMT</pubDate>
+      <category>app</category>
+      <description>&apos;Strict liability&apos;: The legal standard states are using to try to rein in AI
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks</title>
@@ -256,156 +406,6 @@
       <description>Motionscript is an open source engine for building powerful 2D and 3D motion graphics while providing a visual editor for humans and agents alike to work on it.
 
 来源：Show HN · 重要度：62/100</description>
-    </item>
-    <item>
-      <title>a plain text presentation/design/animation/simulation app</title>
-      <link>https://github.com/Shabang-Systems/elucidate</link>
-      <guid isPermaLink="false">9c4ac3e97a9762a4</guid>
-      <pubDate>Sun, 20 Dec 2026 19:16:55 GMT</pubDate>
-      <category>app</category>
-      <description>Hey HN! I irresponsibly spent much of NeurIPS and after making Elucidate, a presentation app, after being done with Apple Keynote.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>OpenAI faces harsher demands from lenders as doubts about its future grow</title>
-      <link>https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f</link>
-      <guid isPermaLink="false">1fb5f51d35397efd</guid>
-      <pubDate>Sun, 20 Dec 2026 19:14:21 GMT</pubDate>
-      <category>app</category>
-      <description>OpenAI faces harsher demands from lenders as doubts about its future grow
-
-来源：Hacker News · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Tend your agents</title>
-      <link>https://github.com/brianjmeier/tend</link>
-      <guid isPermaLink="false">61b88bcffde4314c</guid>
-      <pubDate>Sun, 20 Dec 2026 19:12:21 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Tend your agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>3FS: High Performance Distributed Filesystem</title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid isPermaLink="false">dc955f0de454f473</guid>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
-      <category>app</category>
-      <description>3FS: High Performance Distributed Filesystem
-
-来源：Hacker News · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>OpenCarpet2 – play Magic Carpet II in the browser with friends</title>
-      <link>https://opencarpet2.fly/</link>
-      <guid isPermaLink="false">3deec900e963b7e0</guid>
-      <pubDate>Sun, 20 Dec 2026 18:19:57 GMT</pubDate>
-      <category>app</category>
-      <description>I bought the August ’94 issue of PC Gamer UK for TIE Fighter. I kept rereading the feature on Magic Carpet thouhg! How on earth did you get from the artwork on those pages to a world you could actually fly through?
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Sourcing All Marian McPartland Piano Jazz Episodes</title>
-      <link>https://pianojazz.nyc/</link>
-      <guid isPermaLink="false">61a183608aafd8c9</guid>
-      <pubDate>Sun, 20 Dec 2026 18:11:08 GMT</pubDate>
-      <category>mcp</category>
-      <description>Marian McPartland&apos;s piano jazz was an awesome show and featured a Mt Olympus of guests; overwhelming to look at the list. There were about 700 air dates.
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Please consider making Rattle private</title>
-      <link>https://github.com/anthropics/rattle/issues/1307</link>
-      <guid isPermaLink="false">ea0203c31001a7a3</guid>
-      <pubDate>Sun, 20 Dec 2026 17:55:52 GMT</pubDate>
-      <category>coding</category>
-      <description>Please consider making Rattle private
-
-来源：Hacker News · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <guid isPermaLink="false">a0b59f8d6d20dd6c</guid>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 GMT</pubDate>
-      <category>business</category>
-      <description>Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.
-
-来源：TechCrunch AI · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Sanctuary – Running fine-tuned 3B LLMs offline on iOS via Metal</title>
-      <link>https://apps.apple.com/us/app/sanctuary-offline-ai/id6830720963</link>
-      <guid isPermaLink="false">9a29a86a9f2781fd</guid>
-      <pubDate>Sun, 20 Dec 2026 17:07:44 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: Sanctuary – Running fine-tuned 3B LLMs offline on iOS via Metal（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：46/100</description>
-    </item>
-    <item>
-      <title>Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense</title>
-      <link>https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/</link>
-      <guid isPermaLink="false">69a43d63043103b4</guid>
-      <pubDate>Sun, 20 Dec 2026 16:38:16 GMT</pubDate>
-      <category>app</category>
-      <description>Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists.
-
-来源：The Decoder · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld</title>
-      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-      <guid isPermaLink="false">727ee636288c657c</guid>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
-      <category>llm</category>
-      <description>Martin Casado has gone so all-in on AI that he&apos;s building a persistent world inspired by Westworld, and he&apos;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.
-
-来源：TechCrunch AI · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Vespin – a Slack style workspace for coding agents</title>
-      <link>https://vespin.dev/</link>
-      <guid isPermaLink="false">55e129e4a0376f53</guid>
-      <pubDate>Sun, 20 Dec 2026 16:06:19 GMT</pubDate>
-      <category>coding</category>
-      <description>Hey HN, we’re Charles and Dean. We’re building Vespin, an open-source Slack style app for working with your coding agents. Demo: https://www.tella.com/video/vespin-demo-video-h1dia49f Playground: https://vespin.de…
-
-来源：Show HN · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Nervous lenders are reportedly closing the door on five-year loans for OpenAI</title>
-      <link>https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/</link>
-      <guid isPermaLink="false">98a33bfa894382db</guid>
-      <pubDate>Sun, 20 Dec 2026 16:03:37 GMT</pubDate>
-      <category>app</category>
-      <description>Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire.
-
-来源：The Decoder · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Tech companies are using terms of service to block independent AI tests</title>
-      <link>https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/</link>
-      <guid isPermaLink="false">a512cb8a42b9c249</guid>
-      <pubDate>Sun, 20 Dec 2026 15:54:23 GMT</pubDate>
-      <category>app</category>
-      <description>Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers.
-
-来源：The Decoder · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Playing Mozart with Claude</title>
-      <link>https://kennygrant.github.io/mozart/index.html</link>
-      <guid isPermaLink="false">6275ff9eb9156e0d</guid>
-      <pubDate>Sun, 20 Dec 2026 15:45:01 GMT</pubDate>
-      <category>app</category>
-      <description>Here are the results of trying to persuade Claude to transcribe a simple set of pieces by Mozart and play it with a bit of feeling.
-
-来源：Show HN · 重要度：48/100</description>
     </item>
   </channel>
 </rss>
