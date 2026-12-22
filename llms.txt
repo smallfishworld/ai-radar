@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-22T00:31:25.468Z
+- Updated: 2026-12-22T04:14:16.753Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -20,13 +20,13 @@ Frontier access is splitting between selected Voyager partners [5] and user-cont
 
 ## Top Signals
 
-1. [Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启 (Opus 5.6 and Sonnet 5.6)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Hacker News · score 84/100
-2. [OpenAI Voyager 邀请合作伙伴试用 GPT-Ada，重点覆盖复杂工程 (Introducing OpenAI Voyager)](https://openai.com/index/voyager) — OpenAI Blog · score 84/100
-3. [Pi Roam 发布公开 Alpha：基于 Pi Durable 的自托管 Agent 应用平台 (Earendil releases Pi Roam, an open-source agentic operating system)](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) — TechCrunch AI · score 84/100
-4. [GitHub Copilot 开启 GPT-Ada 私有预览，覆盖 IDE、CLI 和云代理 (GPT-Ada is now in private preview for GitHub Copilot)](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) — GitHub Changelog · score 72/100
-5. [n8n 2.50.17 改进执行数据流式返回并修复凭据编辑问题 (n8n-io/n8n 发布 n8n@2.50.17)](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17) — GitHub Releases · score 71/100
-6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 68/100
-7. [ffmpeg.wasm 0.13.0 升级 FFmpeg 9，WASM 内存上限提升至 4GB (Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9)](https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0) — Show HN · score 70/100
+1. [Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启 (Opus 5.6 and Sonnet 5.6)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Hacker News · score 92/100
+2. [OpenAI Voyager 邀请合作伙伴试用 GPT-Ada，重点覆盖复杂工程 (Introducing OpenAI Voyager)](https://openai.com/index/voyager) — OpenAI Blog · score 92/100
+3. [Pi Roam 发布公开 Alpha：基于 Pi Durable 的自托管 Agent 应用平台 (Earendil releases Pi Roam, an open-source agentic operating system)](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) — TechCrunch AI · score 89/100
+4. [GitHub Copilot 开启 GPT-Ada 私有预览，覆盖 IDE、CLI 和云代理 (GPT-Ada is now in private preview for GitHub Copilot)](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) — GitHub Changelog · score 80/100
+5. [n8n 2.50.17 改进执行数据流式返回并修复凭据编辑问题 (n8n-io/n8n 发布 n8n@2.50.17)](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17) — GitHub Releases · score 75/100
+6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 73/100
+7. [ffmpeg.wasm 0.13.0 升级 FFmpeg 9，WASM 内存上限提升至 4GB (Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9)](https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0) — Show HN · score 77/100
 8. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) — Hacker News · score 62/100
 9. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — Hacker News · score 66/100
 10. [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/) — The Decoder · score 64/100
@@ -35,12 +35,12 @@ Frontier access is splitting between selected Voyager partners [5] and user-cont
 
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+25901/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4884 stars (+4019/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 68850 stars (+5761/7d): dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 8815 stars (+5284/7d): Cinematic launch films and motion design from code, directed by your coding agent.
-- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1853 stars (+1361/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2507 stars (+1202/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326307 stars (+3291/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 12533 stars (+2194/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 69125 stars (+6036/7d): dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 9203 stars (+5672/7d): Cinematic launch films and motion design from code, directed by your coding agent.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1872 stars (+1380/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2531 stars (+1226/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326396 stars (+3380/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 12680 stars (+2341/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 ## Recent Models
 
