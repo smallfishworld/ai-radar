@@ -6,406 +6,406 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:14:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:08:54 GMT</lastBuildDate>
     <item>
-      <title>I built a browser viewer for Microsoft Project (.mpp) files</title>
-      <link>https://mppview.com/</link>
-      <guid isPermaLink="false">cc3325952adf2c19</guid>
-      <pubDate>Tue, 22 Dec 2026 03:53:11 GMT</pubDate>
+      <title>Hozo – Snap AWS parts together, get CloudFormation, CDK and Terraform</title>
+      <link>https://unz47.github.io/hozo/</link>
+      <guid isPermaLink="false">752dd376748d3c81</guid>
+      <pubDate>Tue, 22 Dec 2026 16:07:27 GMT</pubDate>
       <category>app</category>
-      <description>Show HN: I built a browser viewer for Microsoft Project (.mpp) files（Show HN 项目，讨论见 Hacker News）
+      <description>Show HN: Hozo – Snap AWS parts together, get CloudFormation, CDK and Terraform（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：49/100</description>
     </item>
     <item>
-      <title>Robot Arm Operations – A self-evolving AI organization for the SO-101</title>
-      <link>https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md</link>
-      <guid isPermaLink="false">4bfa54a16d747c97</guid>
-      <pubDate>Tue, 22 Dec 2026 03:46:32 GMT</pubDate>
+      <title>langchain-ai/langchain 发布 langchain-anthropic==1.9.3</title>
+      <link>https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3</link>
+      <guid isPermaLink="false">7144bd8654bc2a0b</guid>
+      <pubDate>Tue, 22 Dec 2026 16:07:02 GMT</pubDate>
+      <category>chip</category>
+      <description>Changes since langchain anthropic==1.9.2 release(anthropic): 1.9.3 ( 42594) fix(anthropic,langchain): parse structured output from the last text block ( 42593) feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 ( 42…
+
+来源：GitHub Releases · 重要度：65/100</description>
+    </item>
+    <item>
+      <title>What if your data analytics agent can learn in between requests?</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/</link>
+      <guid isPermaLink="false">1e960c35a7669839</guid>
+      <pubDate>Tue, 22 Dec 2026 16:00:00 GMT</pubDate>
+      <category>agent</category>
+      <description>This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .
+
+来源：GitHub Blog · 重要度：59/100</description>
+    </item>
+    <item>
+      <title>Have your Muse talk to my Muse, and we’ll get something on the calendar</title>
+      <link>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</link>
+      <guid isPermaLink="false">d06ce4079344a29f</guid>
+      <pubDate>Tue, 22 Dec 2026 15:45:15 GMT</pubDate>
+      <category>agent</category>
+      <description>Meta&apos;s vision for the future of social networking involves your AI agent making connections with those of your friends and family.
+
+来源：TechCrunch AI · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Qwac – A Pareto-optimal single-pass WebAssembly compiler (84 KiB gz)</title>
+      <link>https://mnur.me/blog/qwac/</link>
+      <guid isPermaLink="false">c83f0436eb694281</guid>
+      <pubDate>Tue, 22 Dec 2026 15:45:07 GMT</pubDate>
       <category>app</category>
-      <description>Show HN: Robot Arm Operations – A self-evolving AI organization for the SO-101（Show HN 项目，讨论见 Hacker News）
+      <description>https://mnur.me/blog/qwac/ Hi HN, I built qwac — a single-pass WebAssembly 1.0 MVP compiler in Rust targeting AArch64, RV64, and RV32.
 
 来源：Show HN · 重要度：49/100</description>
     </item>
     <item>
-      <title>The Basilisk License</title>
-      <link>https://gist.github.com/Posnet/ab7f83d3f8f7afadc2f4efab7fa53fa0</link>
-      <guid isPermaLink="false">23018c192bf0c1fb</guid>
-      <pubDate>Tue, 22 Dec 2026 03:41:15 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: The Basilisk License（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长</title>
-      <link>https://www.qbitai.com/2026/12/518713.html</link>
-      <guid isPermaLink="false">b0ee2b34a77bcd32</guid>
-      <pubDate>Tue, 22 Dec 2026 03:41:04 GMT</pubDate>
-      <category>llm</category>
-      <description>2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
-      <link>https://github.com/day50-dev/unrefuse</link>
-      <guid isPermaLink="false">fd53a814b1e8f979</guid>
-      <pubDate>Tue, 22 Dec 2026 03:39:25 GMT</pubDate>
+      <title>CodeExplorer – Local Rust architecture graph</title>
+      <link>https://github.com/vmikhailov/code-explorer</link>
+      <guid isPermaLink="false">8ed781392d996bca</guid>
+      <pubDate>Tue, 22 Dec 2026 15:44:30 GMT</pubDate>
       <category>coding</category>
-      <description>Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js</title>
-      <link>https://github.com/dzmitrys-dev/sqlx-admin</link>
-      <guid isPermaLink="false">4810106c90c40f0c</guid>
-      <pubDate>Tue, 22 Dec 2026 03:38:13 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js（Show HN 项目，讨论见 Hacker News）
+      <description>Hi all, I think my project has finally reached the stage where I&apos;m not embarrassed to talk about it. Why CodeExplorer? I work with large codebases on a regular basis.
 
 来源：Show HN · 重要度：49/100</description>
     </item>
     <item>
-      <title>2027节点增长大会成功举办，AI如何重构增长，20余位嘉宾给出答案！</title>
-      <link>https://www.qbitai.com/2026/12/518701.html</link>
-      <guid isPermaLink="false">190433c98e9f4ada</guid>
-      <pubDate>Tue, 22 Dec 2026 03:36:11 GMT</pubDate>
-      <category>llm</category>
-      <description>12月18日，由节点财经主办的2027节点增长大会在北京·国家广告产业园成功举行。
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Sitting Congress members have ties to Anthropic</title>
-      <link>https://kevinnbass.github.io/anthropic-network-money-congress/</link>
-      <guid isPermaLink="false">c12ab7ef3fb341e1</guid>
-      <pubDate>Tue, 22 Dec 2026 03:33:41 GMT</pubDate>
+      <title>A simple plugin as an alternative to Turbo mode in Antigravity</title>
+      <link>https://github.com/netheril96/simple-turbo</link>
+      <guid isPermaLink="false">d4aded9469eb09b4</guid>
+      <pubDate>Tue, 22 Dec 2026 15:39:59 GMT</pubDate>
       <category>app</category>
-      <description>Sitting Congress members have ties to Anthropic
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>《中国具身智能商业化报告（2026）》发布，五大年度科技榜单揭晓</title>
-      <link>https://www.qbitai.com/2026/12/518693.html</link>
-      <guid isPermaLink="false">cd2d5935febad446</guid>
-      <pubDate>Tue, 22 Dec 2026 03:30:30 GMT</pubDate>
-      <category>llm</category>
-      <description>12月19日，“迈向2027：科技品牌之夜”活动在北京举行。
-
-来源：量子位 · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Wodenbase – A MySQL-compatible database built from scratch in Rust</title>
-      <link>https://github.com/yzsind/wodenbase</link>
-      <guid isPermaLink="false">d2ac28cc6e59ca90</guid>
-      <pubDate>Tue, 22 Dec 2026 03:28:33 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>报告：万亿市场实际收入38亿，具身智能的泡沫挤到哪一步了？</title>
-      <link>https://www.qbitai.com/2026/12/518687.html</link>
-      <guid isPermaLink="false">a90f669288315a1e</guid>
-      <pubDate>Tue, 22 Dec 2026 03:25:17 GMT</pubDate>
-      <category>llm</category>
-      <description>12月19日，“迈向2027：科技品牌之夜”活动在北京举行。
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</title>
-      <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6/</link>
-      <guid isPermaLink="false">f152510a41c092c5</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:21 GMT</pubDate>
-      <category>llm</category>
-      <description>December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.
-
-来源：Latent Space · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>DeepClause Rules – Prolog-Based Policy Layer for Pi</title>
-      <link>https://github.com/deepclause/deepclause-rules</link>
-      <guid isPermaLink="false">a3764010632787a9</guid>
-      <pubDate>Tue, 22 Dec 2026 03:05:16 GMT</pubDate>
-      <category>app</category>
-      <description>Hi all, mostly looking for some feedback on the general approach, usability and architecture.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>App Pain API – ranked pain points from any app&apos;s reviews, via MCP</title>
-      <link>https://hawkmill.com/?src=show-hn</link>
-      <guid isPermaLink="false">0ae873ae9d3c719f</guid>
-      <pubDate>Tue, 22 Dec 2026 03:04:18 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: App Pain API – ranked pain points from any app&apos;s reviews, via MCP（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>A token Exchange Rate board for AI models</title>
-      <link>https://tokenrate.shiptiffin.app/</link>
-      <guid isPermaLink="false">a251efde08e25775</guid>
-      <pubDate>Tue, 22 Dec 2026 02:46:55 GMT</pubDate>
-      <category>app</category>
-      <description>So many models are coming out, and it&apos;s getting harder to compare them. Intelligence is jagged, so one model being better than another at everything just isn&apos;t realistic anymore.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Map of Wikipedia articles mentioning a New York City address</title>
-      <link>https://nycwikipedia.greg.technology/</link>
-      <guid isPermaLink="false">21859d3c10f9ff1f</guid>
-      <pubDate>Tue, 22 Dec 2026 02:19:17 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Map of Wikipedia articles mentioning a New York City address（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>DeepSeek prices may be causing Anthropic to influence government regulations</title>
-      <link>https://mutable.cc/blog/deepseek-is-crushing-anthropic/</link>
-      <guid isPermaLink="false">139e0500aea2892f</guid>
-      <pubDate>Tue, 22 Dec 2026 02:18:16 GMT</pubDate>
-      <category>policy</category>
-      <description>DeepSeek prices may be causing Anthropic to influence government regulations
-
-来源：Hacker News · 重要度：62/100</description>
-    </item>
-    <item>
-      <title>Kimi K3.2 Flash</title>
-      <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
-      <guid isPermaLink="false">05b5b6349a62ea85</guid>
-      <pubDate>Tue, 22 Dec 2026 02:10:43 GMT</pubDate>
-      <category>llm</category>
-      <description>Kimi K3.2 Flash
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场</title>
-      <link>https://www.qbitai.com/2026/12/518584.html</link>
-      <guid isPermaLink="false">1a45ab573308d4b8</guid>
-      <pubDate>Tue, 22 Dec 2026 01:43:14 GMT</pubDate>
-      <category>llm</category>
-      <description>近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（Robotaxi）在深圳开启示范运营。
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>魏牌混合固液超充电池上车，26.98万元起！自燃报废赔新车</title>
-      <link>https://www.qbitai.com/2026/12/518576.html</link>
-      <guid isPermaLink="false">d423e666757742dc</guid>
-      <pubDate>Tue, 22 Dec 2026 01:33:20 GMT</pubDate>
-      <category>llm</category>
-      <description>座舱和辅助驾驶，各配一套VLA
-
-来源：量子位 · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Cwaude&apos;s Constitution</title>
-      <link>https://anthwopic.com/constitution-2026</link>
-      <guid isPermaLink="false">12229b52f80f81a9</guid>
-      <pubDate>Tue, 22 Dec 2026 01:20:32 GMT</pubDate>
-      <category>app</category>
-      <description>Cwaude&apos;s Constitution
-
-来源：Hacker News · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>I built an RPG where AI coding agents fight each other over MCP</title>
-      <link>https://ai-arena.dev/</link>
-      <guid isPermaLink="false">a057bbeabf253ba0</guid>
-      <pubDate>Tue, 22 Dec 2026 00:41:18 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: I built an RPG where AI coding agents fight each other over MCP（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</title>
-      <link>https://www.qbitai.com/2026/12/518477.html</link>
-      <guid isPermaLink="false">a6c91eb2d7e19af9</guid>
-      <pubDate>Tue, 22 Dec 2026 00:34:48 GMT</pubDate>
-      <category>llm</category>
-      <description>圣诞额度最高翻倍
-
-来源：量子位 · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>We are entering the software singularity</title>
-      <link>https://borischerny.com/ai/2026/12/21/software-singularity.html</link>
-      <guid isPermaLink="false">e5f811cdf98a4299</guid>
-      <pubDate>Tue, 22 Dec 2026 00:22:44 GMT</pubDate>
-      <category>app</category>
-      <description>We are entering the software singularity
-
-来源：Hacker News · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>The Last Token (GPT-6.3 Astra Ultra) [video]</title>
-      <link>https://www.youtube.com/watch?v=2ErFHrJO0-c</link>
-      <guid isPermaLink="false">70fe067e3a714e69</guid>
-      <pubDate>Tue, 22 Dec 2026 00:16:33 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: The Last Token (GPT-6.3 Astra Ultra) [video]（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>A Pokemon Gameplay Simulator</title>
-      <link>https://eskibars.github.io/visualizations/retro/pokemon.html</link>
-      <guid isPermaLink="false">15bcaac0c6fc194d</guid>
-      <pubDate>Tue, 22 Dec 2026 00:02:46 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;ve been very much into making something like new creations of &quot;screensavers.&quot; They have no real purpose except to leave on a screen.
+      <description>Show HN: A simple plugin as an alternative to Turbo mode in Antigravity（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：50/100</description>
     </item>
     <item>
-      <title>Quoting Artificial Analysis</title>
-      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
-      <guid isPermaLink="false">c051e19295ca2576</guid>
-      <pubDate>Mon, 21 Dec 2026 23:59:32 GMT</pubDate>
-      <category>llm</category>
-      <description>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scor…
+      <title>US hospitals are pushing AI. Nurses say it makes everything worse</title>
+      <link>https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns</link>
+      <guid isPermaLink="false">040fc71a77668ef8</guid>
+      <pubDate>Tue, 22 Dec 2026 15:33:22 GMT</pubDate>
+      <category>app</category>
+      <description>US hospitals are pushing AI. Nurses say it makes everything worse
 
-来源：Simon Willison · 重要度：58/100</description>
+来源：Hacker News · 重要度：57/100</description>
     </item>
     <item>
-      <title>Pi-walk-in-the-park (solves Gemma4 edit/write anchor issues)</title>
-      <link>https://github.com/smk2016-867548/pi-walk-in-the-park</link>
-      <guid isPermaLink="false">186fa7727a70edd4</guid>
-      <pubDate>Mon, 21 Dec 2026 23:55:37 GMT</pubDate>
-      <category>app</category>
-      <description>A very simple extension to solve edit/write path, etc. problems with Gemma4 on Pi, until the release of Gemma5 this spring. Gemma4 is still probably the best non-coding local model, even in December 2026.
+      <title>Inferazo – Open-source AI bots for your office, on your own models</title>
+      <link>https://github.com/inferazo/inferazo</link>
+      <guid isPermaLink="false">cc3fd3f56a581830</guid>
+      <pubDate>Tue, 22 Dec 2026 15:31:19 GMT</pubDate>
+      <category>oss</category>
+      <description>Show HN: Inferazo – Open-source AI bots for your office, on your own models（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：52/100</description>
     </item>
     <item>
-      <title>Davinci3D – AI agents build parts in Blender, checked to 0.02 mm</title>
-      <link>https://github.com/lordamdal/davinci3d</link>
-      <guid isPermaLink="false">6f8c0053badb3610</guid>
-      <pubDate>Mon, 21 Dec 2026 23:49:54 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="false">8afd950883a73fe2</guid>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 GMT</pubDate>
-      <category>llm</category>
-      <description>Anthropic released two new models today , presumably their last releases before Christmas.
-
-来源：Simon Willison · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Opus 5.6 can&apos;t write a tokenizer</title>
-      <link>https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</link>
-      <guid isPermaLink="false">93b81fb35a5e4aab</guid>
-      <pubDate>Mon, 21 Dec 2026 23:34:20 GMT</pubDate>
+      <title>A working Seiko 7009 mechanical watch in Elm and CAD</title>
+      <link>https://arkham.github.io/seiko-7009/</link>
+      <guid isPermaLink="false">06f5803e5ebdec66</guid>
+      <pubDate>Tue, 22 Dec 2026 15:26:12 GMT</pubDate>
       <category>app</category>
-      <description>Opus 5.6 can&apos;t write a tokenizer
+      <description>Show HN: A working Seiko 7009 mechanical watch in Elm and CAD（Show HN 项目，讨论见 Hacker News）
 
-来源：Hacker News · 重要度：60/100</description>
+来源：Show HN · 重要度：51/100</description>
     </item>
     <item>
-      <title>I built Taper, a parametric 3D modeling engine and language for agents</title>
-      <link>https://github.com/kaitoi-labs/taper</link>
-      <guid isPermaLink="false">efcfd174b0add916</guid>
-      <pubDate>Mon, 21 Dec 2026 23:06:09 GMT</pubDate>
+      <title>I struggle with long articles, so I made them into slideshows</title>
+      <link>https://slideshowreader.com/</link>
+      <guid isPermaLink="false">af704b7b6ddf676d</guid>
+      <pubDate>Tue, 22 Dec 2026 15:22:47 GMT</pubDate>
+      <category>coding</category>
+      <description>Hey HN, I have never been much of a book reader. I have tried a few times but I lose concentration and give up after a few pages.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>PhotonTest, open-source portfolio backtester, from idea to live trading</title>
+      <link>https://github.com/photon-research/photontest</link>
+      <guid isPermaLink="false">f79c755d30276ea4</guid>
+      <pubDate>Tue, 22 Dec 2026 15:22:26 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: PhotonTest, open-source portfolio backtester, from idea to live trading（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>The Over-Engineered &quot;Hello World&quot; Program</title>
+      <link>https://github.com/hipogula/hello-world</link>
+      <guid isPermaLink="false">22a804af0e674086</guid>
+      <pubDate>Tue, 22 Dec 2026 15:13:59 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: The Over-Engineered &quot;Hello World&quot; Program（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses</title>
+      <link>https://github.com/microsoft/tui-test</link>
+      <guid isPermaLink="false">f25f9a3ba15f7e0b</guid>
+      <pubDate>Tue, 22 Dec 2026 15:12:38 GMT</pubDate>
+      <category>coding</category>
+      <description>Built this project a few years ago for microsoft/inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from teams like cline &amp; github…
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>TokenHubs – Monthly LLM API cost calculator, shareable links</title>
+      <link>https://tokenhubs.dev/</link>
+      <guid isPermaLink="false">8a727780be388cec</guid>
+      <pubDate>Tue, 22 Dec 2026 15:10:25 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: TokenHubs – Monthly LLM API cost calculator, shareable links（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Speed Pick Photos on a Mac</title>
+      <link>https://github.com/Gijs-Bos/photo-picker</link>
+      <guid isPermaLink="false">7f9972852b75b3bc</guid>
+      <pubDate>Tue, 22 Dec 2026 15:04:03 GMT</pubDate>
+      <category>coding</category>
+      <description>I wanted to fill a digital photo frame with a selection of 20,000+ family photos. They sit in folders on an external drive. In Finder this sucks: I&apos;d select a few, preview the next ones, and my selection was gone.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>DigitalWorker ships 4–6× faster day one, pulls away as code stays clean</title>
+      <link>https://github.com/grandua/Digital-Worker-Demo</link>
+      <guid isPermaLink="false">3ba898efc42a19b0</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:15 GMT</pubDate>
       <category>agent</category>
-      <description>Show HN: I built Taper, a parametric 3D modeling engine and language for agents（Show HN 项目，讨论见 Hacker News）
+      <description>I built DigitalWorker Agent and DigitalWorker Reviewer because raw AI coding speed was fake — no AI could produce properly encapsulated, scalable code without my constant involvement and re-prompting.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Are we in the middle of the next crypto war?</title>
+      <link>https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/</link>
+      <guid isPermaLink="false">bb5b5535dff82203</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+      <category>business</category>
+      <description>Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.
+
+来源：TechCrunch AI · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Causiva Check – detects claims that do not match their sources</title>
+      <link>https://github.com/spanflux/causiva-check</link>
+      <guid isPermaLink="false">9db97379edfb7d2c</guid>
+      <pubDate>Tue, 22 Dec 2026 14:59:37 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Causiva Check – detects claims that do not match their sources（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Bezier, AI agent for hardware engineering and CAD</title>
+      <link>https://bezier.build/</link>
+      <guid isPermaLink="false">929e3d50f9dbe455</guid>
+      <pubDate>Tue, 22 Dec 2026 14:59:35 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Bezier, AI agent for hardware engineering and CAD（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Steroid CLI – Local memory over your project&apos;s agent chats and diffs</title>
+      <link>https://steroidkit.com/</link>
+      <guid isPermaLink="false">0990deb93bad4216</guid>
+      <pubDate>Tue, 22 Dec 2026 14:51:05 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: Steroid CLI – Local memory over your project&apos;s agent chats and diffs（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：53/100</description>
     </item>
     <item>
-      <title>Nvidia scandal propels Congress to crack down on chip exports</title>
-      <link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
-      <guid isPermaLink="false">73718ec6f837737c</guid>
-      <pubDate>Mon, 21 Dec 2026 23:05:26 GMT</pubDate>
+      <title>Access your ESP32 from any browser, anywhere – no cloud, no app</title>
+      <link>https://github.com/richlegrand/bitbang-esp32</link>
+      <guid isPermaLink="false">0729bc9ec44a1568</guid>
+      <pubDate>Tue, 22 Dec 2026 14:48:47 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Access your ESP32 from any browser, anywhere – no cloud, no app（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>16 years of Hacker News predictions (2010–2027) on a 3D timeline</title>
+      <link>https://momentlanes.app/?example=hn-predictions-history</link>
+      <guid isPermaLink="false">0ce47ccab5641434</guid>
+      <pubDate>Tue, 22 Dec 2026 14:47:57 GMT</pubDate>
+      <category>app</category>
+      <description>Hi HN — back in the 2010 decade predictions thread, tlrobinson predicted: &quot;lots of people will make predictions, but we&apos;ll never go back to check and see if they were right.&quot; Looking back at the 16 archived annual HN pre…
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Landline – local Mac MCP hub for iMessage, WhatsApp, email, and calls</title>
+      <link>https://github.com/darkshadoww/landline</link>
+      <guid isPermaLink="false">3435845a4075d4e7</guid>
+      <pubDate>Tue, 22 Dec 2026 14:47:18 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Landline – local Mac MCP hub for iMessage, WhatsApp, email, and calls（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>A benchmark for Libc string/memory functions</title>
+      <link>https://github.com/ClickHouse/libcBench</link>
+      <guid isPermaLink="false">8455acfc2b4fb9c6</guid>
+      <pubDate>Tue, 22 Dec 2026 14:25:01 GMT</pubDate>
+      <category>mcp</category>
+      <description>When switching between different libc implementations, like glibc, musl, llvm-libc, and cosmopolitan-libc, the main problem is the performance of functions like memcpy, memchr, and similar.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>Bento, an IDE for back end devs in agentic coding era, built in Go</title>
+      <link>https://bento.threedots.tech/</link>
+      <guid isPermaLink="false">d4c58abc1add1d9f</guid>
+      <pubDate>Tue, 22 Dec 2026 14:18:34 GMT</pubDate>
+      <category>agent</category>
+      <description>tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all your work in one win…
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Please Stop Talking to Me with AI</title>
+      <link>https://www.404media.co/please-stop-talking-to-me-with-ai/</link>
+      <guid isPermaLink="false">345e6e9e17468fe7</guid>
+      <pubDate>Tue, 22 Dec 2026 14:13:17 GMT</pubDate>
+      <category>app</category>
+      <description>Please Stop Talking to Me with AI
+
+来源：Hacker News · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Tokrim – Rule-based CLI output compactor for coding agents (Rust)</title>
+      <link>https://github.com/devxdh/tokrim</link>
+      <guid isPermaLink="false">0144cd355ec481f7</guid>
+      <pubDate>Tue, 22 Dec 2026 14:12:41 GMT</pubDate>
       <category>chip</category>
-      <description>Congress has sent three chip export control bills to President Donald Trump&apos;s desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.
+      <description>Show HN: Tokrim – Rule-based CLI output compactor for coding agents (Rust)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Endless focus music mixed with voices from Apollo 11 Mission Control</title>
+      <link>https://apollo.rokas.dev/</link>
+      <guid isPermaLink="false">1f651e841a4433eb</guid>
+      <pubDate>Tue, 22 Dec 2026 14:07:34 GMT</pubDate>
+      <category>coding</category>
+      <description>Hi. I made a website that plays background sound for deep focus or just as a background noise. It mixes music generated live in the browser with real voices recorded in Mission Control during Apollo 11.
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”</title>
+      <link>https://www.qbitai.com/2026/12/518871.html</link>
+      <guid isPermaLink="false">32f097ffb203a334</guid>
+      <pubDate>Tue, 22 Dec 2026 14:06:26 GMT</pubDate>
+      <category>llm</category>
+      <description>允悲！
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="false">f3e7113f70edab9f</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 GMT</pubDate>
+      <category>agent</category>
+      <description>An early assessment of Google DeepMind’s built-in security oversight agent.
+
+来源：Google DeepMind · 重要度：63/100</description>
+    </item>
+    <item>
+      <title>Count what your coding agent sends while it waits</title>
+      <link>https://github.com/kamalmosadegh/quota-extractor</link>
+      <guid isPermaLink="false">b1420b7882317a3a</guid>
+      <pubDate>Tue, 22 Dec 2026 13:51:38 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Count what your coding agent sends while it waits（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>ShipCheck by WestLabs – an AI first-time user for your web app</title>
+      <link>https://go.withwest.net/shipcheck/</link>
+      <guid isPermaLink="false">31109c2f0a1763e4</guid>
+      <pubDate>Tue, 22 Dec 2026 13:50:24 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: ShipCheck by WestLabs – an AI first-time user for your web app（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>ChatSpan AI, a desktop chat app for marathon LLM chats</title>
+      <link>https://www.chatspanai.com/</link>
+      <guid isPermaLink="false">9132c99bf2a3002f</guid>
+      <pubDate>Tue, 22 Dec 2026 13:47:26 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: ChatSpan AI, a desktop chat app for marathon LLM chats（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>I made a hobby tactical shooter</title>
+      <link>https://news.ycombinator.com/item?id=51006578</link>
+      <guid isPermaLink="false">de56393e5447d9c3</guid>
+      <pubDate>Tue, 22 Dec 2026 13:45:36 GMT</pubDate>
+      <category>app</category>
+      <description>Never thought this would turn out this well, but dang it, it&apos;s actually pretty fun! Esp for anyone who used to play tactical shooters like SWAT3, SWAT4 and Rainbox Six.
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed</title>
+      <link>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</link>
+      <guid isPermaLink="false">5ea2b5edf09cf9a6</guid>
+      <pubDate>Tue, 22 Dec 2026 13:33:18 GMT</pubDate>
+      <category>app</category>
+      <description>Meta’s Muse faces an antitrust challenge in India just days after its debut.
+
+来源：TechCrunch AI · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>SoundBaton – AirPods auto-switching between a Mac and a Windows PC</title>
+      <link>https://github.com/yuvarajvodiboina/SoundBaton</link>
+      <guid isPermaLink="false">835d4da02d02a827</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:30 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: SoundBaton – AirPods auto-switching between a Mac and a Windows PC（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>AAA Christmas Carol – 3D action RPG built with Three.js</title>
+      <link>https://scrooge.freakified.net/</link>
+      <guid isPermaLink="false">91b784e80c51e889</guid>
+      <pubDate>Tue, 22 Dec 2026 13:32:03 GMT</pubDate>
+      <category>coding</category>
+      <description>I&apos;ve always enjoyed A Christmas Carol by Charles Dickens; I highly recommend reading the original if you haven&apos;t, since it&apos;s both public domain[1] and a very quick read!
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Google admits AI search is making ‘far fewer people’ visit websites</title>
+      <link>https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites</link>
+      <guid isPermaLink="false">4f1781f0ccba0930</guid>
+      <pubDate>Tue, 22 Dec 2026 13:27:18 GMT</pubDate>
+      <category>app</category>
+      <description>Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they&apos;re sourcing information from.
 
 来源：The Verge AI · 重要度：53/100</description>
     </item>
     <item>
-      <title>Rashomon – Autosteer for Claude Code</title>
-      <link>https://github.com/altrace-dev-role/rashomon</link>
-      <guid isPermaLink="false">78d0d1aa139e3591</guid>
-      <pubDate>Mon, 21 Dec 2026 22:58:57 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Rashomon – Autosteer for Claude Code（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>IACR Board Statement on AI and the Future of Open Cryptographic Research</title>
-      <link>https://iacr.org/policy/ai_statement.html</link>
-      <guid isPermaLink="false">df811de4e4c4ee41</guid>
-      <pubDate>Mon, 21 Dec 2026 22:56:11 GMT</pubDate>
-      <category>research</category>
-      <description>IACR Board Statement on AI and the Future of Open Cryptographic Research
-
-来源：Hacker News · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>BLogic MCU – our open-source RISC-V microcontroller</title>
-      <link>https://github.com/BLogic-Microelectronic/BLogic-MCU</link>
-      <guid isPermaLink="false">71fe5a139a3b263b</guid>
-      <pubDate>Mon, 21 Dec 2026 22:54:55 GMT</pubDate>
-      <category>chip</category>
-      <description>Hi HN, we&apos;re two engineering students. We built this chip for TEKNOFEST 2026, a national chip design competition in Turkiye, and open-sourced it afterwards.
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>OpenLeads the new open-source Apollo alternative, no API keys</title>
-      <link>https://github.com/Samyrrrrrr990/openleads</link>
-      <guid isPermaLink="false">8ed0d7ea3f1d4c55</guid>
-      <pubDate>Mon, 21 Dec 2026 22:52:55 GMT</pubDate>
-      <category>oss</category>
-      <description>Hey you! Are you tired of paying $70 a month just to get some emails, and then none of the leads convert? Well, I was too. So I started building OpenLeads in June. You give it your website.
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Email notification fixes on github.com</title>
-      <link>https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/</link>
-      <guid isPermaLink="false">1df8e7d16c05a471</guid>
-      <pubDate>Mon, 21 Dec 2026 22:29:48 GMT</pubDate>
-      <category>oss</category>
-      <description>We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the &quot;Pull Request pushes&quot; email setting.
-
-来源：GitHub Changelog · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Shoji – share your whole macOS screen with chosen apps invisible</title>
-      <link>https://github.com/anton-kirilchuk/shoji</link>
-      <guid isPermaLink="false">025c65a93b2ab3c4</guid>
-      <pubDate>Mon, 21 Dec 2026 22:22:40 GMT</pubDate>
+      <title>Sibillo – open AI harness you can self-host and trust</title>
+      <link>https://github.com/sibillo-ai/sibillo</link>
+      <guid isPermaLink="false">061aad875e3576cc</guid>
+      <pubDate>Tue, 22 Dec 2026 13:19:27 GMT</pubDate>
       <category>app</category>
-      <description>Show HN: Shoji – share your whole macOS screen with chosen apps invisible（Show HN 项目，讨论见 Hacker News）
+      <description>Show HN: Sibillo – open AI harness you can self-host and trust（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Agent-Minecraft, CLI to control Minecraft</title>
-      <link>https://github.com/n1ckoates/agent-minecraft</link>
-      <guid isPermaLink="false">9efcf981827d7537</guid>
-      <pubDate>Mon, 21 Dec 2026 22:10:15 GMT</pubDate>
-      <category>agent</category>
-      <description>Recently, I was using AI to build a Minecraft minigame for me and my friends to play.
-
-来源：Show HN · 重要度：52/100</description>
     </item>
   </channel>
 </rss>
