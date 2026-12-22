@@ -3,40 +3,44 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-21T18:12:04.015Z
+- Updated: 2026-12-22T00:31:25.468Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-22)
 
-本期覆盖 174 条信号、15 个来源，主要分布在AI 应用与产品（78 条）、AI 编程（24 条）、AI Agent（20 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Anthropic。头条聚焦「I hope Anthropic don’t bring an end to our luck」[1]。
+一、前沿能力的供应方式正在分层。OpenAI Voyager 将 GPT-Ada 首先提供给获选企业和研究伙伴[5]，Pi Roam 则以公开 Alpha 和自托管平台推动代理应用[4]。团队应分别核对可访问性、模型成本、运行权限与数据路径，不能仅凭演示判断部署收益。
 
-Covered 174 signals from 15 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Anthropic. Lead story: "I hope Anthropic don’t bring an end to our luck" [1].
+二、代理从软件扩展到物理与创作。NVIDIA 的 Microduck 示例连接指令、仿真和机器人部署[7]，Motionscript 面向人和代理制作动态图形[8]；工具使用与结果验证必须覆盖实际环境，机器人尤需独立安全机制。
+
+三、研究者持续争论模型能力开放与限制[1]。这会影响实验可复现性和供应商选择；对科研案例[9]应区分模型生成的候选、研究者验证和最终发表结果。
+
+Frontier access is splitting between selected Voyager partners [5] and user-controlled agent platforms such as Pi Roam [4]. Agent workflows are extending into robotics [7] and creative production [8], making permissions and real-world validation central. Research openness and restrictions remain contested [1]; candidate scientific results must be separated from independently verified findings [9].
 
 ## Top Signals
 
-1. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) — Hacker News · score 62/100
-2. [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) — Hacker News · score 61/100
-3. [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) — Hacker News · score 59/100
-4. [Earendil releases Pi Roam, an open-source agentic operating system](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) — TechCrunch AI · score 70/100
-5. [Introducing OpenAI Voyager](https://openai.com/index/voyager) — OpenAI Blog · score 63/100
-6. [Vespin – a Slack style workspace for coding agents](https://vespin.dev/) — Show HN · score 60/100
-7. [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — Hugging Face · score 60/100
-8. [Motionscript – open-source motion graphics for humans and AI agents](https://motionscript.dev/) — Show HN · score 62/100
-9. [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — OpenAI Blog · score 61/100
-10. [The next generation of game development](https://openai.com/index/next-generation-game-development) — OpenAI Blog · score 61/100
+1. [Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启 (Opus 5.6 and Sonnet 5.6)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Hacker News · score 84/100
+2. [OpenAI Voyager 邀请合作伙伴试用 GPT-Ada，重点覆盖复杂工程 (Introducing OpenAI Voyager)](https://openai.com/index/voyager) — OpenAI Blog · score 84/100
+3. [Pi Roam 发布公开 Alpha：基于 Pi Durable 的自托管 Agent 应用平台 (Earendil releases Pi Roam, an open-source agentic operating system)](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) — TechCrunch AI · score 84/100
+4. [GitHub Copilot 开启 GPT-Ada 私有预览，覆盖 IDE、CLI 和云代理 (GPT-Ada is now in private preview for GitHub Copilot)](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) — GitHub Changelog · score 72/100
+5. [n8n 2.50.17 改进执行数据流式返回并修复凭据编辑问题 (n8n-io/n8n 发布 n8n@2.50.17)](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17) — GitHub Releases · score 71/100
+6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 68/100
+7. [ffmpeg.wasm 0.13.0 升级 FFmpeg 9，WASM 内存上限提升至 4GB (Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9)](https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0) — Show HN · score 70/100
+8. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) — Hacker News · score 62/100
+9. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — Hacker News · score 66/100
+10. [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/) — The Decoder · score 64/100
 
 ## Trending Open Source Repositories
 
 - [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+25901/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4884 stars (+4019/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1821 stars (+1329/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2497 stars (+1192/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326166 stars (+3150/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 217686 stars (+4358/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 275150 stars (+2735/7d): The agent that grows with you
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 222651 stars (+2179/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 68850 stars (+5761/7d): dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 8815 stars (+5284/7d): Cinematic launch films and motion design from code, directed by your coding agent.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1853 stars (+1361/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+- [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2507 stars (+1202/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326307 stars (+3291/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 12533 stars (+2194/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 
 ## Recent Models
 
