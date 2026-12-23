@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-23T03:39:56.587Z
+- Updated: 2026-12-23T15:59:00.145Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -20,27 +20,27 @@ Access to frontier models is stratifying between broadly available Claude releas
 
 ## Top Signals
 
-1. [langchain-anthropic 1.9.3 支持 Claude 5.6 并修复结构化输出解析 (langchain-ai/langchain 发布 langchain-anthropic==1.9.3)](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — GitHub Releases · score 84/100
-2. [Kimi K3.2 Flash 发布：1M 多模态上下文，API 与权重仍待开放 (Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work)](https://www.kimi.com/en/blog/kimi-k3-2-flash) — Moonshot AI · score 89/100
-3. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — Hacker News · score 61/100
-4. [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — Hacker News · score 63/100
-5. [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) — Hacker News · score 60/100
-6. [Hugging Face 趋势模型 · 2026-12-23](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+1. [langchain-anthropic 1.9.3 支持 Claude 5.6 并修复结构化输出解析 (langchain-ai/langchain 发布 langchain-anthropic==1.9.3)](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — GitHub Releases · score 86/100
+2. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — Hacker News · score 61/100
+3. [Hugging Face 趋势模型 · 2026-12-23](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+4. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — Hacker News · score 60/100
+5. [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html) — Hacker News · score 59/100
+6. [Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/) — The Decoder · score 65/100
 7. [openai/codex 发布 rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) — GitHub Releases · score 65/100
 8. [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind · score 63/100
-9. [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning · score 62/100
-10. [anthropics/claude-code 发布 v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) — GitHub Releases · score 62/100
+9. [anthropics/claude-code 发布 v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) — GitHub Releases · score 62/100
+10. [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning · score 62/100
 
 ## Trending Open Source Repositories
 
 - [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 70609 stars (+7520/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1943 stars (+1451/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
 - [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2605 stars (+1300/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 327300 stars (+3604/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — 42948 stars (+2536/7d): "Vibe-Trading: Your Personal Trading Agent"
 - [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) — 922 stars (+467/7d): Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326962 stars (+3266/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13336 stars (+2997/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — 42532 stars (+2120/7d): "Vibe-Trading: Your Personal Trading Agent"
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+25901/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13652 stars (+3313/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 54612 stars (+2718/7d): 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
 ## Recent Models
 
