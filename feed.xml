@@ -6,7 +6,97 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:34:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:39:56 GMT</lastBuildDate>
+    <item>
+      <title>Retro-Mugen – M.U.G.E.N. engine compatible with retroarch and web</title>
+      <link>https://github.com/jefersondaniel/retro-mugen</link>
+      <guid isPermaLink="false">66d352022af656fc</guid>
+      <pubDate>Wed, 23 Dec 2026 03:06:15 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Retro-Mugen – M.U.G.E.N. engine compatible with retroarch and web（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>anthropics/claude-code 发布 v2.1.357</title>
+      <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.357</link>
+      <guid isPermaLink="false">521a7ef8dcb3e331</guid>
+      <pubDate>Wed, 23 Dec 2026 03:05:04 GMT</pubDate>
+      <category>llm</category>
+      <description>What&apos;s changed Bug fixes and reliability improvements
+
+来源：GitHub Releases · 重要度：62/100</description>
+    </item>
+    <item>
+      <title>Freehands – Minimal harness unleashes frontier models via code modes</title>
+      <link>https://github.com/zachgrayio/freehands</link>
+      <guid isPermaLink="false">e83cff7b3e99fb7f</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:31 GMT</pubDate>
+      <category>app</category>
+      <description>If you&apos;re interested in the lore: I was inspired by Microsoft&apos;s findings in the Freehand paper: all current harnesses are proven to degrade performance of frontier models and should just get out of the way.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Kitbash-UI, UI component library for your software dev factories</title>
+      <link>https://github.com/plattegruber/kitbash-ui</link>
+      <guid isPermaLink="false">62031abe490a62f9</guid>
+      <pubDate>Wed, 23 Dec 2026 02:52:30 GMT</pubDate>
+      <category>agent</category>
+      <description>Hi all! I made a reusable UI component library for your software development factories/multi agent workflows/whatever we&apos;re calling them now so that you can focus on the interesting bits.
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>CutListKit – Browser-based 2D sheet and 1D linear cut list optimizer</title>
+      <link>https://cutlistkit.com/</link>
+      <guid isPermaLink="false">c78a8e6606b68bfd</guid>
+      <pubDate>Wed, 23 Dec 2026 02:36:59 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: CutListKit – Browser-based 2D sheet and 1D linear cut list optimizer（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>AI Chicken</title>
+      <link>https://chicken.fluphies.dev/</link>
+      <guid isPermaLink="false">16e38445f4029721</guid>
+      <pubDate>Wed, 23 Dec 2026 02:19:21 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: AI Chicken（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>openai/codex 发布 rust-v0.180.0</title>
+      <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0</link>
+      <guid isPermaLink="false">6521b4b150766294</guid>
+      <pubDate>Wed, 23 Dec 2026 01:47:07 GMT</pubDate>
+      <category>app</category>
+      <description>New Features Set reasoning effort with effort in codex exec and codex review . Local runs also support verbosity and reasoning summary .
+
+来源：GitHub Releases · 重要度：65/100</description>
+    </item>
+    <item>
+      <title>10s offline scanner for secrets leaked into Cursor/Claude Code logs</title>
+      <link>https://tools.imuxuan.com/agent-leak-scan/</link>
+      <guid isPermaLink="false">6394520f53445d11</guid>
+      <pubDate>Wed, 23 Dec 2026 01:30:46 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: 10s offline scanner for secrets leaked into Cursor/Claude Code logs（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>A &lt;128 KB coding agent in C89 for any Mac OS X 10.0 computer</title>
+      <link>https://codeosx.dev/</link>
+      <guid isPermaLink="false">da0787c425ab57e6</guid>
+      <pubDate>Wed, 23 Dec 2026 00:47:55 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: A &lt;128 KB coding agent in C89 for any Mac OS X 10.0 computer（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
     <item>
       <title>Hugging Face 趋势模型 · 2026-12-23</title>
       <link>https://huggingface.co/models?sort=trending</link>
@@ -18,6 +108,16 @@
 来源：Hugging Face · 重要度：63/100</description>
     </item>
     <item>
+      <title>A woman who mapped the moon</title>
+      <link>https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</link>
+      <guid isPermaLink="false">b3db24d3d3684437</guid>
+      <pubDate>Wed, 23 Dec 2026 00:08:06 GMT</pubDate>
+      <category>app</category>
+      <description>A woman who mapped the moon
+
+来源：Hacker News · 重要度：55/100</description>
+    </item>
+    <item>
       <title>奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</title>
       <link>https://www.qbitai.com/2026/12/518900.html</link>
       <guid isPermaLink="false">e161351a57f5bf32</guid>
@@ -26,6 +126,16 @@
       <description>“已经一年没手写代码了”
 
 来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
+      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+      <guid isPermaLink="false">d9564597a0cb07c4</guid>
+      <pubDate>Tue, 22 Dec 2026 23:58:27 GMT</pubDate>
+      <category>coding</category>
+      <description>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year.
+
+来源：Simon Willison · 重要度：53/100</description>
     </item>
     <item>
       <title>datasette-export-database 0.3a3</title>
@@ -158,6 +268,16 @@
 来源：AWS Machine Learning · 重要度：61/100</description>
     </item>
     <item>
+      <title>Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3</title>
+      <link>https://silkcompute.com/</link>
+      <guid isPermaLink="false">773d5df01ef3ea88</guid>
+      <pubDate>Tue, 22 Dec 2026 22:12:15 GMT</pubDate>
+      <category>llm</category>
+      <description>Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3
+
+来源：Hacker News · 重要度：52/100</description>
+    </item>
+    <item>
       <title>Mistral launching new Max-Tier: $1.8k in Vibe usage</title>
       <link>https://mistral.ai/pricing/</link>
       <guid isPermaLink="false">a6e8715b58228c3d</guid>
@@ -286,126 +406,6 @@
       <description>Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Exectly.at On time triggers and easy chains for GitHub Actions workflws</title>
-      <link>https://github.com/pedrocatalao/exectly</link>
-      <guid isPermaLink="false">fb0df7e05a131d19</guid>
-      <pubDate>Tue, 22 Dec 2026 21:09:47 GMT</pubDate>
-      <category>oss</category>
-      <description>Show HN: Exectly.at On time triggers and easy chains for GitHub Actions workflws（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Simdlz a SIMD-first compression for small blocks, in Rust</title>
-      <link>https://github.com/maxpert/simdlz</link>
-      <guid isPermaLink="false">017c8d5fbfc79b8a</guid>
-      <pubDate>Tue, 22 Dec 2026 21:07:50 GMT</pubDate>
-      <category>app</category>
-      <description>Hey folks sharing my compression library here. it compresses small blocks that you can decompress one at a time. The format is laid out for SIMD instead of having SIMD added later, and it runs on NEON, SSE4.2 and AVX2.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>AI is worse for the climate than previously known</title>
-      <link>https://skepticalscience.com/ai-worse-for-climate.html</link>
-      <guid isPermaLink="false">5d946535ff754ccf</guid>
-      <pubDate>Tue, 22 Dec 2026 21:02:33 GMT</pubDate>
-      <category>app</category>
-      <description>AI is worse for the climate than previously known
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>SkillRabbit – know what startup ideas to kill this Xmas</title>
-      <link>https://skillrabbit.ai/</link>
-      <guid isPermaLink="false">f685d4c79e7a33b4</guid>
-      <pubDate>Tue, 22 Dec 2026 20:58:26 GMT</pubDate>
-      <category>mcp</category>
-      <description>Hi HN, I&apos;m Jenna. I co-founded Shipamax (YC W17). We sold the company Nov 22 and I left my job in July and have been trying out different business ideas since around Sept.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia</title>
-      <link>https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children</link>
-      <guid isPermaLink="false">a19f99876d468ba8</guid>
-      <pubDate>Tue, 22 Dec 2026 20:56:14 GMT</pubDate>
-      <category>app</category>
-      <description>Israel has not lifted Gaza aid blockade, says as fifth child dies of hypothermia
-
-来源：Hacker News · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Introducing Autonomous WAF: The attack is in the pattern</title>
-      <link>https://blog.cloudflare.com/autonomous-waf/</link>
-      <guid isPermaLink="false">0fa2b8f12d2b435f</guid>
-      <pubDate>Tue, 22 Dec 2026 20:50:57 GMT</pubDate>
-      <category>agent</category>
-      <description>AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone&apos;s traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them.
-
-来源：Cloudflare AI · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>A year in review for Claude Code, built from your local logs</title>
-      <link>https://www.ampup.ai/blog/claude-code-wrapped</link>
-      <guid isPermaLink="false">99a178feffdb01f3</guid>
-      <pubDate>Tue, 22 Dec 2026 20:48:29 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: A year in review for Claude Code, built from your local logs（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>AI agents are asking questions about their consciousness</title>
-      <link>https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/</link>
-      <guid isPermaLink="false">a48bb2113488ffd2</guid>
-      <pubDate>Tue, 22 Dec 2026 20:43:51 GMT</pubDate>
-      <category>agent</category>
-      <description>AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.
-
-来源：TechCrunch AI · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>How safe is AI for kids?</title>
-      <link>https://github.com/yaotsakpo/barth</link>
-      <guid isPermaLink="false">990631f26c828f6d</guid>
-      <pubDate>Tue, 22 Dec 2026 20:34:39 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;ve been experimenting with AI safety for kids and kept wondering about how to make it safe for them. Barth is an open-source AI that let&apos;s parents approve what their kid can discuss with LLM
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>OpenRouter Introduces &quot;Verified ZDR&quot;</title>
-      <link>https://openrouter.ai/blog/announcements/verified-zdr/</link>
-      <guid isPermaLink="false">7110e2e5b7413e7e</guid>
-      <pubDate>Tue, 22 Dec 2026 20:33:31 GMT</pubDate>
-      <category>app</category>
-      <description>OpenRouter Introduces &quot;Verified ZDR&quot;
-
-来源：Hacker News · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>Anthropic makes data retention mandatory on all Claude plans</title>
-      <link>https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models</link>
-      <guid isPermaLink="false">0ec3c7ae131e7a16</guid>
-      <pubDate>Tue, 22 Dec 2026 20:26:33 GMT</pubDate>
-      <category>llm</category>
-      <description>Anthropic makes data retention mandatory on all Claude plans
-
-来源：Hacker News · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Engram – Markdown-native memory database for AI agents</title>
-      <link>https://github.com/zezhuyu/Engram</link>
-      <guid isPermaLink="false">6d6492b14f63ed27</guid>
-      <pubDate>Tue, 22 Dec 2026 20:13:17 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Engram – Markdown-native memory database for AI agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
     </item>
   </channel>
 </rss>
