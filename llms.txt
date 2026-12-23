@@ -3,40 +3,44 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-22T16:08:54.654Z
+- Updated: 2026-12-23T00:34:38.726Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-23)
 
-本期覆盖 278 条信号、20 个来源，主要分布在AI 应用与产品（91 条）、AI 大模型（54 条）、AI 编程（42 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、监管。头条聚焦「Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启」[1]。
+一、模型能力与可获得性继续分层。Claude Opus 5.6 和 Sonnet 5.6 已面向多平台推出[1]，GPT-Ada 则通过 Voyager 和 Copilot 私有预览向少数伙伴开放[2][4]。工程选型需要同时比较配额、实际模型版本、数据驻留、延迟和成功任务成本，不能只比较发布会演示。
 
-Covered 278 signals from 20 sources. Top tags: AI 工具、Show HN、Agent、编码助手、监管. Lead story: "Opus 5.6 and Sonnet 5.6" [1].
+二、代理运行环境向持久化和开放数据扩展。Pi Roam 提供自托管 Agent 应用平台[3]，commontraces 鼓励共享真实会话[6]；前者需要治理插件与远程访问，后者则要在公开前核对代码、客户信息和授权，公开后的数据可能被长期复制。
+
+三、监督和评测正成为规模部署前提。AWS 提出用专家标注生产会话校准 LLM 裁判[10]，Google 也关注代理运行时安全监督[9]。团队应保留边界案例、独立人工复核和工具执行日志，而不是只用自动评分或流畅回答衡量效果。
+
+Access to frontier models is stratifying between broadly available Claude releases [1] and limited GPT-Ada previews [2][4]. Self-hosted agent platforms [3] and public trace collections [6] introduce distinct plugin, privacy and provenance requirements. Expert calibration [10] and runtime oversight [9] make evaluation and traceability core deployment concerns.
 
 ## Top Signals
 
-1. [Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启 (Opus 5.6 and Sonnet 5.6)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Hacker News · score 95/100
-2. [OpenAI Voyager 邀请合作伙伴试用 GPT-Ada，重点覆盖复杂工程 (Introducing OpenAI Voyager)](https://openai.com/index/voyager) — OpenAI Blog · score 95/100
-3. [Pi Roam 发布公开 Alpha：基于 Pi Durable 的自托管 Agent 应用平台 (Earendil releases Pi Roam, an open-source agentic operating system)](https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/) — TechCrunch AI · score 90/100
-4. [GitHub Copilot 开启 GPT-Ada 私有预览，覆盖 IDE、CLI 和云代理 (GPT-Ada is now in private preview for GitHub Copilot)](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) — GitHub Changelog · score 83/100
-5. [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) — Hacker News · score 62/100
-6. [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — Hacker News · score 66/100
-7. [langchain-ai/langchain 发布 langchain-anthropic==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — GitHub Releases · score 65/100
-8. [Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning](https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/) — The Decoder · score 64/100
-9. [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind · score 63/100
-10. [Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/) — AWS Machine Learning · score 61/100
+1. [Claude Opus 5.6 与 Sonnet 5.6 发布：价格不变，思考模式始终开启 (Opus 5.6 and Sonnet 5.6)](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — Hacker News · score 96/100
+2. [commontraces 收集真实编码 Agent 轨迹，贡献后以 CC0 公开 (Upload your agent logs to accelerate open-source LLM research)](https://commontraces.org/) — Hacker News · score 77/100
+3. [langchain-anthropic 1.9.3 支持 Claude 5.6 并修复结构化输出解析 (langchain-ai/langchain 发布 langchain-anthropic==1.9.3)](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — GitHub Releases · score 79/100
+4. [Bedrock AgentCore 用生产轨迹构建专家校准集，检查 LLM 裁判偏差 (Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation)](https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/) — AWS Machine Learning · score 76/100
+5. [Claude Opus 5.6 与 Sonnet 5.6 接入 AWS Bedrock 与 Claude Platform on AWS (Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS)](https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/) — AWS Machine Learning · score 76/100
+6. [AWS EFAv5 面向分布式 AI 提升消息速率与网络吞吐 (Introducing EFAv5: Nearly a decade of engineering on AWS Nitro)](https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/) — AWS Machine Learning · score 75/100
+7. [Kimi K3.2 Flash 发布：1M 多模态上下文，API 与权重仍待开放 (Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work)](https://www.kimi.com/en/blog/kimi-k3-2-flash) — Moonshot AI · score 78/100
+8. [StrideKV 通过批次对齐的周期检索减少长上下文解码开销 (StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache)](https://arxiv.org/abs/2612.35527v1) — arXiv · score 75/100
+9. [DexWLA 采用语义规划与高频控制双层架构处理灵巧操作 (DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation)](https://arxiv.org/abs/2612.35449v1) — arXiv · score 72/100
+10. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — Hacker News · score 61/100
 
 ## Trending Open Source Repositories
 
-- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+25901/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 70061 stars (+6972/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 9203 stars (+5672/7d): Cinematic launch films and motion design from code, directed by your coding agent.
-- [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — 4884 stars (+2928/7d): Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 70392 stars (+7303/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 - [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1943 stars (+1451/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
 - [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2605 stars (+1300/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326661 stars (+2965/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13042 stars (+2703/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) — 922 stars (+467/7d): Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 326873 stars (+3177/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+25901/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13261 stars (+2922/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) — 1090 stars (+256/7d): PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex
 
 ## Recent Models
 
