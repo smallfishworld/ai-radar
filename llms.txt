@@ -3,44 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-23T15:59:00.145Z
+- Updated: 2026-12-24T00:36:33.877Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-23)
+## Daily Insight (2026-12-24)
 
-一、模型能力与可获得性继续分层。Claude Opus 5.6 和 Sonnet 5.6 已面向多平台推出[1]，GPT-Ada 则通过 Voyager 和 Copilot 私有预览向少数伙伴开放[2][4]。工程选型需要同时比较配额、实际模型版本、数据驻留、延迟和成功任务成本，不能只比较发布会演示。
+本期覆盖 246 条信号、17 个来源，主要分布在AI 应用与产品（89 条）、AI 大模型（38 条）、AI 编程（35 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、Anthropic。头条聚焦「Claude 5.6 结构化输出新增失败状态：HTTP 200 不等于 JSON 有效」[1]。
 
-二、代理运行环境向持久化和开放数据扩展。Pi Roam 提供自托管 Agent 应用平台[3]，commontraces 鼓励共享真实会话[6]；前者需要治理插件与远程访问，后者则要在公开前核对代码、客户信息和授权，公开后的数据可能被长期复制。
-
-三、监督和评测正成为规模部署前提。AWS 提出用专家标注生产会话校准 LLM 裁判[10]，Google 也关注代理运行时安全监督[9]。团队应保留边界案例、独立人工复核和工具执行日志，而不是只用自动评分或流畅回答衡量效果。
-
-Access to frontier models is stratifying between broadly available Claude releases [1] and limited GPT-Ada previews [2][4]. Self-hosted agent platforms [3] and public trace collections [6] introduce distinct plugin, privacy and provenance requirements. Expert calibration [10] and runtime oversight [9] make evaluation and traceability core deployment concerns.
+Covered 246 signals from 17 sources. Top tags: AI 工具、Show HN、Agent、编码助手、Anthropic. Lead story: "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails" [1].
 
 ## Top Signals
 
-1. [langchain-anthropic 1.9.3 支持 Claude 5.6 并修复结构化输出解析 (langchain-ai/langchain 发布 langchain-anthropic==1.9.3)](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — GitHub Releases · score 86/100
-2. [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) — Hacker News · score 61/100
-3. [Hugging Face 趋势模型 · 2026-12-23](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-4. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — Hacker News · score 60/100
-5. [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html) — Hacker News · score 59/100
-6. [Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/) — The Decoder · score 65/100
-7. [openai/codex 发布 rust-v0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) — GitHub Releases · score 65/100
-8. [Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/) — Google DeepMind · score 63/100
-9. [anthropics/claude-code 发布 v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357) — GitHub Releases · score 62/100
-10. [Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI](https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/) — AWS Machine Learning · score 62/100
+1. [Claude 5.6 结构化输出新增失败状态：HTTP 200 不等于 JSON 有效 (Claude 5.6 kills guaranteed JSON outputs and bills you when it fails)](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) — Hacker News · score 82/100
+2. [GLM-5.4 权重开放：Loop Transformer、特殊许可证及多卡部署门槛 (GLM-5.4 Weights Released)](https://huggingface.co/zai-org/GLM-5.4) — Hacker News · score 83/100
+3. [Codex 0.180.0 为非交互执行加入 effort 控制和长时 MCP 进度 (openai/codex 发布 rust-v0.180.0)](https://github.com/openai/codex/releases/tag/rust-v0.180.0) — GitHub Releases · score 80/100
+4. [FARM 为编译器缺陷检测联合调度 Agent 与 CPU 验证 (FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation)](https://arxiv.org/abs/2612.37731v1) — arXiv · score 74/100
+5. [Freehands 用可插拔 Code Mode 与共享上下文组织编码代理 (Freehands – Minimal harness unleashes frontier models via code modes)](https://github.com/zachgrayio/freehands) — Show HN · score 70/100
+6. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 69/100
+7. [Hugging Face 趋势模型 · 2026-12-23](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+8. [OpenRouter Introduces "Verified ZDR"](https://openrouter.ai/blog/announcements/verified-zdr/) — Hacker News · score 60/100
+9. [Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) — Show HN · score 60/100
+10. [Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/) — The Decoder · score 65/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 70609 stars (+7520/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1943 stars (+1451/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 71486 stars (+8397/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [Bndrwe/bob](https://github.com/Bndrwe/bob) — 3494 stars (+1413/7d): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
 - [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — 2605 stars (+1300/7d): Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 327300 stars (+3604/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — 1943 stars (+1451/7d): Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
 - [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) — 42948 stars (+2536/7d): "Vibe-Trading: Your Personal Trading Agent"
-- [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) — 922 stars (+467/7d): Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13652 stars (+3313/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 - [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) — 54612 stars (+2718/7d): 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13652 stars (+3313/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — 1382 stars (+432/7d): Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.
 
 ## Recent Models
 
