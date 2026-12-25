@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-24T15:54:50.074Z
+- Updated: 2026-12-25T00:30:00.513Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-24)
+## Daily Insight (2026-12-25)
 
-本期覆盖 243 条信号、15 个来源，主要分布在AI 应用与产品（96 条）、AI 编程（36 条）、AI Agent（28 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、Anthropic。头条聚焦「Claude 5.6 结构化输出新增失败状态：HTTP 200 不等于 JSON 有效」[1]。
+本期覆盖 189 条信号、17 个来源，主要分布在AI 应用与产品（71 条）、AI 编程（32 条）、AI Agent（23 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Devin 线上对照：Gemini 4 Neon 相比 Claude Opus 5.5 的完成率变化」[1]。
 
-Covered 243 signals from 15 sources. Top tags: AI 工具、Show HN、Agent、编码助手、Anthropic. Lead story: "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails" [1].
+Covered 189 signals from 17 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Neon vs. Opus: we measured what benchmarks can't tell you" [1].
 
 ## Top Signals
 
-1. [Claude 5.6 结构化输出新增失败状态：HTTP 200 不等于 JSON 有效 (Claude 5.6 kills guaranteed JSON outputs and bills you when it fails)](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) — Hacker News · score 93/100
-2. [GLM-5.4 权重开放：Loop Transformer、特殊许可证及多卡部署门槛 (GLM-5.4 Weights Released)](https://huggingface.co/zai-org/GLM-5.4) — Hacker News · score 94/100
-3. [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) — Hacker News · score 61/100
-4. [Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) — Show HN · score 60/100
-5. [Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/) — The Decoder · score 65/100
-6. [comfyanonymous/ComfyUI 发布 v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — GitHub Releases · score 65/100
-7. [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning · score 61/100
-8. [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/) — AWS Machine Learning · score 61/100
-9. [Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses](https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/) — The Decoder · score 60/100
+1. [Devin 线上对照：Gemini 4 Neon 相比 Claude Opus 5.5 的完成率变化 (Neon vs. Opus: we measured what benchmarks can't tell you)](https://devin.ai/blog/neon-vs-opus) — Hacker News · score 78/100
+2. [ComfyUI v0.50.0：网格节点、Qwen DFlash 与多项硬件修复 (comfyanonymous/ComfyUI 发布 v0.50.0)](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — GitHub Releases · score 76/100
+3. [H2WA：真实网站安全评测显示最强网页 Agent 仍频繁失守 (Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict)](https://arxiv.org/abs/2612.39754v1) — arXiv · score 76/100
+4. [腾讯开放 Hy4.1 flash 权重：220B 总参数、12B 激活并支持 1M 上下文 (Tencent open-sources Hy4.1 flash)](https://github.com/Tencent-Hunyuan/Hy4.1-flash) — Tencent Hunyuan · score 76/100
+5. [科研代理的隐藏保留集：283/300 次运行通过，但需防止反馈泄漏 (A harness for evaluating coding agents that build surrogate models)](https://arxiv.org/abs/2612.39727v1) — arXiv · score 72/100
+6. [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) — Hacker News · score 61/100
+7. [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) — Hacker News · score 60/100
+8. [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/) — AWS Machine Learning · score 61/100
+9. [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/) — AWS Machine Learning · score 61/100
 10. [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/) — AWS Machine Learning · score 58/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 74854 stars (+11765/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 75329 stars (+12240/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 - [Bndrwe/bob](https://github.com/Bndrwe/bob) — 3759 stars (+1678/7d): A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 327731 stars (+3519/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [PycKamil/skyfall](https://github.com/PycKamil/skyfall) — 2495 stars: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 328133 stars (+3524/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) — 2521 stars: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 13994 stars (+3655/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 219185 stars (+3998/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 223668 stars (+2377/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 14167 stars (+3828/7d): Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- [f/prompts.chat](https://github.com/f/prompts.chat) — 181106 stars (+797/7d): f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+- [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) — 2032 stars: Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
+- [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — 38160 stars (+8907/7d): The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
 ## Recent Models
 
