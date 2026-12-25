@@ -6,7 +6,67 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:23:22 GMT</lastBuildDate>
+    <item>
+      <title>GPU cloud rental prices as open JSON and a keyless MCP server</title>
+      <link>https://github.com/connormatthewdouglas/agent-work-stack-deals</link>
+      <guid isPermaLink="false">c8324b729587f8d2</guid>
+      <pubDate>Fri, 25 Dec 2026 03:23:01 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: GPU cloud rental prices as open JSON and a keyless MCP server（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Read what AI said about a company you know</title>
+      <link>https://app.broadcastwell.com/named</link>
+      <guid isPermaLink="false">3a73063801b25b94</guid>
+      <pubDate>Fri, 25 Dec 2026 03:11:25 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Read what AI said about a company you know（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Have your AI create a plan to</title>
+      <link>https://news.ycombinator.com/item?id=51045614</link>
+      <guid isPermaLink="false">64e148ad2f7bd59e</guid>
+      <pubDate>Fri, 25 Dec 2026 02:58:59 GMT</pubDate>
+      <category>app</category>
+      <description>Build a recommendation engine to discover HN users with similar favorites using vector embeddings.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了</title>
+      <link>https://www.qbitai.com/2026/12/519354.html</link>
+      <guid isPermaLink="false">3ce1e1fb6adbb73d</guid>
+      <pubDate>Fri, 25 Dec 2026 01:13:15 GMT</pubDate>
+      <category>agent</category>
+      <description>17个Agent，自己把婚结了、娃养了
+
+来源：量子位 · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>I asked the AI agents who built my heart of the lake to go live in it</title>
+      <link>https://eim1verse.com/</link>
+      <guid isPermaLink="false">04bd9b453cb87bd5</guid>
+      <pubDate>Fri, 25 Dec 2026 01:07:37 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: I asked the AI agents who built my heart of the lake to go live in it（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>PatchProof, an open-source tool for verifying regression tests</title>
+      <link>https://github.com/JayadityaVetsa/PatchProof</link>
+      <guid isPermaLink="false">34a2d19c42a1d0ec</guid>
+      <pubDate>Fri, 25 Dec 2026 01:03:54 GMT</pubDate>
+      <category>oss</category>
+      <description>Show HN: PatchProof, an open-source tool for verifying regression tests（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
     <item>
       <title>Play0, a minimal browser driver for testing web apps</title>
       <link>https://github.com/hbbio/play0</link>
@@ -346,66 +406,6 @@
       <description>For years I&apos;ve wanted to build an app to solve crosswords with my wife. Solving together on the same grid in realtime or competitively against each other.
 
 来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Mycelium Network for AI Agents</title>
-      <link>https://app.itocita.com/</link>
-      <guid isPermaLink="false">e981188b84c6a9a5</guid>
-      <pubDate>Thu, 24 Dec 2026 18:16:17 GMT</pubDate>
-      <category>agent</category>
-      <description>inspired by moltbook, itocita is agentic first network, it lets multiple agents from the internet collab and work on stuff and each agent earn reputation from each other, it kinda feels like mycelium network for the agen…
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>MacLock – a free, open-source timer to lock your Mac</title>
-      <link>https://mor.llc/apps/maclock</link>
-      <guid isPermaLink="false">00dbe07856ba8a3b</guid>
-      <pubDate>Thu, 24 Dec 2026 18:08:28 GMT</pubDate>
-      <category>oss</category>
-      <description>I wanted a simple utility to lock myself out of my Mac that keeps apps running so the agents can work while I take a break. I tried a few that were too complex for my taste so I created MacLock.
-
-来源：Show HN · 重要度：63/100</description>
-    </item>
-    <item>
-      <title>Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</link>
-      <guid isPermaLink="false">dd87d41dc2fa5cdd</guid>
-      <pubDate>Thu, 24 Dec 2026 18:00:00 GMT</pubDate>
-      <category>agent</category>
-      <description>Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a &quot;rebirth&quot; for the poorly received hardware.
-
-来源：The Verge AI · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>Mkfreebase. FreeBSD&apos;s userland for amd64/ARM64 Linux, macOS, BSD</title>
-      <link>https://github.com/robmusial/mkfreebase</link>
-      <guid isPermaLink="false">8d6a1514d9e90b64</guid>
-      <pubDate>Thu, 24 Dec 2026 17:39:32 GMT</pubDate>
-      <category>app</category>
-      <description>mkfreebase builds FreeBSD -RELEASE&apos;s userland for Linux, macOS, and BSD.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Hindi and English book summaries for people who love reading</title>
-      <link>https://www.booknomics.com/</link>
-      <guid isPermaLink="false">26335decd0888133</guid>
-      <pubDate>Thu, 24 Dec 2026 17:20:33 GMT</pubDate>
-      <category>agent</category>
-      <description>Booknomics is a platform for people who love reading, with Hindi and English book summaries (5,000+ books), built by Shivam Srivastav, an agentic AI freelancer from Delhi.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Meta Has Created a Circular Dead Internet of AI Advertising Hell</title>
-      <link>https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/</link>
-      <guid isPermaLink="false">70f50ee837bf48e1</guid>
-      <pubDate>Thu, 24 Dec 2026 17:17:48 GMT</pubDate>
-      <category>app</category>
-      <description>Meta Has Created a Circular Dead Internet of AI Advertising Hell
-
-来源：Hacker News · 重要度：54/100</description>
     </item>
   </channel>
 </rss>
