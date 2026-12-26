@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-26T03:22:52.506Z
+- Updated: 2026-12-26T15:15:28.123Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-26)
 
-本期覆盖 132 条信号、10 个来源，主要分布在AI 应用与产品（63 条）、AI 大模型（16 条）、AI Agent（14 条）。高频技术标签：Show HN、AI 工具、Agent、编码助手、监管。头条聚焦「vLLM 0.36.0：Qwen4 多后端支持与 KV 缓存优化」[1]。
+本期覆盖 136 条信号、10 个来源，主要分布在AI 应用与产品（64 条）、AI 大模型（17 条）、AI Agent（14 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、Anthropic。头条聚焦「vLLM 0.36.0：Qwen4 多后端支持与 KV 缓存优化」[1]。
 
-Covered 132 signals from 10 sources. Top tags: Show HN、AI 工具、Agent、编码助手、监管. Lead story: "vllm-project/vllm 发布 v0.36.0" [1].
+Covered 136 signals from 10 sources. Top tags: AI 工具、Show HN、Agent、编码助手、Anthropic. Lead story: "vllm-project/vllm 发布 v0.36.0" [1].
 
 ## Top Signals
 
-1. [vLLM 0.36.0：Qwen4 多后端支持与 KV 缓存优化 (vllm-project/vllm 发布 v0.36.0)](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — GitHub Releases · score 89/100
-2. [MultiVerse：35 个模拟服务检验 Agent 跨应用任务与追问能力 (Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds)](https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/) — The Decoder · score 87/100
-3. [Omni-CoWork：从会议音视频到工作文件修改仍有明显鸿沟 (AI agents still struggle to turn meeting videos into finished file edits, study shows)](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/) — The Decoder · score 83/100
-4. [Hugging Face 趋势模型 · 2026-12-26](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+1. [vLLM 0.36.0：Qwen4 多后端支持与 KV 缓存优化 (vllm-project/vllm 发布 v0.36.0)](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — GitHub Releases · score 91/100
+2. [Omni-CoWork：从会议音视频到工作文件修改仍有明显鸿沟 (AI agents still struggle to turn meeting videos into finished file edits, study shows)](https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/) — The Decoder · score 85/100
+3. [Hugging Face 趋势模型 · 2026-12-26](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+4. [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only) — Hacker News · score 61/100
 5. [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) — Hacker News · score 59/100
-6. [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only) — Hacker News · score 61/100
-7. [modelcontextprotocol/servers 发布 v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — GitHub Releases · score 69/100
-8. [Jev 1.16](https://typesafe.ai/blog/jev-1-16) — Hacker News · score 58/100
+6. [modelcontextprotocol/servers 发布 v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — GitHub Releases · score 69/100
+7. [Jev 1.16](https://typesafe.ai/blog/jev-1-16) — Hacker News · score 58/100
+8. [Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — Show HN · score 58/100
 9. [Kiri – macOS text editor with SSH, GB files, and live Markdown preview](https://github.com/ErikHellman/kiri/) — Show HN · score 59/100
-10. [langgenius/dify 发布 1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — GitHub Releases · score 65/100
+10. [FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use](https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/) — The Decoder · score 63/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 77927 stars (+12976/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 171903 stars (+4971/7d): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
-- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 11677 stars (+4405/7d): Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 329008 stars (+4076/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [yetone/alma](https://github.com/yetone/alma) — 5117 stars: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) — 1160 stars (+422/7d): Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 219768 stars (+3393/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 61311 stars (+1433/7d): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,…
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 79393 stars (+14442/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 172544 stars (+5612/7d): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 12360 stars (+5088/7d): Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 329436 stars (+4504/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) — 1212 stars (+474/7d): Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 124511 stars (+2391/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [yetone/alma](https://github.com/yetone/alma) — 5957 stars: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 61638 stars (+1760/7d): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,…
 
 ## Recent Models
 
