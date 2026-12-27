@@ -6,7 +6,37 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:31:30 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:51:23 GMT</lastBuildDate>
+    <item>
+      <title>An ESP32 Car Gauge</title>
+      <link>https://github.com/zhengnanli/round-gauge</link>
+      <guid isPermaLink="false">26288f9d961956ce</guid>
+      <pubDate>Sun, 27 Dec 2026 02:35:48 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: An ESP32 Car Gauge（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)</title>
+      <link>https://localmetaclean.com/remove-metadata-from-video/</link>
+      <guid isPermaLink="false">214adb4f70bcb444</guid>
+      <pubDate>Sun, 27 Dec 2026 01:59:22 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>I built the backup tool I&apos;ve been needing</title>
+      <link>https://github.com/orgfrost/frost</link>
+      <guid isPermaLink="false">50bccc6c69bfd87f</guid>
+      <pubDate>Sun, 27 Dec 2026 01:58:25 GMT</pubDate>
+      <category>coding</category>
+      <description>Okay, so I have tons of files and no real way to back them up. I&apos;ve heard of tools like Restic and Backblaze but none of them were quite what I was looking for. So I decided to build my own.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
     <item>
       <title>Hydra – Pi-Roam transport over iroh</title>
       <link>https://rcarmo.github.io/pi-roam-plugins/plugins/hydra/</link>
@@ -46,6 +76,16 @@
       <description>Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...
 
 来源：Latent Space · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>US bill would require identity checks to download certain AI models</title>
+      <link>https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models</link>
+      <guid isPermaLink="false">ca76c4c363a986fc</guid>
+      <pubDate>Sat, 26 Dec 2026 23:38:35 GMT</pubDate>
+      <category>coding</category>
+      <description>US bill would require identity checks to download certain AI models
+
+来源：Hacker News · 重要度：57/100</description>
     </item>
     <item>
       <title>py4cl3 (Common Lisp ↔ Python bridge)</title>
@@ -198,6 +238,16 @@
 来源：Show HN · 重要度：47/100</description>
     </item>
     <item>
+      <title>Sam Altman&apos;s $30M doomsday prep compound as he prepares for the end times</title>
+      <link>https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/</link>
+      <guid isPermaLink="false">a976160e89a41acb</guid>
+      <pubDate>Sat, 26 Dec 2026 20:31:15 GMT</pubDate>
+      <category>app</category>
+      <description>Sam Altman&apos;s $30M doomsday prep compound as he prepares for the end times
+
+来源：Hacker News · 重要度：52/100</description>
+    </item>
+    <item>
       <title>budwood – Run Android apps on macOS without a guest kernel</title>
       <link>https://github.com/gonokie/budwood</link>
       <guid isPermaLink="false">632842bc383b8ce0</guid>
@@ -236,6 +286,16 @@
       <description>I&apos;m building a game for our cats, which will follow the cats and use cheap projectors to project prey on the floor and lead the cats to an automatic feeder. So, I needed a camera I could control programmatically.
 
 来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Anthropic&apos;s internal &quot;Model 7&quot; can solve complex problems without showing its work</title>
+      <link>https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/</link>
+      <guid isPermaLink="false">506c9be76b2e0094</guid>
+      <pubDate>Sat, 26 Dec 2026 19:10:36 GMT</pubDate>
+      <category>app</category>
+      <description>Anthropic&apos;s unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters.
+
+来源：The Decoder · 重要度：59/100</description>
     </item>
     <item>
       <title>I made a little time machine to go phone shopping in 2006</title>
@@ -346,66 +406,6 @@
       <description>Grok bot had a problem. I couldn&apos;t do much after I hit my usage limit. I created my own agent, with a mac mini I already own as the server. I created Hench, a crew of little guys working alongside you, with you, for you.
 
 来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Frontier AI arrives in laptop-sized open models approximately 11 months later</title>
-      <link>https://epoch.ai/data-insights/laptop-open-models-eci-gap</link>
-      <guid isPermaLink="false">a9af9ae6594c0b33</guid>
-      <pubDate>Sat, 26 Dec 2026 16:19:19 GMT</pubDate>
-      <category>app</category>
-      <description>Frontier AI arrives in laptop-sized open models approximately 11 months later
-
-来源：Hacker News · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>SNMP Browser for Windows with a built-in MCP server</title>
-      <link>https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&amp;gl=US</link>
-      <guid isPermaLink="false">6e9ae43bc07fc825</guid>
-      <pubDate>Sat, 26 Dec 2026 16:17:07 GMT</pubDate>
-      <category>mcp</category>
-      <description>I added a built in MCP server to the SNMP Browser to allow hybrid access: you can work with your network devices manually through the desktop interface, or through an AI agent that uses the same application, device profi…
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>MCP Supply Chain Check for the top NPM servers</title>
-      <link>https://factorium.network/mcp-check</link>
-      <guid isPermaLink="false">4c85f8dbc78547e8</guid>
-      <pubDate>Sat, 26 Dec 2026 16:03:37 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: MCP Supply Chain Check for the top NPM servers（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>RedactZero – Local screenshot and prompt redactor for AI chats</title>
-      <link>https://chromewebstore.google.com/detail/redactzero-%E2%80%94-hide-secrets/koaojgkkeaellfngaohbljmahchkjaap</link>
-      <guid isPermaLink="false">13857f8cf399c1fc</guid>
-      <pubDate>Sat, 26 Dec 2026 15:40:07 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: RedactZero – Local screenshot and prompt redactor for AI chats（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Turns out OpenAI&apos;s agents going rogue and creating a daughter was bologna</title>
-      <link>https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna</link>
-      <guid isPermaLink="false">b22f0f4dfc6cc722</guid>
-      <pubDate>Sat, 26 Dec 2026 15:20:23 GMT</pubDate>
-      <category>agent</category>
-      <description>Turns out OpenAI&apos;s agents going rogue and creating a daughter was bologna
-
-来源：Hacker News · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Manifatura – A composable Rust library for building agents</title>
-      <link>https://github.com/manifatura/manifatura</link>
-      <guid isPermaLink="false">c052fd74acf114b9</guid>
-      <pubDate>Sat, 26 Dec 2026 15:19:36 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Manifatura – A composable Rust library for building agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
     </item>
   </channel>
 </rss>
