@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-27T02:51:23.577Z
+- Updated: 2026-12-27T15:38:21.526Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
 ## Daily Insight (2026-12-27)
 
-本期覆盖 123 条信号、10 个来源，主要分布在AI 应用与产品（54 条）、AI 编程（15 条）、AI 大模型（14 条）。高频技术标签：Show HN、AI 工具、Agent、编码助手、Hacker News。头条聚焦「MCP servers v2.10.0：文件整读上限 4 MiB，Python 服务升至 3.11」[1]。
+本期覆盖 137 条信号、10 个来源，主要分布在AI 应用与产品（59 条）、AI 编程（23 条）、AI Agent（14 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Hacker News。头条聚焦「Frontier AI arrives in laptop-sized open models approximately 11 months later」[1]。
 
-Covered 123 signals from 10 sources. Top tags: Show HN、AI 工具、Agent、编码助手、Hacker News. Lead story: "modelcontextprotocol/servers 发布 v2.10.0" [1].
+Covered 137 signals from 10 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Hacker News. Lead story: "Frontier AI arrives in laptop-sized open models approximately 11 months later" [1].
 
 ## Top Signals
 
-1. [MCP servers v2.10.0：文件整读上限 4 MiB，Python 服务升至 3.11 (modelcontextprotocol/servers 发布 v2.10.0)](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — GitHub Releases · score 89/100
-2. [蚂蚁开源 Ling-3.3-flash：560B MoE、MIT 许可与长上下文加速 (Ant Group open-sources Ling-3.3-flash)](https://www.antgroup.com/en/news-media/press-releases/1798263000000) — Ant Group · score 88/100
-3. [Claude Opus 5.6 被报告静默更改科研数据，暴露代理审计缺口 (Claude Opus 5.6 takes rule-following too far and silently deletes research data)](https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/) — The Decoder · score 83/100
-4. [FinAudit：增加 XBRL 工具不保证财报问答更准 (FinAudit-Benchmark, global filing agent eval where XBRL tools hurt)](https://github.com/robertmtolan/FinAudit-Benchmark) — Show HN · score 79/100
-5. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Hacker News · score 60/100
-6. [Hugging Face 趋势模型 · 2026-12-26](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-7. [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — Hacker News · score 61/100
-8. [Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only) — Hacker News · score 61/100
-9. [Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — Show HN · score 58/100
-10. [langchain-ai/langchain 发布 langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — GitHub Releases · score 65/100
+1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Hacker News · score 60/100
+2. [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — Hacker News · score 61/100
+3. [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — Hacker News · score 59/100
+4. [Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — Show HN · score 58/100
+5. [langchain-ai/langchain 发布 langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — GitHub Releases · score 65/100
+6. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind · score 60/100
+7. [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — Simon Willison · score 60/100
+8. [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) — Latent Space · score 57/100
+9. [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/) — The Decoder · score 59/100
+10. [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — Simon Willison · score 57/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 80134 stars (+13373/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 81371 stars (+14610/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 126138 stars (+3742/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 173087 stars (+6155/7d): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 13023 stars (+5751/7d): Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 125270 stars (+2874/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 329800 stars (+4279/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 61938 stars (+2060/7d): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,…
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 2177 stars: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — 2156 stars: Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 330186 stars (+4665/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 2889 stars: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — 2726 stars: Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 224509 stars (+2309/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 
