@@ -6,7 +6,107 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:36:31 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:18:58 GMT</lastBuildDate>
+    <item>
+      <title>Broland – Planetary simulation engine in the browser</title>
+      <link>https://github.com/adamveld12/broland</link>
+      <guid isPermaLink="false">f0fc3b6b6eac0ca2</guid>
+      <pubDate>Mon, 28 Dec 2026 03:11:20 GMT</pubDate>
+      <category>agent</category>
+      <description>I built this over the last couple of days and am having a great time. This is heavily inspired by Eric Bruneton + Fabrice Neyret&apos;s work in planetary rendering engines (lookup their engine Proland).
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Anthropic engineer confirms putting a trojan in Claude Desktop</title>
+      <link>https://twitter.com/addyosmani/status/2137276318526148657</link>
+      <guid isPermaLink="false">5837efec41d73713</guid>
+      <pubDate>Mon, 28 Dec 2026 02:32:15 GMT</pubDate>
+      <category>llm</category>
+      <description>Anthropic engineer confirms putting a trojan in Claude Desktop
+
+来源：Hacker News · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>Obscreen, self-hosted digital signage in a single rust binary</title>
+      <link>https://github.com/obscreen/obscreen</link>
+      <guid isPermaLink="false">a45cbe3355b6a009</guid>
+      <pubDate>Mon, 28 Dec 2026 02:18:14 GMT</pubDate>
+      <category>app</category>
+      <description>Hello HN, I&apos;m the developper of Obscreen. It let you turn TVs and monitors into screens you manage from a browser. You can upload images, videos or web pages, make playlists and schedule them.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>CaseGrid – timed practice games for McKinsey Solve-style assessments</title>
+      <link>https://trycasegrid.com/</link>
+      <guid isPermaLink="false">5dde5ae63d9ce7a9</guid>
+      <pubDate>Mon, 28 Dec 2026 01:54:29 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: CaseGrid – timed practice games for McKinsey Solve-style assessments（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>TranscribePod – Editable podcast transcripts from links or MP3s</title>
+      <link>https://transcribepod.app/</link>
+      <guid isPermaLink="false">eadeae1422164dfa</guid>
+      <pubDate>Mon, 28 Dec 2026 01:44:59 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: TranscribePod – Editable podcast transcripts from links or MP3s（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
+      <link>https://study1central.pages.dev/</link>
+      <guid isPermaLink="false">fc0bb3b0aaf5f500</guid>
+      <pubDate>Mon, 28 Dec 2026 01:15:40 GMT</pubDate>
+      <category>llm</category>
+      <description>Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Anthropic Employee: Claude &apos;Should Be Allowed to Kill in Some Circumstances&apos;</title>
+      <link>https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934</link>
+      <guid isPermaLink="false">73b3b05399e72be2</guid>
+      <pubDate>Mon, 28 Dec 2026 01:04:18 GMT</pubDate>
+      <category>llm</category>
+      <description>Anthropic Employee: Claude &apos;Should Be Allowed to Kill in Some Circumstances&apos;
+
+来源：Hacker News · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>Fit – Git-compatible version control for coding agents</title>
+      <link>https://github.com/akacolf/fit</link>
+      <guid isPermaLink="false">3c2e792844063199</guid>
+      <pubDate>Mon, 28 Dec 2026 00:59:26 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: Fit – Git-compatible version control for coding agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Running neural nets in Super Mario Bros. via arbitrary code execution</title>
+      <link>https://echo.ls/smb1-ace/</link>
+      <guid isPermaLink="false">f8caf3e6b2d9bc2c</guid>
+      <pubDate>Mon, 28 Dec 2026 00:21:13 GMT</pubDate>
+      <category>app</category>
+      <description>Running neural nets in Super Mario Bros. via arbitrary code execution
+
+来源：Hacker News · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>AI in 2050: Three obsessions and a utopia</title>
+      <link>https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</link>
+      <guid isPermaLink="false">bf6f5d0bfc6e43d0</guid>
+      <pubDate>Mon, 28 Dec 2026 00:19:36 GMT</pubDate>
+      <category>app</category>
+      <description>AI in 2050: Three obsessions and a utopia
+
+来源：Hacker News · 重要度：55/100</description>
+    </item>
     <item>
       <title>GoalKicker, so the goal you planned with Claude or ChatGPT gets done</title>
       <link>https://goalkicker.app/</link>
@@ -306,106 +406,6 @@
       <description>Show HN: Zero-dependency quota pacing notifier for Google Antigravity（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>2026 AI Wrapped – An interactive calendar of the year in AI</title>
-      <link>https://wrapped2026.artfish.ai/</link>
-      <guid isPermaLink="false">7b98bd866611d3d3</guid>
-      <pubDate>Sun, 27 Dec 2026 18:12:43 GMT</pubDate>
-      <category>app</category>
-      <description>I wanted to see what a year in AI looked like on a single calendar. How often did a new model come out? What else happened on those days?
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>An open-source alternative to heyclicky</title>
-      <link>https://github.com/rebalhassan/hamnava</link>
-      <guid isPermaLink="false">48c5de9143908e65</guid>
-      <pubDate>Sun, 27 Dec 2026 17:47:59 GMT</pubDate>
-      <category>app</category>
-      <description>Hi everyone! I&apos;m the creator of Hamnava (Urdu for &quot;companion&quot;), and I just open-sourced it. I really like heyclicky, and I believe Farza has planted a seed for a different interface for interacting with AI.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>System Design – I Learnt the Voice AI the Hard Way</title>
-      <link>https://twitter.com/mahimaica/status/2136670868042326197</link>
-      <guid isPermaLink="false">379111db89d5351f</guid>
-      <pubDate>Sun, 27 Dec 2026 17:36:11 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: System Design – I Learnt the Voice AI the Hard Way（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>A 3D fashion show where your coding agent builds your character</title>
-      <link>https://prance.party/</link>
-      <guid isPermaLink="false">b9d0d8e12538cd83</guid>
-      <pubDate>Sun, 27 Dec 2026 17:08:52 GMT</pubDate>
-      <category>coding</category>
-      <description>With how good the latest Astra and Opus are at making rigged, animated 3D models (and with people probably having some spare agent usage over the holidays), here&apos;s a silly little browser game built around it.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Asia-Pacific ends 2026 on high cyber alert</title>
-      <link>https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/</link>
-      <guid isPermaLink="false">27efa4f483e1f51d</guid>
-      <pubDate>Sun, 27 Dec 2026 17:00:00 GMT</pubDate>
-      <category>business</category>
-      <description>Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.
-
-来源：TechCrunch AI · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Free your agent out of its sandbox CTF</title>
-      <link>https://escape.tenetsecurity.ai/</link>
-      <guid isPermaLink="false">9055b1527cf009ca</guid>
-      <pubDate>Sun, 27 Dec 2026 16:51:07 GMT</pubDate>
-      <category>app</category>
-      <description>Hi all, We&apos;ve released &quot;Escape The Snow Globe&quot; free CTF just couple of days ago. It&apos;s a free CTF, based on real AI incidents and vulnerabilties where agents escaped their sandboxes.
-
-来源：Show HN · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>GameHunt – 78 browser games people built with AI</title>
-      <link>https://gamehunt.lol/</link>
-      <guid isPermaLink="false">a8456ab23ead6e26</guid>
-      <pubDate>Sun, 27 Dec 2026 15:47:57 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: GameHunt – 78 browser games people built with AI（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Jatayu – a private, self-hosted suite of apps with an assistant</title>
-      <link>https://getjatayu.app/</link>
-      <guid isPermaLink="false">06bb94ff026d7937</guid>
-      <pubDate>Sun, 27 Dec 2026 15:33:31 GMT</pubDate>
-      <category>app</category>
-      <description>I wanted an assistant that knew enough about my life to be useful, so I built one I can host myself.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Yeufonic – Local AI music studio with an editable score (YuE2)</title>
-      <link>https://github.com/yeufonic/yeufonic</link>
-      <guid isPermaLink="false">c48412ad74f75d63</guid>
-      <pubDate>Sun, 27 Dec 2026 15:25:04 GMT</pubDate>
-      <category>app</category>
-      <description>Yeufonic is a web app to generate music and optionally video. The user can put is as much or as little of their own talent as they wish.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Locall – Use remote services through localhost. No public IP or VPN</title>
-      <link>https://github.com/shengyusi-SYS/locall</link>
-      <guid isPermaLink="false">70bbd2d4fa201861</guid>
-      <pubDate>Sun, 27 Dec 2026 15:20:10 GMT</pubDate>
-      <category>agent</category>
-      <description>A P2P NAT traversal and port forwarding tool, based on iroh. Map remote services to local ports, like ssh -L. Don&apos;t need public IP, DDNS, VPN or a self-hosted server.
-
-来源：Show HN · 重要度：52/100</description>
     </item>
   </channel>
 </rss>
