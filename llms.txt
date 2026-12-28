@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-27T15:38:21.526Z
+- Updated: 2026-12-28T00:36:31.464Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-27)
+## Daily Insight (2026-12-28)
 
-本期覆盖 137 条信号、10 个来源，主要分布在AI 应用与产品（59 条）、AI 编程（23 条）、AI Agent（14 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Hacker News。头条聚焦「Frontier AI arrives in laptop-sized open models approximately 11 months later」[1]。
+本期覆盖 131 条信号、9 个来源，主要分布在AI 应用与产品（61 条）、AI 编程（25 条）、AI Agent（9 条）。高频技术标签：Show HN、AI 工具、编码助手、Agent、Hacker News。头条聚焦「Intel D270 展示 Qwen4 推理：480GB 内存与并发吞吐结果」[1]。
 
-Covered 137 signals from 10 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Hacker News. Lead story: "Frontier AI arrives in laptop-sized open models approximately 11 months later" [1].
+Covered 131 signals from 9 sources. Top tags: Show HN、AI 工具、编码助手、Agent、Hacker News. Lead story: "Intel GPU D270: Software Ready for Evolving AI Models" [1].
 
 ## Top Signals
 
-1. [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — Hacker News · score 60/100
-2. [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — Hacker News · score 61/100
-3. [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — Hacker News · score 59/100
-4. [Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen) — Show HN · score 58/100
-5. [langchain-ai/langchain 发布 langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — GitHub Releases · score 65/100
-6. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind · score 60/100
-7. [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — Simon Willison · score 60/100
-8. [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) — Latent Space · score 57/100
-9. [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/) — The Decoder · score 59/100
-10. [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — Simon Willison · score 57/100
+1. [Intel D270 展示 Qwen4 推理：480GB 内存与并发吞吐结果 (Intel GPU D270: Software Ready for Evolving AI Models)](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) — Hacker News · score 80/100
+2. [Epoch AI 估计 NVIDIA AI 芯片占全球 EUV 产能约 6%–9% (Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023)](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — Hacker News · score 73/100
+3. [LangChain Core 1.9.7：无属性工具参数默认返回空对象 (langchain-ai/langchain 发布 langchain-core==1.9.7)](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — GitHub Releases · score 74/100
+4. [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — Hacker News · score 59/100
+5. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind · score 60/100
+6. [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — Simon Willison · score 60/100
+7. [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) — Latent Space · score 57/100
+8. [Anthropic's internal "Model 7" can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/) — The Decoder · score 59/100
+9. [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — Simon Willison · score 57/100
+10. [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — Simon Willison · score 56/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 81371 stars (+14610/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 126138 stars (+3742/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 81799 stars (+14378/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) — 11297 stars (+2170/7d): Skills, prompts, and scripts used to build and reproduce Gemini model demos
 - [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 173087 stars (+6155/7d): An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 - [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 13023 stars (+5751/7d): Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 330186 stars (+4665/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 2889 stars: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) — 2726 stars: Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 224509 stars (+2309/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 126681 stars (+4174/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 330445 stars (+4638/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [erfanzar/inferrax](https://github.com/erfanzar/inferrax) — 957 stars (+343/7d): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 61938 stars (+2060/7d): Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,…
 
 ## Recent Models
 
