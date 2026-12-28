@@ -3,40 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-28T03:18:58.325Z
+- Updated: 2026-12-28T19:25:27.060Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-28)
+## Daily Insight (2026-12-29)
 
-本期覆盖 130 条信号、9 个来源，主要分布在AI 应用与产品（59 条）、AI 编程（26 条）、AI 大模型（12 条）。高频技术标签：Show HN、AI 工具、编码助手、Agent、Hacker News。头条聚焦「Intel D270 展示 Qwen4 推理：480GB 内存与并发吞吐结果」[1]。
+本期覆盖 161 条信号、14 个来源，主要分布在AI 应用与产品（73 条）、AI 大模型（26 条）、AI 编程（21 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、Hacker News。头条聚焦「Epoch AI 估计 NVIDIA AI 芯片占全球 EUV 产能约 6%–9%」[1]。
 
-Covered 130 signals from 9 sources. Top tags: Show HN、AI 工具、编码助手、Agent、Hacker News. Lead story: "Intel GPU D270: Software Ready for Evolving AI Models" [1].
+Covered 161 signals from 14 sources. Top tags: AI 工具、Show HN、编码助手、Agent、Hacker News. Lead story: "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023" [1].
 
 ## Top Signals
 
-1. [Intel D270 展示 Qwen4 推理：480GB 内存与并发吞吐结果 (Intel GPU D270: Software Ready for Evolving AI Models)](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) — Hacker News · score 88/100
-2. [Epoch AI 估计 NVIDIA AI 芯片占全球 EUV 产能约 6%–9% (Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023)](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — Hacker News · score 79/100
-3. [LangChain Core 1.9.7：无属性工具参数默认返回空对象 (langchain-ai/langchain 发布 langchain-core==1.9.7)](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — GitHub Releases · score 77/100
-4. [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) — Hacker News · score 59/100
-5. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind · score 60/100
-6. [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — Simon Willison · score 60/100
-7. [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) — Latent Space · score 57/100
-8. [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — Simon Willison · score 57/100
-9. [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — Simon Willison · score 56/100
-10. [Tencent's Hy World 3 turns text or images into editable 3D worlds](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/) — The Decoder · score 56/100
+1. [Epoch AI 估计 NVIDIA AI 芯片占全球 EUV 产能约 6%–9% (Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023)](https://epoch.ai/data-insights/nvidia-euv-capacity-share) — Hacker News · score 81/100
+2. [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) — Hacker News · score 65/100
+3. [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — Hacker News · score 62/100
+4. [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 65/100
+5. [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning · score 61/100
+6. [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 61/100
+7. [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) — Google DeepMind · score 60/100
+8. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · score 59/100
+9. [Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/) — AWS Machine Learning · score 57/100
+10. [Users could be liable for what AI agents do, even when they have little control over them](https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/) — The Decoder · score 56/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 82040 stars (+14619/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 83262 stars (+14137/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 128406 stars (+5637/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) — 952 stars (+401/7d): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
 - [google-gemini/demolab](https://github.com/google-gemini/demolab) — 11388 stars (+2261/7d): Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 127044 stars (+4537/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [erfanzar/inferrax](https://github.com/erfanzar/inferrax) — 970 stars (+356/7d): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 330497 stars (+4690/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) — 1245 stars (+75/7d): AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 3388 stars: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 220622 stars (+3370/7d): Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [erfanzar/inferrax](https://github.com/erfanzar/inferrax) — 1036 stars (+422/7d): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 330928 stars (+4532/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 224969 stars (+2175/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 4134 stars: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
 ## Recent Models
 
