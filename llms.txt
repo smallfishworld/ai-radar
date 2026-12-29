@@ -3,46 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-29T04:57:34.458Z
+- Updated: 2026-12-29T16:45:54.796Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-29)
+## Daily Insight (2026-12-30)
 
-代码代理的价值正从单项修复转向理解不完整需求。Senior SWE-bench 使用真实工程任务并同时评估功能与质量，最佳综合成绩仍明显低于最佳功能成绩；但评测采用模型参与的验证与裁判，结果需要结合人工评审理解[6]。工程团队应对同一任务分别度量可运行、符合现有架构和可维护，而不是只看测试是否通过。
+本期覆盖 238 条信号、16 个来源，主要分布在AI 应用与产品（89 条）、AI 编程（38 条）、AI 大模型（28 条）。高频技术标签：AI 工具、Show HN、编码助手、Agent、监管。头条聚焦「Senior SWE-bench：简短需求下功能正确与代码质量差距扩大」[1]。
 
-供给端仍需区分容量与推算。Epoch 估计 NVIDIA 旗舰 AI 芯片在 2026 年占全球约 6%–9% 的 EUV 曝光能力，HBM 是重要因素；这不是芯片收入或晶圆产能占比，且估算依赖良率和未来销售假设[1]。硬件采购不应由单一推算直接推导价格。
-
-未来一至三个月，代理评估更可能纳入需求澄清、记忆来源与工具权限；企业应保存基线、审计模型与工具版本，并用有代表性的内部任务复验。基础设施侧则以实际交期、峰值显存和端到端成本评估多供应商方案。
-
-Senior SWE-bench evaluates underspecified engineering work with both functionality and code quality, using model-assisted verification that still warrants human review [6].
-
-Epoch estimates Nvidia’s flagship AI chips use around 6%–9% of global EUV exposure capacity in 2026, subject to yield and sales assumptions; this is not revenue or wafer share [1]. Over the next one to three months, compare agent quality, permissions and infrastructure costs on representative workloads.
+Covered 238 signals from 16 sources. Top tags: AI 工具、Show HN、编码助手、Agent、监管. Lead story: "Vague prompts are holding your AI coding agent back, new benchmark shows" [1].
 
 ## Top Signals
 
-1. [Senior SWE-bench：简短需求下功能正确与代码质量差距扩大 (Vague prompts are holding your AI coding agent back, new benchmark shows)](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 88/100
-2. [Sand AI 开放 MAGI-2 权重：482B 音视频模型及非商业许可 (Sand AI releases MAGI-2 open weights)](https://github.com/SandAI-org/MAGI-2) — Sand AI · score 85/100
-3. [科研使用 AI 可能推动统计方法趋同，但预注册质量需核验 (AI agents and AI-assisted peer reviews are standardizing statistical methods across science)](https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/) — The Decoder · score 79/100
-4. [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) — Hacker News · score 65/100
-5. [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — Hacker News · score 62/100
-6. [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) — Hacker News · score 60/100
+1. [Senior SWE-bench：简短需求下功能正确与代码质量差距扩大 (Vague prompts are holding your AI coding agent back, new benchmark shows)](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 90/100
+2. [Sand AI 开放 MAGI-2 权重：482B 音视频模型及非商业许可 (Sand AI releases MAGI-2 open weights)](https://github.com/SandAI-org/MAGI-2) — Sand AI · score 87/100
+3. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 71/100
+4. [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — Hacker News · score 62/100
+5. [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — Hacker News · score 62/100
+6. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — Hacker News · score 60/100
 7. [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 65/100
 8. [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning · score 61/100
-9. [Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission) — Show HN · score 55/100
-10. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · score 59/100
+9. [n8n-io/n8n 发布 n8n@2.50.21](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21) — GitHub Releases · score 63/100
+10. [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) — GitHub Blog · score 59/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 83693 stars (+14568/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [yetone/alma](https://github.com/yetone/alma) — 7788 stars (+3527/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 128974 stars (+6205/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 11271 stars (+3998/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 84538 stars (+13929/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [yetone/alma](https://github.com/yetone/alma) — 8012 stars (+3751/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 129898 stars (+6741/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 12553 stars (+5280/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 360430 stars (+7322/7d): Skills for Real Engineers. Straight from my .agents directory.
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331552 stars (+4252/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [erfanzar/inferrax](https://github.com/erfanzar/inferrax) — 1036 stars (+422/7d): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
-- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 64914 stars (+983/7d): Chrome DevTools for coding agents
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331187 stars (+4791/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 225109 stars (+2315/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 225394 stars (+2033/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 
