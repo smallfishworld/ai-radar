@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-29T00:34:42.979Z
+- Updated: 2026-12-29T04:57:34.458Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -22,27 +22,27 @@ Epoch estimates Nvidia’s flagship AI chips use around 6%–9% of global EUV ex
 
 ## Top Signals
 
-1. [Senior SWE-bench：简短需求下功能正确与代码质量差距扩大 (Vague prompts are holding your AI coding agent back, new benchmark shows)](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 81/100
-2. [Sand AI 开放 MAGI-2 权重：482B 音视频模型及非商业许可 (Sand AI releases MAGI-2 open weights)](https://github.com/SandAI-org/MAGI-2) — Sand AI · score 78/100
-3. [科研使用 AI 可能推动统计方法趋同，但预注册质量需核验 (AI agents and AI-assisted peer reviews are standardizing statistical methods across science)](https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/) — The Decoder · score 73/100
-4. [39 款 OCR 引擎、93 份真实文档：文字和表格应分开评测 (Benchmarking VLMs, APIs, Pipelines against small OCR models)](https://ilsilfverskiold.github.io/ocr-engine-evaluation/) — Show HN · score 74/100
-5. [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) — Hacker News · score 65/100
-6. [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — Hacker News · score 62/100
-7. [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) — Hacker News · score 60/100
-8. [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 65/100
-9. [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning · score 61/100
+1. [Senior SWE-bench：简短需求下功能正确与代码质量差距扩大 (Vague prompts are holding your AI coding agent back, new benchmark shows)](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 88/100
+2. [Sand AI 开放 MAGI-2 权重：482B 音视频模型及非商业许可 (Sand AI releases MAGI-2 open weights)](https://github.com/SandAI-org/MAGI-2) — Sand AI · score 85/100
+3. [科研使用 AI 可能推动统计方法趋同，但预注册质量需核验 (AI agents and AI-assisted peer reviews are standardizing statistical methods across science)](https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/) — The Decoder · score 79/100
+4. [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) — Hacker News · score 65/100
+5. [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) — Hacker News · score 62/100
+6. [Geoffrey Hinton wants open weights banned](https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban) — Hacker News · score 60/100
+7. [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 65/100
+8. [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) — AWS Machine Learning · score 61/100
+9. [Stem Fission, a new music source separation model](https://github.com/facebookresearch/stem-fission) — Show HN · score 55/100
 10. [6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/) — Google AI Blog · score 59/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 83396 stars (+14271/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [yetone/alma](https://github.com/yetone/alma) — 7675 stars (+3414/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 83693 stars (+14568/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [yetone/alma](https://github.com/yetone/alma) — 7788 stars (+3527/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 128974 stars (+6205/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 11271 stars (+3998/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 - [erfanzar/inferrax](https://github.com/erfanzar/inferrax) — 1036 stars (+422/7d): Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 128617 stars (+5848/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 10724 stars (+3451/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331063 stars (+4667/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [context-dot-dev/slopsans](https://github.com/context-dot-dev/slopsans) — 758 stars (+203/7d): An OpenType font that underlines AI clichés as you type. Try it locally in your browser.
-- [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) — 958 stars (+407/7d): deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 64914 stars (+983/7d): Chrome DevTools for coding agents
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331187 stars (+4791/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 225109 stars (+2315/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## Recent Models
 

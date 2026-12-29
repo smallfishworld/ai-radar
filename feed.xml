@@ -6,7 +6,137 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:34:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:57:34 GMT</lastBuildDate>
+    <item>
+      <title>Efimera – I wrote an OS to run Python</title>
+      <link>https://utilitar.io/efimera</link>
+      <guid isPermaLink="false">8a1f7bd011f6e77b</guid>
+      <pubDate>Tue, 29 Dec 2026 04:56:46 GMT</pubDate>
+      <category>app</category>
+      <description>Hello folks, Since 2020 I&apos;ve been playing around with homebrew OS development. Now, I decided to write a unikernel from scratch, in modern C++26, and try to see if I can make a product out of it.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator</title>
+      <link>https://github.com/HearthCraft-Dev/hearthcraft</link>
+      <guid isPermaLink="false">f9ad6cc4f994104e</guid>
+      <pubDate>Tue, 29 Dec 2026 04:53:48 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Bringing AAA-style HTN and Utility AI to a 20-year-old WoW emulator（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Distributed AI Inference</title>
+      <link>https://teale.com/</link>
+      <guid isPermaLink="false">47433733a54770bb</guid>
+      <pubDate>Tue, 29 Dec 2026 04:39:17 GMT</pubDate>
+      <category>coding</category>
+      <description>I&apos;ve been working on this since earlier this year (2026) starting from the OpenClaw days when we weren&apos;t sure if Claude would continue allowing us to use our subscriptions.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Room EQ with Gradient Descent</title>
+      <link>https://github.com/zhengnanli/roompeq</link>
+      <guid isPermaLink="false">eac1bdccdb80268c</guid>
+      <pubDate>Tue, 29 Dec 2026 04:35:23 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Room EQ with Gradient Descent（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>AntiTox Code VS Code extension is live: AI coding agents in your editor</title>
+      <link>https://github.com/Spidertox-Labs/Antitox-vscode-extension</link>
+      <guid isPermaLink="false">426d0077317d8e52</guid>
+      <pubDate>Tue, 29 Dec 2026 04:15:03 GMT</pubDate>
+      <category>coding</category>
+      <description>AntiTox Code (formerly Intelli AI) VS Code extension is now live on the Marketplace.
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Wordle2 – Free Wordle Unlimited with 5-letter puzzles</title>
+      <link>https://wordle2.org/</link>
+      <guid isPermaLink="false">e9167330342fffe8</guid>
+      <pubDate>Tue, 29 Dec 2026 03:21:06 GMT</pubDate>
+      <category>app</category>
+      <description>Wordle2 is a free unlimited Wordle: play as many 5-letter puzzles as you like, with no daily limit, plus stats and streaks. Feedback welcome!
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Chorus Review – multimodal review to solve the code review bottleneck</title>
+      <link>https://buildwithchorus.com/review</link>
+      <guid isPermaLink="false">3b6b4ddcb94e5e6a</guid>
+      <pubDate>Tue, 29 Dec 2026 03:15:26 GMT</pubDate>
+      <category>multimodal</category>
+      <description>Hi HN - I&apos;m Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>Cowork.fm – Eight strangers, one radio station, a new room every day</title>
+      <link>https://cowork.fm/</link>
+      <guid isPermaLink="false">74625648f8817eb8</guid>
+      <pubDate>Tue, 29 Dec 2026 02:32:05 GMT</pubDate>
+      <category>app</category>
+      <description>An experiment in recreating the feeling of working in a café, online. Up to eight people matched daily. Shared music, daily updates and optional chat. Familiar faces over time.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Lyricist - A beautiful, minimal music player for Mac</title>
+      <link>https://saarthurr.github.io/lyricist/</link>
+      <guid isPermaLink="false">4d67b2236c8bb8ba</guid>
+      <pubDate>Tue, 29 Dec 2026 02:03:36 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Lyricist - A beautiful, minimal music player for Mac（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Branchweft – Interactive PR delta viewer after a rebase</title>
+      <link>https://metraflaxtech-png.github.io/branchweft/review.html</link>
+      <guid isPermaLink="false">3c6b0e0c591477a9</guid>
+      <pubDate>Tue, 29 Dec 2026 02:01:16 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Branchweft – Interactive PR delta viewer after a rebase（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Jet.fish – A GPU-accelerated terminal emulator in Rust and wgpu</title>
+      <link>https://github.com/pindash-io/jet.fish</link>
+      <guid isPermaLink="false">36a9225679493f96</guid>
+      <pubDate>Tue, 29 Dec 2026 01:49:59 GMT</pubDate>
+      <category>chip</category>
+      <description>1. Calloop + rustix + winit: event loop, PTY and windowing, 2. fearless_simd + vtty: protocol parsing, SIMD acceleration (zero unsafe, no_std) 3.
+
+来源：Show HN · 重要度：54/100</description>
+    </item>
+    <item>
+      <title>Samizdat – A two-player card game played with standard playing cards</title>
+      <link>https://stomatopoda-arcade.github.io/samizdat/</link>
+      <guid isPermaLink="false">be9eaf577c00808e</guid>
+      <pubDate>Tue, 29 Dec 2026 01:49:39 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Samizdat – A two-player card game played with standard playing cards（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Mantle – bare-metal systems programming</title>
+      <link>https://mantlelang.com/</link>
+      <guid isPermaLink="false">9cd595e43080d100</guid>
+      <pubDate>Tue, 29 Dec 2026 01:01:48 GMT</pubDate>
+      <category>coding</category>
+      <description>Thought, &quot;why not build a language specifically for creating kernels, drivers, etc?&quot; Now it exists. Speed, safety, and fun.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
     <item>
       <title>Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
       <link>https://omalled.com/projects/apps/uncraq/</link>
@@ -56,6 +186,16 @@
       <description>Hi! A few months ago I became a little obsessed with the idea of finding something that humans can intuitively understand in a few seconds that AI and conventional programming struggle with.
 
 来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>American companies must protect &apos;open-weight&apos; AI from regulatory capture</title>
+      <link>https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/</link>
+      <guid isPermaLink="false">85d71fbcc7e82786</guid>
+      <pubDate>Mon, 28 Dec 2026 23:38:45 GMT</pubDate>
+      <category>app</category>
+      <description>American companies must protect &apos;open-weight&apos; AI from regulatory capture
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>Shoji – multi-machine visual terminal multiplexor</title>
@@ -218,6 +358,16 @@
 来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
+      <title>LLMs compel us to do more and more, faster and faster, less and less well</title>
+      <link>https://www.pnas.org/doi/10.1073/pnas.2625657124</link>
+      <guid isPermaLink="false">8cc37f46e2298f0d</guid>
+      <pubDate>Mon, 28 Dec 2026 20:56:14 GMT</pubDate>
+      <category>llm</category>
+      <description>LLMs compel us to do more and more, faster and faster, less and less well
+
+来源：Hacker News · 重要度：51/100</description>
+    </item>
+    <item>
       <title>Conway&apos;s Game of Life as a small village</title>
       <link>https://maratmingazov.github.io/conway-village/</link>
       <guid isPermaLink="false">35f9bdddda912198</guid>
@@ -256,156 +406,6 @@
       <description>Regulators Blamed Brain Injuries Related to Six Flags&apos; Roller Coaster on Riders
 
 来源：Hacker News · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>Kalino – A 10 MB open-source alternative to OpenAI Skydive</title>
-      <link>https://github.com/anycua/kalino</link>
-      <guid isPermaLink="false">b1e95f538e73bb64</guid>
-      <pubDate>Mon, 28 Dec 2026 20:35:45 GMT</pubDate>
-      <category>coding</category>
-      <description>Hi HN, two weeks ago, OpenAI released Skydive. It&apos;s really powerful and amazing, I think. But it&apos;s also expensive. Even people like my friends with a 500 USD plan cannot use it freely.
-
-来源：Show HN · 重要度：58/100</description>
-    </item>
-    <item>
-      <title>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</title>
-      <link>https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/</link>
-      <guid isPermaLink="false">c7432ebaf23457e8</guid>
-      <pubDate>Mon, 28 Dec 2026 20:33:01 GMT</pubDate>
-      <category>business</category>
-      <description>As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
-
-来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Weight-space pruning - LLM agents prune models by editing weights</title>
-      <link>https://research.bioscope.ai/posts/agentic-weight-space-pruning/</link>
-      <guid isPermaLink="false">25041774336939b3</guid>
-      <pubDate>Mon, 28 Dec 2026 20:29:28 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Weight-space pruning - LLM agents prune models by editing weights（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
-      <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
-      <guid isPermaLink="false">c47fdff204bd3463</guid>
-      <pubDate>Mon, 28 Dec 2026 20:15:36 GMT</pubDate>
-      <category>llm</category>
-      <description>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI
-
-来源：Hacker News · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Vimdaily, practice Vim-motions daily</title>
-      <link>https://www.vimdaily.dev/</link>
-      <guid isPermaLink="false">69571494c2a19f3c</guid>
-      <pubDate>Mon, 28 Dec 2026 20:13:38 GMT</pubDate>
-      <category>coding</category>
-      <description>This project was inspired by VimGolf and the genre of daily browser games.
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Prompt Compressor - an MCP server that cuts ~20% of prompt tokens</title>
-      <link>https://github.com/Stason1985/prompt-compressor</link>
-      <guid isPermaLink="false">df12c9a364133e87</guid>
-      <pubDate>Mon, 28 Dec 2026 20:06:41 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: Prompt Compressor - an MCP server that cuts ~20% of prompt tokens（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Hen – Modern, Safe, System Programming Language</title>
-      <link>https://henlang.github.io/Manual/</link>
-      <guid isPermaLink="false">e3b9745502006c83</guid>
-      <pubDate>Mon, 28 Dec 2026 20:05:37 GMT</pubDate>
-      <category>coding</category>
-      <description>I&apos;m Alrick.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Denkink – the smoothest infinite canvas on the Mac, P2P and with agents</title>
-      <link>https://denkink.app/</link>
-      <guid isPermaLink="false">d1c639bf46b59b3a</guid>
-      <pubDate>Mon, 28 Dec 2026 20:02:24 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>The Mind of a DeepSeek Engineer</title>
-      <link>https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer</link>
-      <guid isPermaLink="false">e2333778a8808a27</guid>
-      <pubDate>Mon, 28 Dec 2026 19:51:59 GMT</pubDate>
-      <category>llm</category>
-      <description>The Mind of a DeepSeek Engineer
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>MCP Trust Lens – Static capability and rug-pull scanner for MCP servers</title>
-      <link>https://pabloian92.github.io/mcp-trust-lens/</link>
-      <guid isPermaLink="false">f927c87ea65eb260</guid>
-      <pubDate>Mon, 28 Dec 2026 19:51:08 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: MCP Trust Lens – Static capability and rug-pull scanner for MCP servers（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Still Baby Sitting your agents?</title>
-      <link>https://github.com/traccia-ai/traccia-py</link>
-      <guid isPermaLink="false">10c0b996263cf57c</guid>
-      <pubDate>Mon, 28 Dec 2026 19:41:32 GMT</pubDate>
-      <category>coding</category>
-      <description>Traccia lets your agents do more, without losing control. Please check our open sourced sdk and provide your feedback.
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>PinMCP – Local SHA-256 lockfile, MCP03 scanner, and STDIO proxy for MCP</title>
-      <link>https://github.com/rohandhar6824-debug/pinmcp</link>
-      <guid isPermaLink="false">dc31fc9b0583fda1</guid>
-      <pubDate>Mon, 28 Dec 2026 19:18:53 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: PinMCP – Local SHA-256 lockfile, MCP03 scanner, and STDIO proxy for MCP（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Sup.horse – no-signup voice rooms for bad internet</title>
-      <link>https://sup.horse/hall/1hackernews1bbg4xx3anf3zj6</link>
-      <guid isPermaLink="false">99075bae18ef6ce1</guid>
-      <pubDate>Mon, 28 Dec 2026 19:04:10 GMT</pubDate>
-      <category>app</category>
-      <description>I kinda hate work calls, but even more I hate the fact that in 2026 we still spend the first minute of calls on &quot;can you hear me?
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>An Open Radio for all ESP-32</title>
-      <link>https://github.com/simantic-dev/esp-open-radio</link>
-      <guid isPermaLink="false">12549ecd6354b0b5</guid>
-      <pubDate>Mon, 28 Dec 2026 19:01:41 GMT</pubDate>
-      <category>chip</category>
-      <description>Hi! been a big fan of ESP32s since I learned bluetooth back in 2022. It was always pico, esp32, and nordic chips that I would play around for bluetooth and wifi for my projects.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>A 3D map of RSS/Atom topics</title>
-      <link>https://feedrule.github.io/indexer/topics</link>
-      <guid isPermaLink="false">1b193d09c04b331e</guid>
-      <pubDate>Mon, 28 Dec 2026 19:01:16 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: A 3D map of RSS/Atom topics（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：51/100</description>
     </item>
   </channel>
 </rss>
