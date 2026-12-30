@@ -3,7 +3,7 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-30T00:31:25.725Z
+- Updated: 2026-12-30T03:44:08.438Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
@@ -20,27 +20,27 @@ MAGI-2 releases a 482B-total, 27B-active audio-video model with noncommercial li
 
 ## Top Signals
 
-1. [Senior SWE-bench：简短需求下功能正确与代码质量差距扩大 (Vague prompts are holding your AI coding agent back, new benchmark shows)](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/) — The Decoder · score 91/100
-2. [MiniCPM-o 5.5 开放权重：35B 总参数、3B 激活的实时多模态模型 (MiniCPM-o 5.5 open weights)](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md) — OpenBMB · score 75/100
-3. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 74/100
-4. [LexA：把大规模词法适配参数放在 CPU，降低 GPU 微调压力 (LexA: Scaling Language Model Adaptation Beyond GPU Memory)](https://arxiv.org/abs/2612.45385v1) — arXiv · score 77/100
-5. [LangGraph Postgres Checkpointer 3.3.1 支持清理含 DeltaChannel 的线程 (langchain-ai/langgraph 发布 checkpointpostgres==3.3.1)](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) — GitHub Releases · score 73/100
-6. [PROVE 用概率逻辑汇总视觉事实，缓解多步视觉问答误差 (Probabilistic Reasoning Over Visual Evidence for Compositional VQA)](https://arxiv.org/abs/2612.45335v1) — arXiv · score 72/100
-7. [Reelvolve 用可执行策略与场景代理迭代视频生成工作流 (Reelvolve: Recursively Self-Evolving Code-Video Agents)](https://arxiv.org/abs/2612.45391v1) — arXiv · score 66/100
-8. [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — Hacker News · score 62/100
-9. [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) — Hacker News · score 60/100
-10. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — Hacker News · score 60/100
+1. [MiniCPM-o 5.5 开放权重：35B 总参数、3B 激活的实时多模态模型 (MiniCPM-o 5.5 open weights)](https://github.com/OpenBMB/MiniCPM-o/blob/main/docs/minicpm_o5dot5_en.md) — OpenBMB · score 84/100
+2. [LangGraph Postgres Checkpointer 3.3.1 支持清理含 DeltaChannel 的线程 (langchain-ai/langgraph 发布 checkpointpostgres==3.3.1)](https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1) — GitHub Releases · score 77/100
+3. [n8n-io/n8n 发布 v2](https://github.com/n8n-io/n8n/releases/tag/v2) — GitHub Releases · score 75/100
+4. [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) — Hacker News · score 62/100
+5. [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) — Hacker News · score 60/100
+6. [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) — Hacker News · score 60/100
+7. [Hugging Face 趋势模型 · 2026-12-30](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
+8. [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — Simon Willison · score 63/100
+9. [n8n-io/n8n 发布 n8n@2.50.21](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21) — GitHub Releases · score 63/100
+10. [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) — GitHub Blog · score 59/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 84734 stars (+14125/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 4948 stars (+3531/7d): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-- [yetone/alma](https://github.com/yetone/alma) — 8036 stars (+3775/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 130238 stars (+7081/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 13004 stars (+5731/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 23769 stars (+4723/7d): 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331739 stars (+4439/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 277504 stars (+1830/7d): The agent that grows with you
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 84924 stars (+14315/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 5011 stars (+3594/7d): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [yetone/alma](https://github.com/yetone/alma) — 8089 stars (+3828/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 13395 stars (+6122/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 130491 stars (+7334/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 23974 stars (+4928/7d): 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
+- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 331808 stars (+4508/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 277607 stars (+1933/7d): The agent that grows with you
 
 ## Recent Models
 

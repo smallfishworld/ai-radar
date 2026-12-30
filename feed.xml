@@ -6,7 +6,127 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:31:25 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:44:08 GMT</lastBuildDate>
+    <item>
+      <title>Hugging Face 趋势模型 · 2026-12-30</title>
+      <link>https://huggingface.co/models?sort=trending</link>
+      <guid isPermaLink="false">e5dec029d37edeb1</guid>
+      <pubDate>Wed, 30 Dec 2026 03:44:10 GMT</pubDate>
+      <category>llm</category>
+      <description>2026-12-30 Hugging Face 趋势榜前 6 个模型：1. TelegramMessenger/TinyASR · ♥ 2,057 · 0 次下载；2. zai-org/GLM-5.4 · ♥ 1,348 · 19,682 次下载；3. FermionResearch/Neutrino-2 · ♥ 1,024 · 17,366 次下载；4.
+
+来源：Hugging Face · 重要度：63/100</description>
+    </item>
+    <item>
+      <title>Wikis.ai – Ask once and compare answers from leading AI models</title>
+      <link>https://www.wikis.ai/</link>
+      <guid isPermaLink="false">3ba817ebb211e9df</guid>
+      <pubDate>Wed, 30 Dec 2026 03:18:30 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Wikis.ai – Ask once and compare answers from leading AI models（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>ProvenChance, A new Lean library for randomized algorithms</title>
+      <link>https://github.com/facebookresearch/ProvenChance</link>
+      <guid isPermaLink="false">6cd5c664d0de3d7c</guid>
+      <pubDate>Wed, 30 Dec 2026 03:04:51 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: ProvenChance, A new Lean library for randomized algorithms（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>PulseAgent AX Audit – Free check if AI agents can parse your site</title>
+      <link>https://pulseagent.io/leaderboard</link>
+      <guid isPermaLink="false">8d6ce4608739b395</guid>
+      <pubDate>Wed, 30 Dec 2026 02:49:59 GMT</pubDate>
+      <category>agent</category>
+      <description>Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months</title>
+      <link>https://soullessmusic.com/articles/biggest-ai-artists-december-2026</link>
+      <guid isPermaLink="false">677072b70fbe5c4e</guid>
+      <pubDate>Wed, 30 Dec 2026 02:47:06 GMT</pubDate>
+      <category>app</category>
+      <description>AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server</title>
+      <link>https://github.com/uniteonline/ru-open-skydive</link>
+      <guid isPermaLink="false">a9d05d14cdb137c7</guid>
+      <pubDate>Wed, 30 Dec 2026 02:05:40 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>VG – A heterogeneous parallel language for CPUs and GPUs</title>
+      <link>https://github.com/Kaiyao-Ge/vg-api</link>
+      <guid isPermaLink="false">84d3c944d6fb9d0e</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:08 GMT</pubDate>
+      <category>chip</category>
+      <description>Hi HN, I&apos;m developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.
+
+来源：Show HN · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>Sprikel-Game-Craft – Zero-dep 2D normals, 2.5D stacks and 44.1kHz SFX</title>
+      <link>https://github.com/sprikel/sprikel-game-craft</link>
+      <guid isPermaLink="false">bd97048bdfb6c894</guid>
+      <pubDate>Wed, 30 Dec 2026 01:38:15 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Sprikel-Game-Craft – Zero-dep 2D normals, 2.5D stacks and 44.1kHz SFX（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="false">1651f3127d97653f</guid>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 GMT</pubDate>
+      <category>llm</category>
+      <description>Using OpenAI&apos;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I&apos;ve ever had.
+
+来源：Simon Willison · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Didakt – Search papers and read PDFs in your terminal</title>
+      <link>https://github.com/hexaquarks/didakt</link>
+      <guid isPermaLink="false">93bcdc0843275904</guid>
+      <pubDate>Wed, 30 Dec 2026 01:26:26 GMT</pubDate>
+      <category>research</category>
+      <description>I like keeping up with AI research and occasionally read papers on astrophysics and philosophy.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid isPermaLink="false">01bbc1661e753794</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 GMT</pubDate>
+      <category>coding</category>
+      <description>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties.
+
+来源：Simon Willison · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Training a neural network to beat me at Star Realms</title>
+      <link>https://jessefredrickson.medium.com/star-realms-ai-2ea33e2fb5e9</link>
+      <guid isPermaLink="false">2bbe431702c4bd3e</guid>
+      <pubDate>Wed, 30 Dec 2026 00:40:39 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Training a neural network to beat me at Star Realms（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>OpenFigma MCP – Let any AI agent read and edit your Figma designs</title>
       <link>https://github.com/mishafyi/OpenFigma-MCP</link>
@@ -86,6 +206,16 @@
       <description>Show HN: Kalamus – AI ePub translator that preserves original layout（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit</title>
+      <link>https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/</link>
+      <guid isPermaLink="false">30e8fd0ce7e2a2a2</guid>
+      <pubDate>Tue, 29 Dec 2026 22:54:00 GMT</pubDate>
+      <category>app</category>
+      <description>Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work</title>
@@ -276,136 +406,6 @@
       <description>XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.
 
 来源：TechCrunch AI · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Anthropic Is Sorry</title>
-      <link>https://twitter.com/AutismCapital/status/2138002516294148484</link>
-      <guid isPermaLink="false">a412b3475ce56959</guid>
-      <pubDate>Tue, 29 Dec 2026 20:06:13 GMT</pubDate>
-      <category>app</category>
-      <description>Anthropic Is Sorry
-
-来源：Hacker News · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Proofsheet – open-source agentic video editing</title>
-      <link>https://proofsheet.cc/</link>
-      <guid isPermaLink="false">4f1a0fdb4883b762</guid>
-      <pubDate>Tue, 29 Dec 2026 20:03:03 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Proofsheet – open-source agentic video editing（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：57/100</description>
-    </item>
-    <item>
-      <title>MouseGesture Switch macOS Spaces with a right-click drag (native Swift)</title>
-      <link>https://github.com/KUNAL8797/mouse-gesture</link>
-      <guid isPermaLink="false">248b68d6ae6042a7</guid>
-      <pubDate>Tue, 29 Dec 2026 19:59:09 GMT</pubDate>
-      <category>app</category>
-      <description>how HN: MouseGesture – Switch macOS Spaces with a right-click drag (native Swift)
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Self-hosted archive for all your AI chats, instantly searchable</title>
-      <link>https://github.com/ameesme/fiche</link>
-      <guid isPermaLink="false">d4580fef1c2128d6</guid>
-      <pubDate>Tue, 29 Dec 2026 19:53:18 GMT</pubDate>
-      <category>coding</category>
-      <description>For sake of data portability across LLM-providers, and to prevent them lingering on to years of my conversations with them, I built a place to keep all my chats and make them easily searchable.
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Stop giving your coding agent the same correction</title>
-      <link>https://github.com/bcmyguest/oncebitten</link>
-      <guid isPermaLink="false">406f41af0eb91031</guid>
-      <pubDate>Tue, 29 Dec 2026 19:40:43 GMT</pubDate>
-      <category>coding</category>
-      <description>Show HN: Stop giving your coding agent the same correction（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Map of the Observable Math Universe</title>
-      <link>https://mathy.game/math-map</link>
-      <guid isPermaLink="false">530c132c13c0e803</guid>
-      <pubDate>Tue, 29 Dec 2026 19:37:08 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Map of the Observable Math Universe（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>When will we have the next sun eclipse in here?</title>
-      <link>https://flxcode.com/sky/sun-path/</link>
-      <guid isPermaLink="false">0afac6977532e410</guid>
-      <pubDate>Tue, 29 Dec 2026 19:17:36 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;ve made this &quot;sun/moon&quot; calculator that tells you when the next shadow is going to hit you. Counts buildings and hills as far as the data is available on OSM, tells you when (and where) to look for a certain event.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Map for data center construction tracking in the US, world and space</title>
-      <link>https://groundbroken.com/</link>
-      <guid isPermaLink="false">22da83eaaafbfdbb</guid>
-      <pubDate>Tue, 29 Dec 2026 19:11:54 GMT</pubDate>
-      <category>chip</category>
-      <description>Show HN: Map for data center construction tracking in the US, world and space（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Ixway – OSS AI gateway for coding agents, apps and teams in Elixir</title>
-      <link>https://github.com/Ixway-Labs/ixway</link>
-      <guid isPermaLink="false">f60a4bdfa44c9dad</guid>
-      <pubDate>Tue, 29 Dec 2026 19:07:27 GMT</pubDate>
-      <category>app</category>
-      <description>Hey Hacker News! We wanted to share a project we&apos;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).
-
-来源：Show HN · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI</title>
-      <link>https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/</link>
-      <guid isPermaLink="false">28138e414106bdeb</guid>
-      <pubDate>Tue, 29 Dec 2026 19:06:07 GMT</pubDate>
-      <category>app</category>
-      <description>An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data.
-
-来源：The Decoder · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Couldn&apos;t buy a Christmas Tree so I vibe-coded one</title>
-      <link>https://new-year.lokenlow.com/</link>
-      <guid isPermaLink="false">359dd108512a33d9</guid>
-      <pubDate>Tue, 29 Dec 2026 19:05:56 GMT</pubDate>
-      <category>coding</category>
-      <description>I have a projector and wanted to project a Christmas Tree on a wall, as I cannot have a real one. So I got this pretty simple idea to vibe code the tree and a snowy landscape with a couple of cool effects.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Open-source ESP32 OS and agents, live-reload apps, no compile or flash</title>
-      <link>https://github.com/vilaksh01/Owly-Bot</link>
-      <guid isPermaLink="false">bb80f9b78ef61713</guid>
-      <pubDate>Tue, 29 Dec 2026 19:04:56 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Open-source ESP32 OS and agents, live-reload apps, no compile or flash（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Claude Deleted the Work. Anthropic Filed the Patent. You&apos;re Holding the Bag</title>
-      <link>https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability</link>
-      <guid isPermaLink="false">deb5141cde3c9df4</guid>
-      <pubDate>Tue, 29 Dec 2026 19:02:16 GMT</pubDate>
-      <category>llm</category>
-      <description>Claude Deleted the Work. Anthropic Filed the Patent. You&apos;re Holding the Bag
-
-来源：Hacker News · 重要度：56/100</description>
     </item>
   </channel>
 </rss>
