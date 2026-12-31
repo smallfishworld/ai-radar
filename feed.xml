@@ -6,7 +6,147 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:29:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:53:18 GMT</lastBuildDate>
+    <item>
+      <title>Cross-timezone airport transfer deadline checker and bag rules</title>
+      <link>https://roboride.cc/airport-transfer-deadline</link>
+      <guid isPermaLink="false">d71863bfe8d62b73</guid>
+      <pubDate>Thu, 31 Dec 2026 03:50:05 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Cross-timezone airport transfer deadline checker and bag rules（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Prometheus.md – bring Robert Anton Wilson&apos;s eight circuits to AI agents</title>
+      <link>https://github.com/eliyastein/prometheus.md</link>
+      <guid isPermaLink="false">9614392924668613</guid>
+      <pubDate>Thu, 31 Dec 2026 03:46:33 GMT</pubDate>
+      <category>agent</category>
+      <description>This was inspired by the shrooms.md thread.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Sgyal – Local Metal GPU AI Agent with Air-Gap Lock and DeClaude Audit</title>
+      <link>https://sgyal.ai/</link>
+      <guid isPermaLink="false">b10825b321e46988</guid>
+      <pubDate>Thu, 31 Dec 2026 03:31:53 GMT</pubDate>
+      <category>chip</category>
+      <description>Show HN: Sgyal – Local Metal GPU AI Agent with Air-Gap Lock and DeClaude Audit（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：57/100</description>
+    </item>
+    <item>
+      <title>威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地</title>
+      <link>https://www.qbitai.com/2026/12/520260.html</link>
+      <guid isPermaLink="false">0a42cc02acf1a1c5</guid>
+      <pubDate>Thu, 31 Dec 2026 03:16:53 GMT</pubDate>
+      <category>llm</category>
+      <description>让前沿模型真正服务于生产
+
+来源：量子位 · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>PCBsmith – From 45 lines of YAML to a routed KiCad board</title>
+      <link>https://github.com/wellkilo/pcbsmith</link>
+      <guid isPermaLink="false">92c8d2632d24d8ad</guid>
+      <pubDate>Thu, 31 Dec 2026 03:10:40 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: PCBsmith – From 45 lines of YAML to a routed KiCad board（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Illustrated themes for Windows Terminal and Mac terminals</title>
+      <link>https://github.com/Abdullahbinaqeel/Terminal-Themes</link>
+      <guid isPermaLink="false">24356698ab038f14</guid>
+      <pubDate>Thu, 31 Dec 2026 02:26:42 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Illustrated themes for Windows Terminal and Mac terminals（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>16MB speech recognition in web assembly</title>
+      <link>https://chuanqisun.github.io/warp-stt/</link>
+      <guid isPermaLink="false">7076000a4450f018</guid>
+      <pubDate>Thu, 31 Dec 2026 02:09:50 GMT</pubDate>
+      <category>multimodal</category>
+      <description>Show HN: 16MB speech recognition in web assembly（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Code with Dory 2 (looped) on Mac 92 tps</title>
+      <link>https://github.com/maralski/dory2-metal</link>
+      <guid isPermaLink="false">4f7b83962129556a</guid>
+      <pubDate>Thu, 31 Dec 2026 02:06:38 GMT</pubDate>
+      <category>llm</category>
+      <description>brew install maralski/tap/dory2-metal dory pull dory launch [opencode|pi|claude|codex|goose|qwen|aider|claw|mini-swe-agent]
+
+来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Battlemat-atlas: Draw fantasy world maps, scenes, and dungeons</title>
+      <link>https://github.com/battlecorp/battlemat-atlas</link>
+      <guid isPermaLink="false">3ff093ea591360b5</guid>
+      <pubDate>Thu, 31 Dec 2026 01:46:11 GMT</pubDate>
+      <category>app</category>
+      <description>A small, no-dependency, no-build, MIT-licensed js library to draw fantasy worlds, scenes, and dungeons using SVG primitives, with procedural generation and lighting.
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers</title>
+      <link>https://github.com/zacalex/ios-ota-deploy</link>
+      <guid isPermaLink="false">1d2c811601e4c015</guid>
+      <pubDate>Thu, 31 Dec 2026 01:44:35 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>The Wlang Programming Language</title>
+      <link>https://github.com/athumjs/wlang</link>
+      <guid isPermaLink="false">7cc8e555249e6217</guid>
+      <pubDate>Thu, 31 Dec 2026 01:25:35 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: The Wlang Programming Language（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Anthropic replaced the spyware Umber Finch with another: Glistening Summit</title>
+      <link>https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/</link>
+      <guid isPermaLink="false">30b54bd9c8ee8a20</guid>
+      <pubDate>Thu, 31 Dec 2026 01:14:32 GMT</pubDate>
+      <category>app</category>
+      <description>Anthropic replaced the spyware Umber Finch with another: Glistening Summit
+
+来源：Hacker News · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>F1lehub – Like cl1p.net, but for file sharing with web and CLI</title>
+      <link>https://github.com/sabgkang/f1lehub</link>
+      <guid isPermaLink="false">d55ec3dc560fac57</guid>
+      <pubDate>Thu, 31 Dec 2026 00:50:26 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: F1lehub – Like cl1p.net, but for file sharing with web and CLI（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Envwhere – see which file set an environment variable</title>
+      <link>https://github.com/bugshunter666/envwhere</link>
+      <guid isPermaLink="false">13f9e961e3a21d52</guid>
+      <pubDate>Thu, 31 Dec 2026 00:35:33 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Envwhere – see which file set an environment variable（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
     <item>
       <title>A catalogue and marketplace for old computers, consoles and games</title>
       <link>https://retrotechcollector.app/</link>
@@ -56,6 +196,16 @@
       <description>Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters.
 
 来源：AWS Machine Learning · 重要度：62/100</description>
+    </item>
+    <item>
+      <title>The Most Important Question of the Post-AI Era</title>
+      <link>https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote</link>
+      <guid isPermaLink="false">ecab40b4040b3078</guid>
+      <pubDate>Wed, 30 Dec 2026 23:16:43 GMT</pubDate>
+      <category>app</category>
+      <description>The Most Important Question of the Post-AI Era
+
+来源：Hacker News · 重要度：57/100</description>
     </item>
     <item>
       <title>Nudge is a design panel for your (web) codebase</title>
@@ -116,6 +266,16 @@
       <description>Show HN: Ry – Diet Pi, a single-file coding agent in Rust（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Meta AI chief: Humans are &apos;retards&apos; and tech will replace them</title>
+      <link>https://www.thetimes.com/uk/technology-uk/article/meta-ai-chief-humans-alexandr-wang-ttnk5qg9g</link>
+      <guid isPermaLink="false">acad40cee9ba917d</guid>
+      <pubDate>Wed, 30 Dec 2026 22:32:15 GMT</pubDate>
+      <category>app</category>
+      <description>Meta AI chief: Humans are &apos;retards&apos; and tech will replace them
+
+来源：Hacker News · 重要度：53/100</description>
     </item>
     <item>
       <title>Estimate the AI token bill of any GitHub repo</title>
@@ -246,166 +406,6 @@
       <description>Show HN: Run 5x as many Claude Code sessions as you currently do（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Gitly – Generate a resume and portfolio site from a GitHub link</title>
-      <link>https://www.gitly.site/</link>
-      <guid isPermaLink="false">09beb529f9c60460</guid>
-      <pubDate>Wed, 30 Dec 2026 20:27:24 GMT</pubDate>
-      <category>oss</category>
-      <description>Show HN: Gitly – Generate a resume and portfolio site from a GitHub link（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>AI Memorized the Internet. That&apos;s Not Intelligence. – Yann LeCun [video]</title>
-      <link>https://www.youtube.com/watch?v=HjKRaty1dU4</link>
-      <guid isPermaLink="false">965e5a12303afce4</guid>
-      <pubDate>Wed, 30 Dec 2026 20:20:51 GMT</pubDate>
-      <category>coding</category>
-      <description>AI Memorized the Internet. That&apos;s Not Intelligence. – Yann LeCun [video]
-
-来源：Hacker News · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>I indexed 200k UI components so Claude stops building its own</title>
-      <link>https://github.com/mishafyi/OpenDesign-MCP</link>
-      <guid isPermaLink="false">a0b84fa65b8f547e</guid>
-      <pubDate>Wed, 30 Dec 2026 20:18:17 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: I indexed 200k UI components so Claude stops building its own（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Agnet Native Software Factory</title>
-      <link>https://github.com/rpgeeganage/useless_os</link>
-      <guid isPermaLink="false">0ffa217ba682a942</guid>
-      <pubDate>Wed, 30 Dec 2026 20:14:09 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Agnet Native Software Factory（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>Nobody asked for this AI future</title>
-      <link>https://www.natesilver.net/p/nobody-asked-for-this-ai-future</link>
-      <guid isPermaLink="false">8732c0572849e58e</guid>
-      <pubDate>Wed, 30 Dec 2026 20:14:05 GMT</pubDate>
-      <category>app</category>
-      <description>Nobody asked for this AI future
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>Muter – automatically detect ads and mute commercials during live TV</title>
-      <link>https://github.com/pkamb/Muter</link>
-      <guid isPermaLink="false">551b75cc14102dc6</guid>
-      <pubDate>Wed, 30 Dec 2026 20:05:34 GMT</pubDate>
-      <category>app</category>
-      <description>In my family we watch a lot of football. We yell &quot;Muter!&quot; when a commercial comes on. Whoever is closest to the remote, it&apos;s their job to press the mute button.
-
-来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Software Factory as Agent via OS</title>
-      <link>https://news.ycombinator.com/item?id=51123482</link>
-      <guid isPermaLink="false">60353403c176a55d</guid>
-      <pubDate>Wed, 30 Dec 2026 19:56:17 GMT</pubDate>
-      <category>agent</category>
-      <description>Software Factory as Agent. Agent native: https://useless-os.github.io/agents/ GitHub: https://github.com/rpgeeganage/useless_os
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>SandroDB my own toy relational database written in Rust</title>
-      <link>https://sandrodb.thyago.dev/</link>
-      <guid isPermaLink="false">8af1192ceed5f4e9</guid>
-      <pubDate>Wed, 30 Dec 2026 19:41:55 GMT</pubDate>
-      <category>coding</category>
-      <description>What sparked my curiosity this time was that I never understood how the tree structures that we learn in college get serialized to disk. The other day I was interested in database internals so I decided to write my own.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/</link>
-      <guid isPermaLink="false">3e6002aa0527be46</guid>
-      <pubDate>Wed, 30 Dec 2026 19:26:23 GMT</pubDate>
-      <category>mcp</category>
-      <description>Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore.
-
-来源：AWS Machine Learning · 重要度：64/100</description>
-    </item>
-    <item>
-      <title>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
-      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
-      <guid isPermaLink="false">9845a7a80348df95</guid>
-      <pubDate>Wed, 30 Dec 2026 19:16:35 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale
-
-来源：Hacker News · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Tenshi ~ The AI SaaS Framework</title>
-      <link>https://fabian7593.github.io/Tenshi-Website/</link>
-      <guid isPermaLink="false">54fda377d0f65ba4</guid>
-      <pubDate>Wed, 30 Dec 2026 19:14:53 GMT</pubDate>
-      <category>app</category>
-      <description>Show HN: Tenshi ~ The AI SaaS Framework（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Claude 5.6 now bans genealogical research?</title>
-      <link>https://imgur.com/a/3YQon9a</link>
-      <guid isPermaLink="false">0202f72958779ed8</guid>
-      <pubDate>Wed, 30 Dec 2026 19:13:52 GMT</pubDate>
-      <category>agent</category>
-      <description>One area where AI agents have showed huge promise is in genealogy - specifically for investigating parental lineage and health traits.
-
-来源：Hacker News · 重要度：61/100</description>
-    </item>
-    <item>
-      <title>Echo – A Fast but Hybrid of a Language</title>
-      <link>https://echoc.dev/</link>
-      <guid isPermaLink="false">be41e8fe8604fa9f</guid>
-      <pubDate>Wed, 30 Dec 2026 19:10:15 GMT</pubDate>
-      <category>coding</category>
-      <description>To be completely honest this started in 2020 as an elaborate practical joke. Then become a hobby I worked on during weekends and holidays as a sort of recreational programming thing to calm my nerves and have fun.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Interactive map of the global chip supply chain, 2005–2026</title>
-      <link>https://chipsrc.com/</link>
-      <guid isPermaLink="false">a093c912227493a2</guid>
-      <pubDate>Wed, 30 Dec 2026 18:50:55 GMT</pubDate>
-      <category>app</category>
-      <description>Wanted to see how chips actually move around the world, so I mapped 889 trade flows from 19,357 public documents. Click any arc or country, or scrub back to 2005. Built with Opus 5.6.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>1200x TTS guy back with some more Neon hillclimbs</title>
-      <link>https://mesmer.tools/blog/1mb-ai-models</link>
-      <guid isPermaLink="false">635fc94c3a8f7c75</guid>
-      <pubDate>Wed, 30 Dec 2026 18:31:33 GMT</pubDate>
-      <category>app</category>
-      <description>People seemed to like the insane Kokoro distillation so here&apos;s more. Prev thread: https://news.ycombinator.com/item?id=51000025 I feel like I&apos;m a mini Levent with all these releases.
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Medical journal NEJM AI makes AI checks a standard part of peer review</title>
-      <link>https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/</link>
-      <guid isPermaLink="false">198378b60eb05742</guid>
-      <pubDate>Wed, 30 Dec 2026 18:17:47 GMT</pubDate>
-      <category>app</category>
-      <description>Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review.
-
-来源：The Decoder · 重要度：52/100</description>
     </item>
   </channel>
 </rss>
