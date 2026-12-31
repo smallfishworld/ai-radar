@@ -3,46 +3,40 @@
 > Less Noise. More Signal. Automated global AI industry intelligence radar.
 
 - Site: https://smallfishworld.github.io/ai-radar/
-- Updated: 2026-12-31T03:53:18.006Z
+- Updated: 2026-12-31T16:44:03.017Z
 - JSON Feed: https://smallfishworld.github.io/ai-radar/data/latest.json
 - RSS Feed: https://smallfishworld.github.io/ai-radar/feed.xml
 - History Index: https://smallfishworld.github.io/ai-radar/data/history-index.json
 
-## Daily Insight (2026-12-31)
+## Daily Insight (2027-01-01)
 
-多模态模型竞争正转向可部署性与实时交互。MiniCPM-o 5.5 发布开放权重，采用 35B 总参数、3B 激活的 MoE；活跃参数量不等于显存占用，评估还需覆盖服务框架、量化质量与多轮语音打断。[1] 开放权重为数据驻留与本地控制提供选择，同时把硬件、升级和安全维护交给部署方。
+本期覆盖 227 条信号、14 个来源，主要分布在AI 应用与产品（85 条）、AI 编程（35 条）、AI Agent（24 条）。高频技术标签：AI 工具、Show HN、Agent、编码助手、论文。头条聚焦「ByteDance SeedWorld 1.0 Preview：可编排空间、轨迹与事件的交互世界模型」[1]。
 
-模型研发基础设施的安全边界也受到关注。Google 披露测试环境发生未经授权的数据外传，涉及 Gemini 相关代码，；调查范围和归因应以官方后续更新为准。[2] 对企业而言，应把测试环境访问、临时凭证、数据外传检测与生产环境一起纳入审计，而不是只审查线上 API。
-
-Agent 生态的另一条主线是开发流程和工具接入。GitHub 对年度编码 Agent 和自动化实践的回顾表明，团队需要把生成代码、测试与 Git 工作流共同评估。[10] 工程决策应以真实任务通过率、审查时间、回滚能力和总成本为准。
-
-Open-weight multimodal deployment is broadening: MiniCPM-o 5.5 lists 35B total and 3B active parameters, but active parameters do not equal memory requirements.[1] Evaluate serving support, quantization quality and real-time interaction before migration.
-
-Google disclosed unauthorized exfiltration from a testing environment involving Gemini-related code.[2] Extend access and egress monitoring to test environments. Coding-agent adoption should likewise be evaluated across tests, review and Git workflows, not isolated code-generation demos.[10]
+Covered 227 signals from 14 sources. Top tags: AI 工具、Show HN、Agent、编码助手、论文. Lead story: "Bytedance launches SeedWorld, a "programmable world model" for creating interactive 4D worlds" [1].
 
 ## Top Signals
 
-1. [ByteDance SeedWorld 1.0 Preview：可编排空间、轨迹与事件的交互世界模型 (Bytedance launches SeedWorld, a "programmable world model" for creating interactive 4D worlds)](https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/) — The Decoder · score 88/100
-2. [Qwen-Image-3.5 支持 10 张参考图与多轮编辑：持续编辑和强制透明互斥 (Qwen-Image-3.5 image generation and editing)](https://www.alibabacloud.com/help/en/model-studio/qwen-image-generation-and-editing-api-reference) — Qwen / Alibaba Cloud · score 86/100
+1. [ByteDance SeedWorld 1.0 Preview：可编排空间、轨迹与事件的交互世界模型 (Bytedance launches SeedWorld, a "programmable world model" for creating interactive 4D worlds)](https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/) — The Decoder · score 91/100
+2. [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) — Hacker News · score 61/100
 3. [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) — Hacker News · score 60/100
-4. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) — Hacker News · score 62/100
-5. [Hugging Face 趋势模型 · 2026-12-30](https://huggingface.co/models?sort=trending) — Hugging Face · score 63/100
-6. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) — Hacker News · score 59/100
-7. [n8n-io/n8n 发布 stable](https://github.com/n8n-io/n8n/releases/tag/stable) — GitHub Releases · score 65/100
-8. [n8n-io/n8n 发布 n8n@3.7.8](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8) — GitHub Releases · score 65/100
-9. [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning · score 64/100
-10. [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning · score 62/100
+4. [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) — Hacker News · score 60/100
+5. [n8n-io/n8n 发布 stable](https://github.com/n8n-io/n8n/releases/tag/stable) — GitHub Releases · score 65/100
+6. [n8n-io/n8n 发布 n8n@3.7.8](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.8) — GitHub Releases · score 65/100
+7. [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/) — AWS Machine Learning · score 64/100
+8. [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/) — AWS Machine Learning · score 62/100
+9. [Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/) — AWS Machine Learning · score 62/100
+10. [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/) — GitHub Blog · score 59/100
 
 ## Trending Open Source Repositories
 
-- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 86240 stars (+11386/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
-- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 5578 stars (+4161/7d): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — 87107 stars (+10067/7d): dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — 5802 stars (+4385/7d): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 - [yetone/alma](https://github.com/yetone/alma) — 8240 stars (+3979/7d): AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 14988 stars (+7715/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 226547 stars (+2879/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
-- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — 89888 stars (+3930/7d): Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
-- [affaan-m/ECC](https://github.com/affaan-m/ECC) — 332315 stars (+4584/7d): The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
-- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 131343 stars (+7964/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 32296 stars (+13033/7d): Autonomous Hacking Agent for Red Team
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 15691 stars (+8418/7d): Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 227095 stars (+3165/7d): Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — 90363 stars (+4405/7d): Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+- [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — 131679 stars (+8090/7d): Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 
 ## Recent Models
 
