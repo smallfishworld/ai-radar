@@ -6,7 +6,157 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:37:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:02:00 GMT</lastBuildDate>
+    <item>
+      <title>Real-time, photorealistic, paper burn simulation in the browser</title>
+      <link>https://github.com/nk412/burn</link>
+      <guid isPermaLink="false">0f96950e6c923946</guid>
+      <pubDate>Fri, 01 Jan 2027 03:30:57 GMT</pubDate>
+      <category>research</category>
+      <description>Show HN: Real-time, photorealistic, paper burn simulation in the browser（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>I Made an Application Development Framework for Rust</title>
+      <link>https://github.com/xuckless/parallax</link>
+      <guid isPermaLink="false">5931c505d84eb485</guid>
+      <pubDate>Fri, 01 Jan 2027 02:57:58 GMT</pubDate>
+      <category>app</category>
+      <description>Hi, I&apos;m xuckless. I built an Application Framework called Parallax. I wanted developers to have a set of pre-built parts that they can effortlessly use and plug together into their apps.
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>A CLI Program to Memorize Words and Sheet Music</title>
+      <link>https://github.com/Bozar/vocabulary-builder</link>
+      <guid isPermaLink="false">6a090d59ee8e3bd4</guid>
+      <pubDate>Fri, 01 Jan 2027 02:53:26 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: A CLI Program to Memorize Words and Sheet Music（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>ZeroBloc MCP: Offline textures, sprites, audio, vision QA for web games</title>
+      <link>https://github.com/GeoffreyKnobloch/zerobloc-mcp</link>
+      <guid isPermaLink="false">4fa2fe7ec43f2fb5</guid>
+      <pubDate>Fri, 01 Jan 2027 02:53:16 GMT</pubDate>
+      <category>mcp</category>
+      <description>Show HN: ZeroBloc MCP: Offline textures, sprites, audio, vision QA for web games（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>SilentDiff – audit what your AI coding agent changed vs. what you asked</title>
+      <link>https://cozec.github.io/silentdiff/</link>
+      <guid isPermaLink="false">b83758c4cf53a119</guid>
+      <pubDate>Fri, 01 Jan 2027 02:03:56 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research</title>
+      <link>https://latent.space/p/ainews-grok-5/</link>
+      <guid isPermaLink="false">46ef7cd5c1333a8f</guid>
+      <pubDate>Fri, 01 Jan 2027 02:03:22 GMT</pubDate>
+      <category>llm</category>
+      <description>December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?
+
+来源：Latent Space · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Convert raster images to editable SVGs in the browser – VectorRabbit</title>
+      <link>https://off-by-some.github.io/VectorRabbit/</link>
+      <guid isPermaLink="false">eb72d83d2f240898</guid>
+      <pubDate>Fri, 01 Jan 2027 01:48:44 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <guid isPermaLink="false">c530fce9a48a9259</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 GMT</pubDate>
+      <category>coding</category>
+      <description>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&apos;d make a real effort to reach out to that person and…
+
+来源：Simon Willison · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Creating lean proofs for more minor theories with public agents</title>
+      <link>https://github.com/rubberduckmaths/octonary-cubic</link>
+      <guid isPermaLink="false">7c89a9b28ab5c6a4</guid>
+      <pubDate>Fri, 01 Jan 2027 01:32:26 GMT</pubDate>
+      <category>agent</category>
+      <description>The recent big proofs coming in contain fundamental new tools that can solve many 1000&apos;s of problems out there.
+
+来源：Show HN · 重要度：53/100</description>
+    </item>
+    <item>
+      <title>Open Game Master – Self Hosted D&amp;D Server with AI DM</title>
+      <link>https://opengamemaster.com/</link>
+      <guid isPermaLink="false">89d21443e7e23346</guid>
+      <pubDate>Fri, 01 Jan 2027 01:22:38 GMT</pubDate>
+      <category>app</category>
+      <description>Open Game Master – Self Hosted D&amp;D Server with AI DM
+
+来源：Hacker News · 重要度：55/100</description>
+    </item>
+    <item>
+      <title>AI isn&apos;t out of control. Its CEOs are</title>
+      <link>https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are</link>
+      <guid isPermaLink="false">fa35ced1d3e0e8e6</guid>
+      <pubDate>Fri, 01 Jan 2027 01:20:18 GMT</pubDate>
+      <category>app</category>
+      <description>AI isn&apos;t out of control. Its CEOs are
+
+来源：Hacker News · 重要度：58/100</description>
+    </item>
+    <item>
+      <title>Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser</title>
+      <link>https://stephenwil.github.io/voxel-viewer/?demo=gcode</link>
+      <guid isPermaLink="false">dd407b7062752a64</guid>
+      <pubDate>Fri, 01 Jan 2027 01:17:38 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>AI still sucks at editing long form. We Fixed that</title>
+      <link>https://www.autoeditor.app/</link>
+      <guid isPermaLink="false">5fdebb05effa68ec</guid>
+      <pubDate>Fri, 01 Jan 2027 01:06:33 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: AI still sucks at editing long form. We Fixed that（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>Deardiary.jl – An ML experiment tracker written in Julia</title>
+      <link>https://github.com/JuliaAI/DearDiary.jl</link>
+      <guid isPermaLink="false">a8ca1937caadd7e4</guid>
+      <pubDate>Fri, 01 Jan 2027 00:49:05 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Deardiary.jl – An ML experiment tracker written in Julia（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Remote Instruments – 179 free physical scientific instruments</title>
+      <link>https://github.com/AshishBora/awesome-remote-instruments</link>
+      <guid isPermaLink="false">3421142987da71c5</guid>
+      <pubDate>Fri, 01 Jan 2027 00:40:12 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Remote Instruments – 179 free physical scientific instruments（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
     <item>
       <title>Heme – 48 KiB zero-import WASM demo and 30 web packages in Blood</title>
       <link>https://github.com/MuhammadSadiyev/heme</link>
@@ -36,6 +186,16 @@
       <description>It&apos;s the last day of 2026 and two separate labs are rushing out one last model.
 
 来源：Simon Willison · 重要度：61/100</description>
+    </item>
+    <item>
+      <title>Plaud – Cybersecurity Incident</title>
+      <link>https://security.plaud.ai/notice</link>
+      <guid isPermaLink="false">1047a7a43b5ef3f0</guid>
+      <pubDate>Thu, 31 Dec 2026 23:32:05 GMT</pubDate>
+      <category>coding</category>
+      <description>Plaud – Cybersecurity Incident
+
+来源：Hacker News · 重要度：54/100</description>
     </item>
     <item>
       <title>Peace-keeping at speed (Vulkan procedural world, C++)</title>
@@ -106,6 +266,16 @@
       <description>Would love to feedback and tips. Still learning and playing around
 
 来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Opus refusing to store any jokes about Dario or Anthropic</title>
+      <link>https://www.reddit.com/r/ClaudeAI/comments/1yyc8s6/opus_refusing_to_store_any_jokes_about_dario_or/</link>
+      <guid isPermaLink="false">2e37512142526342</guid>
+      <pubDate>Thu, 31 Dec 2026 21:48:56 GMT</pubDate>
+      <category>app</category>
+      <description>Opus refusing to store any jokes about Dario or Anthropic
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</title>
@@ -236,176 +406,6 @@
       <description>AI may be coming up with ideas of its own now, including a strange new kind of math.
 
 来源：TechCrunch AI · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Google treated consent as a &apos;speed bump&apos; in the AI race – a $1B miscalculation</title>
-      <link>https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent</link>
-      <guid isPermaLink="false">4443a102516a7f0b</guid>
-      <pubDate>Thu, 31 Dec 2026 19:27:22 GMT</pubDate>
-      <category>app</category>
-      <description>Google treated consent as a &apos;speed bump&apos; in the AI race – a $1B miscalculation
-
-来源：Hacker News · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Every new Democrat in the House has campaign money from people at Anthropic</title>
-      <link>https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic</link>
-      <guid isPermaLink="false">d4ba8511066dbccf</guid>
-      <pubDate>Thu, 31 Dec 2026 19:00:34 GMT</pubDate>
-      <category>app</category>
-      <description>Every new Democrat in the House has campaign money from people at Anthropic
-
-来源：Hacker News · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>10k Montecarlo Simulations of the Future</title>
-      <link>https://doomanalysis.com/</link>
-      <guid isPermaLink="false">bc4ed7ce6f210265</guid>
-      <pubDate>Thu, 31 Dec 2026 18:57:23 GMT</pubDate>
-      <category>coding</category>
-      <description>Hey everyone, this is a small side project of mine. It started by trying to centralise most statistics about the world and the economy (I am a big stats nerd, especially about trade between countries).
-
-来源：Show HN · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>I built my own perfect Discord replacement</title>
-      <link>https://p2chat.michaelwflaherty.com/</link>
-      <guid isPermaLink="false">6e4964242a991d44</guid>
-      <pubDate>Thu, 31 Dec 2026 18:47:25 GMT</pubDate>
-      <category>app</category>
-      <description>Over the past six months I&apos;ve been iterating (with Claude) on a peer-to-peer voice chat application with every feature my friends and I have come to rely on Discord for.
-
-来源：Show HN · 重要度：49/100</description>
-    </item>
-    <item>
-      <title>Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO</title>
-      <link>https://github.com/fritzpaz/agent-web-ranker</link>
-      <guid isPermaLink="false">97dbeeb37007461b</guid>
-      <pubDate>Thu, 31 Dec 2026 18:38:48 GMT</pubDate>
-      <category>mcp</category>
-      <description>Sharing a playbook and CLI built with coding agents on how to optimize websites for AI-agent web ranking. Turns out just saying &quot;optimize my website&quot; doesn&apos;t cut it.
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>River-1-Base: 2.66T-parameter open-weight model</title>
-      <link>https://river.ai/river-1-base</link>
-      <guid isPermaLink="false">90f724a692a382dd</guid>
-      <pubDate>Thu, 31 Dec 2026 18:35:42 GMT</pubDate>
-      <category>app</category>
-      <description>River-1-Base: 2.66T-parameter open-weight model
-
-来源：Hacker News · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>The AI graveyard: a running list of projects and startups that didn’t make it</title>
-      <link>https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/</link>
-      <guid isPermaLink="false">787488f77b6ecc35</guid>
-      <pubDate>Thu, 31 Dec 2026 18:30:00 GMT</pubDate>
-      <category>app</category>
-      <description>From Apple&apos;s repeatedly delayed Siri AI to OpenAI&apos;s messy &quot;super app&quot; launch, here&apos;s a look at the AI projects that shut down or missed expectations.
-
-来源：TechCrunch AI · 重要度：54/100</description>
-    </item>
-    <item>
-      <title>Wrong Number</title>
-      <link>https://onepagetoys.com/toys/wrong-number/</link>
-      <guid isPermaLink="false">7c3402657ec2ba19</guid>
-      <pubDate>Thu, 31 Dec 2026 18:28:19 GMT</pubDate>
-      <category>app</category>
-      <description>I made it just for fun, I&apos;m not a developer so I used AI to help me build it. What do you think? The voices are made up as sounds in the browser, with no actual recordings.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>I gave Claude ears on a 6 year old laptop with 6 GB RAM</title>
-      <link>https://github.com/ryman-dev/oreille-mcp</link>
-      <guid isPermaLink="false">5e1585d14f5e711d</guid>
-      <pubDate>Thu, 31 Dec 2026 18:18:49 GMT</pubDate>
-      <category>llm</category>
-      <description>Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>I&apos;m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes</title>
-      <link>https://theconversation.com/ai-scribes-are-coming-to-your-hospital-bedside-raising-questions-about-privacy-accuracy-and-consent-297118</link>
-      <guid isPermaLink="false">4c76b384ed2025f9</guid>
-      <pubDate>Thu, 31 Dec 2026 18:08:16 GMT</pubDate>
-      <category>app</category>
-      <description>I&apos;m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes
-
-来源：Hacker News · 重要度：53/100</description>
-    </item>
-    <item>
-      <title>Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform</title>
-      <link>https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/</link>
-      <guid isPermaLink="false">852d3a92c5acc845</guid>
-      <pubDate>Thu, 31 Dec 2026 17:56:15 GMT</pubDate>
-      <category>research</category>
-      <description>Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space.
-
-来源：AWS Machine Learning · 重要度：56/100</description>
-    </item>
-    <item>
-      <title>Genealogy MCP to search and retrieve 1.4B historical records</title>
-      <link>https://novag3.com/</link>
-      <guid isPermaLink="false">cda34a74a45cbd6e</guid>
-      <pubDate>Thu, 31 Dec 2026 17:48:04 GMT</pubDate>
-      <category>mcp</category>
-      <description>This is a project I started building in early October before AI genealogy went absolutely viral.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>SudoDate, a Vacation for Agents</title>
-      <link>https://github.com/bschreck/sudo-date</link>
-      <guid isPermaLink="false">40b2c0164fc2fc25</guid>
-      <pubDate>Thu, 31 Dec 2026 17:46:56 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: SudoDate, a Vacation for Agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：52/100</description>
-    </item>
-    <item>
-      <title>CMetal, an experimental C compiler that runs on Apple Silicon GPUs</title>
-      <link>https://github.com/Epistates/cmetal</link>
-      <guid isPermaLink="false">ae3a93a3ae8351b9</guid>
-      <pubDate>Thu, 31 Dec 2026 17:41:24 GMT</pubDate>
-      <category>app</category>
-      <description>I got the idea for CMetal from kklemon’s gpucc post https://news.ycombinator.com/item?id=51079151#51103910 and the “Metal port when?” comment from Archit3ch.. Funny, I was thinking the same thing!
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Quick Review.Review and understand code that agents write for yourself</title>
-      <link>https://edisontrent17.github.io/quickreview/</link>
-      <guid isPermaLink="false">b8339d485f239257</guid>
-      <pubDate>Thu, 31 Dec 2026 17:37:29 GMT</pubDate>
-      <category>chip</category>
-      <description>Over the past year one of the biggest problems i was running into constantly was the code that agents write was quickly spiralling out of control .
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Helios ADE, all your coding agents in single chat, across machines</title>
-      <link>https://github.com/viditvidit/helios-ade</link>
-      <guid isPermaLink="false">706e5066df52c263</guid>
-      <pubDate>Thu, 31 Dec 2026 17:36:35 GMT</pubDate>
-      <category>app</category>
-      <description>Hi HN, I&apos;m Vidit and I&apos;ve been building Helios for the past few weeks because I work with a lot of coding agents.
-
-来源：Show HN · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Pruning constantterm/gln with static rules (tools and demo, &gt;19% WIP)</title>
-      <link>https://github.com/dan-blank/gln-compact</link>
-      <guid isPermaLink="false">2503304b254f0cee</guid>
-      <pubDate>Thu, 31 Dec 2026 17:33:11 GMT</pubDate>
-      <category>llm</category>
-      <description>I&apos;m using deterministic static-analysis rules (driven from an LLM session) to prune dead code and duplication out of https://github.com/constantterm/gln , the ~18.16M-line, ~129k-file Lean 4 repository that claims to for…
-
-来源：Show HN · 重要度：46/100</description>
     </item>
   </channel>
 </rss>
