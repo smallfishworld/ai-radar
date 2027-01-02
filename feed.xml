@@ -6,7 +6,107 @@
     <atom:link href="https://smallfishworld.github.io/ai-radar/feed.xml" rel="self" type="application/rss+xml" />
     <description>Less Noise. More Signal. 自动采集、去重与分析的全球 AI 行业情报。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:36:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:42:01 GMT</lastBuildDate>
+    <item>
+      <title>UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)</title>
+      <link>https://github.com/umran666/UniqToken</link>
+      <guid isPermaLink="false">77cbcf8d8ffcfced</guid>
+      <pubDate>Sat, 02 Jan 2027 03:17:21 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: UniqToken – Python and Rust Tokenizer Toolkit (Unigram, BPE, SuperBPE)（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>UncTube made in the way I want it for my iPhone</title>
+      <link>https://github.com/Guuzzeji/UncTube</link>
+      <guid isPermaLink="false">b826c2066e194551</guid>
+      <pubDate>Sat, 02 Jan 2027 03:02:31 GMT</pubDate>
+      <category>app</category>
+      <description>I hate the YouTube app, it&apos;s the most buggy thing I&apos;ve used, and none of the patchers (the good ones you have to pay for) fix the crap UX and weird state bugs in the official app.
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>AgentCarry – Local CLI blocking weakened tests from coding agents</title>
+      <link>https://github.com/cheah505-cyber/AgentCarry</link>
+      <guid isPermaLink="false">026a0cb6bbd7ed31</guid>
+      <pubDate>Sat, 02 Jan 2027 02:18:30 GMT</pubDate>
+      <category>coding</category>
+      <description>Show HN: AgentCarry – Local CLI blocking weakened tests from coding agents（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Jigsaw, a Mac app that draws a codebase as a map you can click through</title>
+      <link>https://jigsaw.town/</link>
+      <guid isPermaLink="false">6889dd62fba22991</guid>
+      <pubDate>Sat, 02 Jan 2027 02:18:11 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Jigsaw, a Mac app that draws a codebase as a map you can click through（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：48/100</description>
+    </item>
+    <item>
+      <title>Vision X</title>
+      <link>https://github.com/mrdulasolutions/VisionX</link>
+      <guid isPermaLink="false">a3f371fe8ace58dc</guid>
+      <pubDate>Sat, 02 Jan 2027 02:14:25 GMT</pubDate>
+      <category>llm</category>
+      <description>eyes and ears for any AI coding agent — iPhone, Android, Meta Ray-Ban, Oakley HSTN &amp; Mentra glasses for Claude Code, Codex, OpenCode, Grok, Gemini &amp; more.
+
+来源：Show HN · 重要度：52/100</description>
+    </item>
+    <item>
+      <title>Mushroom Designer</title>
+      <link>https://benwinding.com/mushroom-designer/?v=2&amp;seed=ooBMWzPDwzPvdukJ1c1gZxb9e2ZSwDYSdKry9JYDaqWqt53GKo4&amp;c=5QCmaZoAebb1iRl2FDN4SjBQbWJIXmBfUCXH4xX6AXXA&amp;grow=1</link>
+      <guid isPermaLink="false">af539384cf1bf725</guid>
+      <pubDate>Sat, 02 Jan 2027 02:03:35 GMT</pubDate>
+      <category>app</category>
+      <description>A few years ago I saw [1] this article about generating images of mushrooms and loved it Finally with the help of some ai, I was able to make a version that animates growth and allows you to configure your own mushrooms…
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache</title>
+      <link>https://github.com/francozanardi/elephant</link>
+      <guid isPermaLink="false">14b16d24ac27ea4f</guid>
+      <pubDate>Sat, 02 Jan 2027 01:25:04 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：50/100</description>
+    </item>
+    <item>
+      <title>Mochi – free, offline dictation for Windows and Mac, written in Blood</title>
+      <link>https://github.com/hatif03/mochi</link>
+      <guid isPermaLink="false">e34e8885f798f30c</guid>
+      <pubDate>Sat, 02 Jan 2027 01:13:47 GMT</pubDate>
+      <category>app</category>
+      <description>Show HN: Mochi – free, offline dictation for Windows and Mac, written in Blood（Show HN 项目，讨论见 Hacker News）
+
+来源：Show HN · 重要度：49/100</description>
+    </item>
+    <item>
+      <title>OpenAudible has been discontinued</title>
+      <link>https://openaudible.org/</link>
+      <guid isPermaLink="false">58313cad2827bf1f</guid>
+      <pubDate>Sat, 02 Jan 2027 00:52:42 GMT</pubDate>
+      <category>app</category>
+      <description>OpenAudible has been discontinued
+
+来源：Hacker News · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>Pixel 6a running mainline Linux 7.3 with full hardware support</title>
+      <link>https://github.com/lava/omamobile/tree/pixel6a</link>
+      <guid isPermaLink="false">914f1a0a8c476c7f</guid>
+      <pubDate>Sat, 02 Jan 2027 00:49:02 GMT</pubDate>
+      <category>app</category>
+      <description>After running into random Android restrictions time and again, and with the looming restrictions to personal apps, I finally took the plunge and purchased a second device with full control and root access.
+
+来源：Show HN · 重要度：51/100</description>
+    </item>
     <item>
       <title>Delta, ARM64 only experimental WASM runtime</title>
       <link>https://github.com/ziggy42/delta</link>
@@ -26,6 +126,26 @@
       <description>Show HN: ReasonBoard – open-source MCP server for software decision modeling（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">e95e6495008e725c</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 GMT</pubDate>
+      <category>agent</category>
+      <description>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now.
+
+来源：Simon Willison · 重要度：56/100</description>
+    </item>
+    <item>
+      <title>US, Israel launch new airstrikes against Iran after months-long lull in fighting</title>
+      <link>https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/</link>
+      <guid isPermaLink="false">761d5a7a327a553d</guid>
+      <pubDate>Fri, 01 Jan 2027 23:49:39 GMT</pubDate>
+      <category>app</category>
+      <description>US, Israel launch new airstrikes against Iran after months-long lull in fighting
+
+来源：Hacker News · 重要度：57/100</description>
     </item>
     <item>
       <title>Yaca–lightweight, portable GUI agent for legacy Windows</title>
@@ -86,6 +206,16 @@
       <description>Show HN: CBOMx – Find cryptography in compiled binaries（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：51/100</description>
+    </item>
+    <item>
+      <title>Grok 5 has more horrendous terms than Anthropic</title>
+      <link>https://twitter.com/digitalnoah/status/2139037363905220667</link>
+      <guid isPermaLink="false">c40e0b0d9038aff5</guid>
+      <pubDate>Fri, 01 Jan 2027 22:10:32 GMT</pubDate>
+      <category>llm</category>
+      <description>Grok 5 has more horrendous terms than Anthropic
+
+来源：Hacker News · 重要度：52/100</description>
     </item>
     <item>
       <title>Arithmon is a monster-catching Tuxemon clone for kids to learn math</title>
@@ -276,140 +406,6 @@
       <description>Show HN: Ordo Claude Code development workflow plugin（Show HN 项目，讨论见 Hacker News）
 
 来源：Show HN · 重要度：48/100</description>
-    </item>
-    <item>
-      <title>Webfetch – Clean web content for AI agents</title>
-      <link>https://webfetch.run/</link>
-      <guid isPermaLink="false">a1cee1958ad999fc</guid>
-      <pubDate>Fri, 01 Jan 2027 18:23:44 GMT</pubDate>
-      <category>agent</category>
-      <description>Show HN: Webfetch – Clean web content for AI agents（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Ultima 1 Multiplayer</title>
-      <link>https://ultima-1-mp.world-domination.com.au/</link>
-      <guid isPermaLink="false">d901c5aa62f7db5a</guid>
-      <pubDate>Fri, 01 Jan 2027 18:03:32 GMT</pubDate>
-      <category>app</category>
-      <description>Hi folks, I&apos;ve created a multiplayer version of Ultima 1. Can play solo or group up for the final battle against Mondain.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Tico – Run Autonomous Companies</title>
-      <link>https://tico.dev/</link>
-      <guid isPermaLink="false">0762334cba797785</guid>
-      <pubDate>Fri, 01 Jan 2027 18:01:23 GMT</pubDate>
-      <category>agent</category>
-      <description>In 2026 I worked with 6 different companies to make them highly automated from the tops down.
-
-来源：Show HN · 重要度：60/100</description>
-    </item>
-    <item>
-      <title>How to regain control of your feed if you’re sticking with social media</title>
-      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
-      <guid isPermaLink="false">141e9de572861701</guid>
-      <pubDate>Fri, 01 Jan 2027 18:00:00 GMT</pubDate>
-      <category>business</category>
-      <description>Quitting social media is easier said than done. But, if you&apos;re tired of your feeds and aren&apos;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.
-
-来源：TechCrunch AI · 重要度：51/100</description>
-    </item>
-    <item>
-      <title>Breakpoint – Can you break this AI with prompt injection?</title>
-      <link>https://trybreakpoint.vercel.app/</link>
-      <guid isPermaLink="false">d0fc5819b4fa2037</guid>
-      <pubDate>Fri, 01 Jan 2027 17:59:51 GMT</pubDate>
-      <category>app</category>
-      <description>Breakpoint is a prompt-injection honeypot and classifier sandbox. You try to trick the AI, and the classifier tries to catch the attempt. Prompts you submit are logged, so don&apos;t enter anything private.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Video on mechanism/science inside a well pump switch</title>
-      <link>https://www.youtube.com/watch?v=ZZvhUdVDU0k</link>
-      <guid isPermaLink="false">867b9529a9d63bcf</guid>
-      <pubDate>Fri, 01 Jan 2027 17:52:34 GMT</pubDate>
-      <category>coding</category>
-      <description>This video is the result of almost 3 years of research into this little well pump switch I found in my house. Trying to understand and explain this turned into quite the obsession.
-
-来源：Show HN · 重要度：46/100</description>
-    </item>
-    <item>
-      <title>A workflow-agnostic software factory factory</title>
-      <link>https://github.com/the-open-engine/zeroshot</link>
-      <guid isPermaLink="false">acbb1455f094a5d9</guid>
-      <pubDate>Fri, 01 Jan 2027 17:46:17 GMT</pubDate>
-      <category>agent</category>
-      <description>Zeroshot is a workflow-agnostic and harness-agnostic software factory framework. It lets you program your SDLC as a directed cyclic graph, which is enforced deterministically by the engine.
-
-来源：Show HN · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Build a live job index from company career websites</title>
-      <link>https://recuity.ai/</link>
-      <guid isPermaLink="false">3a0850c9db23e580</guid>
-      <pubDate>Fri, 01 Jan 2027 17:38:01 GMT</pubDate>
-      <category>app</category>
-      <description>I have built Recuity to simplify collecting and maintaining jobs form company career websites. It works with both ATS and custom built career website.
-
-来源：Show HN · 重要度：47/100</description>
-    </item>
-    <item>
-      <title>Assay – Zero-network Rust spec-to-code verifier and read-only MCP</title>
-      <link>https://github.com/qira-dev/assay</link>
-      <guid isPermaLink="false">f310f5c3f2a0701b</guid>
-      <pubDate>Fri, 01 Jan 2027 17:35:13 GMT</pubDate>
-      <category>mcp</category>
-      <description>Show HN: Assay – Zero-network Rust spec-to-code verifier and read-only MCP（Show HN 项目，讨论见 Hacker News）
-
-来源：Show HN · 重要度：50/100</description>
-    </item>
-    <item>
-      <title>Arcee 发布 Neo-Flash 与 Neo-Lite 基座：循环层和超稀疏 MoE | Arcee releases Neo-Flash-Base and Neo-Lite-Base</title>
-      <link>https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base</link>
-      <guid isPermaLink="false">7601b4219dea50e0</guid>
-      <pubDate>Fri, 01 Jan 2027 17:21:00 GMT</pubDate>
-      <category>llm</category>
-      <description>Arcee 于 1 月 1 日开放 Neo-Flash-Base 和 Neo-Lite-Base。官方说明 Flash 总参数 426B、单次前向激活 7.04B，计入层循环后每 token 权重激活为 13.19B；模型中间 24 层运行三次，使有效深度从 48 层增至 96 层。Lite 为 206B、激活 4.07B，训练 65T token。两者均为预训练基座而非现成聊天模型。
-
-影响分析：相对 River-1-Base、DeepSeek 等开放基座，Neo 提供不同的训练成本与推理结构选择。官方称循环在多个尺度的内部评测均提升，但比较同时受到训练数据、训练时长和基准选择影响；社区亦指出 Flash 只在最后 7.5T token 开启循环。活跃参数不能等同权重显存，也不能把拟合曲线的算力倍率当作实际训练节省。
-
-开发者建议：有后训练资源的团队可先在隔离集群读取模型卡和 OpenMDW 条款，核算完整权重、并行通信、KV 缓存及实际循环次数。以相同算力对照现有基座开展少量领域微调；需要即用聊天的团队应等待指令版，并保留现有推理服务。
-
-来源：Arcee AI · 重要度：75/100</description>
-    </item>
-    <item>
-      <title>Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate</title>
-      <link>https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/</link>
-      <guid isPermaLink="false">08aac68ad42933d8</guid>
-      <pubDate>Fri, 01 Jan 2027 17:12:50 GMT</pubDate>
-      <category>app</category>
-      <description>Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states.
-
-来源：The Decoder · 重要度：55/100</description>
-    </item>
-    <item>
-      <title>Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
-      <link>https://github.com/calebj0seph/yonder</link>
-      <guid isPermaLink="false">81e63edaaf15bff3</guid>
-      <pubDate>Fri, 01 Jan 2027 17:07:50 GMT</pubDate>
-      <category>chip</category>
-      <description>I built this as I often work on computer graphics-adjacent projects where my agents frequently need to render things on the GPU and capture them, or run tests that involve the GPU.
-
-来源：Show HN · 重要度：59/100</description>
-    </item>
-    <item>
-      <title>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
-      <guid isPermaLink="false">953292800cf8febc</guid>
-      <pubDate>Fri, 01 Jan 2027 16:56:47 GMT</pubDate>
-      <category>coding</category>
-      <description>Anthropic said it &quot;unintentionally&quot; sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.
-
-来源：The Verge AI · 重要度：51/100</description>
     </item>
   </channel>
 </rss>
